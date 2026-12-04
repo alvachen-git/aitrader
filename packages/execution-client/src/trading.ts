@@ -650,12 +650,8 @@ export class ExecutionTrading {
         );
       // Review-only reuse, scoped to this wallet/service and market. Keep original source times.
       // executeSubmit always supplies its own batch and therefore always rereads financial facts.
-      const facts =
-        !EXECUTION_PROFILE.trial &&
-        !batch &&
-        cached?.key === key &&
-        Date.now() >= cached.at &&
-        Date.now() - cached.at < 12_000
+      let facts =
+        !batch && cached?.key === key && Date.now() >= cached.at && Date.now() - cached.at < 12_000
           ? cached.facts
           : await readTradeFacts(
               this.binding,
@@ -666,6 +662,21 @@ export class ExecutionTrading {
               batch ?? new ReadBatch(signal, 8, waiting),
               includeOpenOrders,
             );
+      if (EXECUTION_PROFILE.trial && cached && facts === cached.facts) {
+        // A newer order can enter or fill while these bounded review-only financial
+        // facts remain usable. Refresh only the order list; final risk reads are fresh.
+        const orders = await this.account.request(
+          {
+            type: 'frontendOpenOrders',
+            user: this.binding.account,
+            dex: facts.market.reference.key.dex,
+          },
+          signal,
+          'normal',
+          waiting,
+        );
+        facts = { ...facts, rows: [...facts.rows.slice(0, 5), orders] };
+      }
       const result = await previewTrade(
         this.binding,
         facts.registry,
@@ -1704,6 +1715,13 @@ export class ExecutionTrading {
                   i.batch?.id === selectedBatch && window
                     ? await session.recover(i.clientIntentId, window)
                     : await session.recover(i.clientIntentId);
+                // A terminal order still holding a local cash reservation needs a newer
+                // account snapshot before the UI can return that cash to available funds.
+                if (
+                  ['filled', 'canceled', 'rejected'].includes(result.phase) &&
+                  work.some((w) => w.intentId === i.clientIntentId && w.state !== 'released')
+                )
+                  this.#financialInvalidatedAt = Date.now();
                 if (compareExact(result.filledSize, i.filledSize) > 0) {
                   this.invalidatePreviewFacts();
                   this.#financialInvalidatedAt = Date.now();

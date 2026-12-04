@@ -164,3 +164,47 @@ test('queued opening expires before send while an owned order remains cancellabl
   expect(wire.writes).toEqual(['approveAgent', 'order', 'cancel']);
   expect(wire.wsWrites).toContain('cancel');
 });
+
+test('single then two successive orders, verify release and terminal records', async ({ page }) => {
+  const wire = await tradingNetwork(page, '0x38', 'mainnet');
+  await connect(page, true);
+  await review(page);
+  await submit(page);
+  await page.getByRole('button', { name: '撤銷此單', exact: true }).click();
+  await expect(page.getByTestId('journal-row')).toContainText('已取消');
+  const trialOrders = () =>
+    page.evaluate(async () => {
+      const db = await new Promise<IDBDatabase>((res, rej) => {
+        const r = indexedDB.open('stockperp-mainnet-execution-v1');
+        r.onsuccess = () => res(r.result);
+        r.onerror = () => rej(r.error);
+      });
+      try {
+        const rows = await new Promise<
+          { kind: string; trial?: { closed: boolean; paused: boolean }; state: string }[]
+        >((res, rej) => {
+          const r = db.transaction('work').objectStore('work').getAll();
+          r.onsuccess = () => res(r.result);
+          r.onerror = () => rej(r.error);
+        });
+        return rows
+          .filter((w) => w.trial && w.kind === 'order')
+          .map((w) => [w.state, w.trial!.closed, w.trial!.paused]);
+      } finally {
+        db.close();
+      }
+    });
+  await expect.poll(trialOrders, { timeout: 15000 }).toEqual([['released', true, false]]);
+  await review(page, '58000');
+  await submit(page);
+  await review(page, '57900');
+  await submit(page);
+  await page.getByRole('button', { name: '選取本頁（最多 100 筆）', exact: true }).click();
+  await page.getByRole('button', { name: '撤銷已選 (2)', exact: true }).click();
+  await page.getByRole('button', { name: '確認撤銷已選 (2)', exact: true }).click();
+  await expect(page.getByTestId('batch-result-row').filter({ hasText: '已撤銷' })).toHaveCount(2);
+  await expect
+    .poll(trialOrders, { timeout: 20000 })
+    .toEqual(Array(3).fill(['released', true, false]));
+  expect(wire.writes).toEqual(['approveAgent', 'order', 'cancel', 'order', 'order', 'cancel']);
+});
