@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01",
+  "buildId": "_Mw-UNko9FeheDJtaXbxK",
+  "scope": "local testnet experience candidate",
+  "unit": {
+    "passed": 723,
+    "total": 723
+  },
+  "testnetBrowser": {
+    "passed": 88,
+    "total": 88,
+    "seconds": 222
+  },
+  "timingFollowup": {
+    "passed": 2,
+    "total": 2,
+    "synthetic": true
+  },
+  "typecheck": "PASS",
+  "lint": "PASS",
+  "modifiedFilesFormat": "PASS",
+  "sourceBoundaries": {
+    "status": "PASS",
+    "productionFiles": 94
+  },
+  "testnetBuild": "PASS",
+  "realWallet": "NOT_RUN",
+  "physicalPhone": "NOT_RUN",
+  "targetUserTrial": "NOT_RUN",
+  "twoHourPublicObservation": {
+    "status": "COMPLETE",
+    "elapsedSeconds": 7200,
+    "review": "PASS_WITH_RECOVERED_DEGRADATIONS",
+    "publicRequests200": 1914,
+    "renderSamples": 8714,
+    "renderP95Ms": 87.1,
+    "sourceUnchanged": true,
+    "evidence": "public-soak-report.json",
+    "assessment": "public-soak-assessment.json",
+    "scope": "Public market only, no account or trading acceptance"
+  },
+  "notes": [
+    "Browser total is recorded from completed Playwright console output.",
+    "Timing followup uses mock provider and exchange; it does not measure testnet matching latency.",
+    "720 periodic samples: 688 LIVE, 28 degraded, 3 market-switch connecting, 1 reconnecting; all non-LIVE samples followed by LIVE at the next sample. This is not an exact uptime measure."
+  ],
+  "previousFullRegressionBuildId": "PSMI58FR24BQ5tMRqYDtz",
+  "finalUIFollowup": {
+    "passed": 5,
+    "total": 5,
+    "scope": "input appearance, mobile target size, depth and complete synthetic BTC flow"
+  },
+  "publicBrowser": {
+    "BTC": "LIVE observed",
+    "NVDA": "LIVE observed, sparse actual candles",
+    "TSLA": "LIVE observed, one-sided asks absent",
+    "AMD": "LIVE observed on 15m,4h,1d",
+    "offlineRecovery": "PASS, retained stale data then LIVE",
+    "zoomRetention": "PASS, no automatic fit over 105 seconds",
+    "realOrdersSent": 0,
+    "finalEntry": "http://127.0.0.1:3150/trade",
+    "finalEntryConsoleErrors": 0
+  },
+  "sourceHash": "c9ad14ab7028b83f161913fc5dc0dd623a4c44b7c54bb791a9856a937787cad0"
+}

@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "budgetReset": false,
+  "clockAccelerated": false,
+  "delayMs": 250,
+  "samples": [
+    {
+      "index": 1,
+      "previewMs": 826,
+      "submittedMs": 957
+    },
+    {
+      "index": 2,
+      "previewMs": 835,
+      "submittedMs": 801
+    }
+  ],
+  "reads": {
+    "metaAndAssetCtxs": 3,
+    "l2Book": 10,
+    "candleSnapshot": 1,
+    "recentTrades": 1,
+    "perpDexs": 3,
+    "meta": 6,
+    "spotMeta": 3,
+    "frontendOpenOrders": 9,
+    "clearinghouseState": 9,
+    "userAbstraction": 8,
+    "spotClearinghouseState": 8,
+    "userRateLimit": 1,
+    "extraAgents": 4,
+    "activeAssetData": 5,
+    "userFees": 5,
+    "orderStatus": 4
+  },
+  "writes": [
+    "approveAgent",
+    "order",
+    "order",
+    "approveAgent"
+  ]
+}

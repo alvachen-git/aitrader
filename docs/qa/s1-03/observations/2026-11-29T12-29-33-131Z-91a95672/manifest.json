@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "sourceFiles": [
+    {
+      "path": "scripts/observe-markets.ts",
+      "sha256": "c455059aa63f4a7d89bc4b931278252bbd3cc67b153f2eaa5814ec478b5d79d8"
+    },
+    {
+      "path": "packages/domain/src/quotes.ts",
+      "sha256": "56afa77607c2e08f5f55ce74714ad974301336ee636142021c7a8882719e412f"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/protocol.ts",
+      "sha256": "c373654e975a5cda33f8a981011911b543a1359bb706a48ae34316d256459d52"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/socket.ts",
+      "sha256": "3e1929159c83a8de3e8dcd6f00bbe852c4ee42a0aa963aa7b261b7dc771d83f0"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/state.ts",
+      "sha256": "efc4d7bbb1173f284e88dcec15f3fdd98c0be9320b589c9fe13727f7069bb6fd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/session.ts",
+      "sha256": "9850ebe67c75cb849663be59bea2d8bc484869d58b2988b2410b00d640ce3297"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/scheduler.ts",
+      "sha256": "bf060b38e64dff0d9e0d8e3661f2467823dc2015c0e0b2b8c2f593f829834f83"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/http.ts",
+      "sha256": "a2c718d43842887bc34e7d2ee8b1f1a0d13ccaf38be2b2c3c7564938525121af"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/policy.ts",
+      "sha256": "aa9d989fd28ea4642596f7e72fa955d5a8deb934c90ec0c1a23eebe8f3433066"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/public-reader.ts",
+      "sha256": "39f778f54f5090ceb6d3746779816721de37f7c418caf3a40fff6b0afb6f0e87"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/markets/registry.ts",
+      "sha256": "979d5608bf9cb9113e05fee084623b7ae97551e202ae9ac7be914fc11b9bbdc4"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/schemas/public.ts",
+      "sha256": "e3ffa04bb4df7e33b6c1c004692bc5ef36847a1f2a7eb268aabc4f6af29346d5"
+    }
+  ],
+  "kind": "live-public-mainnet-ws",
+  "workPackage": "S1-03",
+  "runId": "2026-11-29T12-29-33-131Z-91a95672",
+  "startedAtUtc": "2026-11-29T12:29:33.137Z",
+  "completedAtUtc": "2026-11-29T12:32:03.258Z",
+  "requestedSeconds": 150,
+  "exercise": true,
+  "liveMarkets": [
+    "xyz:NVDA",
+    "xyz:TSLA",
+    "xyz:AMD"
+  ],
+  "forcedDisconnectMs": 30000,
+  "liveAfterRecovery": true,
+  "network": "mainnet",
+  "endpoints": [
+    "https://api.hyperliquid.xyz/info",
+    "wss://api.hyperliquid.xyz/ws"
+  ],
+  "file": "events.ndjson",
+  "bytes": 1041925,
+  "lines": 689,
+  "sha256": "c52f82dd4c94edf6f4ddbe5c1dbb9d80775c60b27c0532623b5fdd52e014ed6e",
+  "socketLifecycleRecorded": true,
+  "maxMinuteWeight": 204,
+  "budget": {
+    "totalWeight": 362,
+    "rollingMinuteWeight": 138,
+    "requests": 28,
+    "retries": 0,
+    "pending": 0
+  },
+  "redaction": "Public trade users arrays removed; no wallet/account requests. JSON reserialized, not original wire bytes.",
+  "result": "PASS",
+  "error": null,
+  "limits": "Short diagnostic observation only. Local forced disconnect is not a provider outage. No 60-minute stability, market-hours, account, order or complete trade-history acceptance."
+}

@@ -1,0 +1,15 @@
+{
+  "recordedAtUtc": "2026-11-30T12:11:13.627Z",
+  "phase": "partially_filled",
+  "intentId": "intent_8375a5c4510017fd87c1cf7ae31660c0",
+  "nonce": "1796040432389",
+  "filled": "0.25 / 1",
+  "fillCount": "1",
+  "databases": [
+    "stockperp-testnet-simulation-v1"
+  ],
+  "viewport": {
+    "width": 1440,
+    "document": 1425
+  }
+}

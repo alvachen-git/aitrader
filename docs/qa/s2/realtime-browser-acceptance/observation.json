@@ -1,0 +1,42 @@
+{
+  "kind": "existing-user-chrome-readonly-observation",
+  "dateLocal": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "url": "http://127.0.0.1:3150/trade",
+  "selectedMarket": "BTC",
+  "observations": [
+    { "phase": "reconnecting", "acknowledgements": 0, "displayedLastSync": "12:18:14" },
+    {
+      "phase": "degraded",
+      "acknowledgements": 2,
+      "displayedLastSync": "12:20:20",
+      "pendingNoticeVisible": true
+    },
+    { "phase": "syncing", "acknowledgements": 2, "displayedLastSync": "12:20:27" },
+    { "phase": "live", "acknowledgements": 2, "displayedLastSync": "12:20:36" }
+  ],
+  "verified": {
+    "existingUserTab": true,
+    "automaticReconciliationTimeAdvanced": true,
+    "observedReconnectToLive": true,
+    "latestCancelHasLocalCancelRecord": true
+  },
+  "notEstablished": [
+    "original cancellation click location and sequence",
+    "external cancellation to automatic page update",
+    "cause and duration of original disconnection",
+    "long duration stream reliability"
+  ],
+  "assistantActions": {
+    "pageRefreshes": 0,
+    "refreshAccountClicks": 0,
+    "walletRequests": 0,
+    "exchangeWrites": 0,
+    "faultInjections": 0,
+    "serviceRestarts": 0,
+    "note": "Read existing page and console only; the application's existing automatic reads continued."
+  },
+  "codeChanged": false,
+  "testsRerun": false,
+  "privacy": "No account address, order identifiers, amounts, signatures, keys, full browser snapshots or raw API responses archived."
+}

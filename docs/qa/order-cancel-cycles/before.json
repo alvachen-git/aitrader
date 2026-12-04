@@ -1,0 +1,100 @@
+{
+  "synthetic": true,
+  "clockAccelerated": false,
+  "budgetReset": false,
+  "samples": [
+    {
+      "stage": "idle",
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 3,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 2,
+        "clearinghouseState": 2,
+        "userAbstraction": 2,
+        "spotClearinghouseState": 2,
+        "userRateLimit": 1,
+        "extraAgents": 1
+      }
+    },
+    {
+      "cycle": 1,
+      "previewMs": 839,
+      "submitMs": 1470,
+      "cancelMs": 1311,
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 5,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 5,
+        "clearinghouseState": 4,
+        "userAbstraction": 4,
+        "spotClearinghouseState": 4,
+        "userRateLimit": 2,
+        "extraAgents": 3,
+        "activeAssetData": 2,
+        "userFees": 2,
+        "orderStatus": 3
+      }
+    },
+    {
+      "cycle": 2,
+      "previewMs": 330,
+      "submitMs": 857,
+      "cancelMs": 1308,
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 9,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 12,
+        "clearinghouseState": 8,
+        "userAbstraction": 8,
+        "spotClearinghouseState": 8,
+        "userRateLimit": 2,
+        "extraAgents": 5,
+        "activeAssetData": 4,
+        "userFees": 4,
+        "orderStatus": 5,
+        "userFillsByTime": 2
+      }
+    }
+  ],
+  "reads": {
+    "metaAndAssetCtxs": 1,
+    "l2Book": 10,
+    "candleSnapshot": 1,
+    "recentTrades": 1,
+    "perpDexs": 1,
+    "meta": 2,
+    "spotMeta": 1,
+    "frontendOpenOrders": 14,
+    "clearinghouseState": 9,
+    "userAbstraction": 9,
+    "spotClearinghouseState": 9,
+    "userRateLimit": 2,
+    "extraAgents": 5,
+    "activeAssetData": 4,
+    "userFees": 4,
+    "orderStatus": 6,
+    "userFillsByTime": 3
+  },
+  "writes": [
+    "approveAgent",
+    "order",
+    "cancel",
+    "order",
+    "cancel"
+  ]
+}

@@ -1,0 +1,18 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/sustained-orders.spec.ts tests/e2e-testnet/trading-realtime.spec.ts tests/e2e-testnet/batch-trading.spec.ts --grep 'five-orders-after-reconnect|lost cancel response|orders/cancels|partial item failure'
+[WebServer] (node:83189) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:83197) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:83204) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:60:3 › 10 orders/cancels use one signed envelope each and independent results (3.9s)
+  ✓  2 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:60:3 › 50 orders/cancels use one signed envelope each and independent results (4.2s)
+  ✓  3 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:60:3 › 100 orders/cancels use one signed envelope each and independent results (9.9s)
+  ✓  4 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:114:1 › partial item failure is visible, no whole-batch success, and narrow layout stays usable (9.0s)
+  ✓  5 [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:17:3 › continuous five-orders-after-reconnect retains real budgets and existing order history (29.0s)
+  ✓  6 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:158:1 › lost cancel response is resolved automatically by an order update, with one cancel POST (9.0s)
+
+  6 passed (1.2m)

@@ -1,0 +1,92 @@
+{
+  "kind": "testnet-public-readiness-probe",
+  "startedAtUtc": "2026-11-30T10:04:37.045Z",
+  "completedAtUtc": "2026-11-30T10:04:38.580Z",
+  "endpoint": "https://api.hyperliquid-testnet.xyz/info",
+  "status": "PUBLIC_METADATA_CAPTURED",
+  "requests": [
+    {
+      "request": {
+        "type": "perpDexs"
+      },
+      "startedAtUtc": "2026-11-30T10:04:37.049Z",
+      "receivedAtUtc": "2026-11-30T10:04:37.864Z",
+      "httpStatus": 200,
+      "file": "perp-dexs.json",
+      "bytes": 131250,
+      "sha256": "30110604b9d199ebad4ce47ba82af3b9055832b11474b75f99d1d8b8729339ed"
+    },
+    {
+      "request": {
+        "type": "meta",
+        "dex": ""
+      },
+      "startedAtUtc": "2026-11-30T10:04:37.865Z",
+      "receivedAtUtc": "2026-11-30T10:04:38.161Z",
+      "httpStatus": 200,
+      "file": "native-meta.json",
+      "bytes": 16879,
+      "sha256": "7427e4738f1722b6217d9ed0e11f7eac3a009aa68d2d41bd08ac6e4df6b58efd"
+    },
+    {
+      "request": {
+        "type": "meta",
+        "dex": "xyz"
+      },
+      "startedAtUtc": "2026-11-30T10:04:38.161Z",
+      "receivedAtUtc": "2026-11-30T10:04:38.389Z",
+      "httpStatus": 200,
+      "file": "xyz-meta.json",
+      "bytes": 15552,
+      "sha256": "ad47fc5a2a31bb8cf6cca01a30e712ac7f381458d03b9228ee4b21964acd97c9"
+    },
+    {
+      "request": {
+        "type": "l2Book",
+        "coin": "BTC"
+      },
+      "startedAtUtc": "2026-11-30T10:04:38.389Z",
+      "receivedAtUtc": "2026-11-30T10:04:38.580Z",
+      "httpStatus": 200,
+      "file": "native-book.json",
+      "bytes": 1559,
+      "sha256": "56b88930e284a98a343fdd56c520d2b1f432be6c459f77a846b6e2430c93f7fa"
+    }
+  ],
+  "summary": {
+    "dexSlots": 289,
+    "xyzSlot": 65,
+    "nativeUniverseCount": 213,
+    "selectedNative": "BTC",
+    "stockCandidates": [
+      {
+        "coin": "xyz:TSLA",
+        "isDelisted": false,
+        "szDecimals": 3,
+        "maxLeverage": 10
+      },
+      {
+        "coin": "xyz:NVDA",
+        "isDelisted": false,
+        "szDecimals": 3,
+        "maxLeverage": 20
+      },
+      {
+        "coin": "xyz:AMD",
+        "isDelisted": false,
+        "szDecimals": 3,
+        "maxLeverage": 10
+      }
+    ],
+    "nativeBookSides": [
+      20,
+      20
+    ],
+    "nativeBookTime": 1796033077891
+  },
+  "error": null,
+  "accountQueries": 0,
+  "exchangeRequests": 0,
+  "walletCalls": 0,
+  "limitations": "Single public metadata/book observation. No wallet, account, faucet, signing or order execution tested. Market existence and a non-empty book do not prove tradability."
+}

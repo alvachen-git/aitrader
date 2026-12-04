@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "network": "mainnet",
+  "capability": "preview",
+  "date": "2026-12-04",
+  "stages": {
+    "stability": {
+      "status": "PASS",
+      "steadySecondsRequired": 7200,
+      "twoTabSecondsRequired": 1800,
+      "recoveryRequired": true,
+      "evidence": [
+        {
+          "scenario": "steady",
+          "status": "PASS",
+          "report": "steady/report.json",
+          "coverage": "steady/coverage-verification.json",
+          "observedSeconds": 7200.863,
+          "note": "AMD had one 2298 ms stream-silent degradation and recovered; other three markets had no steady-state degradation."
+        },
+        {
+          "scenario": "two-tabs",
+          "status": "PASS",
+          "report": "two-tabs/report.json",
+          "observedSeconds": 1801.453,
+          "note": "Same browser context, two simultaneously visible headless pages; native background/foreground lifecycle is checked separately."
+        },
+        {
+          "scenario": "recovery",
+          "status": "FAIL",
+          "report": "recovery-failed/report.json",
+          "note": "Final BTC baseline starved after rapid switches. Other original budget/socket flags also required observer lifecycle corrections."
+        }
+      ],
+      "currentBuildId": "cwK5vNjGOqrM2VaG68Vc5",
+      "note": "Final build passed all four public-market gates. This is a bounded two-hour/local desktop observation, not a 24-hour SLA or real-account/trading acceptance.",
+      "sourceHash": "2f08c1226cf97a81a3947919791401e137c2b51df9e2bcfa9a7ae0a3cef40fd2",
+      "finalEvidence": [
+        {
+          "scenario": "two-tabs",
+          "status": "PASS",
+          "report": "final-two-tabs/report.json",
+          "observedSeconds": 1803.011,
+          "buildId": "cwK5vNjGOqrM2VaG68Vc5",
+          "sourceHash": "2f08c1226cf97a81a3947919791401e137c2b51df9e2bcfa9a7ae0a3cef40fd2"
+        },
+        {
+          "scenario": "recovery",
+          "status": "PASS",
+          "report": "final-recovery/report.json",
+          "observedSeconds": 119.171,
+          "buildId": "cwK5vNjGOqrM2VaG68Vc5",
+          "sourceHash": "2f08c1226cf97a81a3947919791401e137c2b51df9e2bcfa9a7ae0a3cef40fd2"
+        },
+        {
+          "scenario": "background",
+          "status": "PASS",
+          "report": "final-background/report.json",
+          "observedSeconds": 32.007,
+          "buildId": "cwK5vNjGOqrM2VaG68Vc5",
+          "sourceHash": "2f08c1226cf97a81a3947919791401e137c2b51df9e2bcfa9a7ae0a3cef40fd2"
+        },
+        {
+          "scenario": "steady",
+          "status": "PASS",
+          "report": "final-steady/report.json",
+          "observedSeconds": 7200.462,
+          "buildId": "cwK5vNjGOqrM2VaG68Vc5",
+          "sourceHash": "2f08c1226cf97a81a3947919791401e137c2b51df9e2bcfa9a7ae0a3cef40fd2"
+        }
+      ]
+    },
+    "realAccount": {
+      "status": "USER_REPORTED_MATCH",
+      "accountSelection": "existing-mainnet-account",
+      "reason": "User reported the account comparison was checked with no issue on 2026-12-04. This is recorded as user acceptance of the requested read-only comparison, not a direct browser or screenshot observation. Per-field results were not supplied; previous local observations and browser transport failures remain documented.",
+      "officialPage": "https://app.hyperliquid.xyz/trade",
+      "sameAccountConnectionReportedByUser": true,
+      "latestAccessAttempt": {
+        "date": "2026-12-04",
+        "officialRead": "TIMEOUT",
+        "localRead": "TIMEOUT",
+        "newAccountDataObserved": false,
+        "recoveryAttempt": "User opened a new Chrome window and later toggled the ChatGPT extension off and on. Browser discovery responded and identified Chrome, but targeted official-page reading and browser-session recovery still timed out. The old local tab handle did not resolve. No account data was obtained in this retry.",
+        "nextAction": "User subsequently reported the comparison was checked with no issue. Continue small-live test preparation; no additional browser recovery is required merely to record user acceptance. Preserve direct-browser comparison as NOT_RUN."
+      },
+      "observed": [
+        {
+          "page": "http://127.0.0.1:3160/trade",
+          "observation": "Binance Wallet connected; mainnet preview; Unified funding; local Spot USDC total minus hold equals the displayed conservative available balance. All four markets show zero positions. BTC has one working order; the three XYZ markets have none. All four show recent fills, fees and canceled order history.",
+          "result": "OBSERVED",
+          "observedDate": "2026-12-04",
+          "timezone": "Asia/Shanghai",
+          "finalBuildLoadedInExistingTab": "NOT_VERIFIED",
+          "onDiskMainnetBuildId": "cwK5vNjGOqrM2VaG68Vc5",
+          "restoredView": "BTC / current orders"
+        }
+      ],
+      "accountComparison": "USER_REPORTED_MATCH",
+      "localFundsArithmetic": "PASS",
+      "officialAccountIdentity": "NOT_VERIFIED",
+      "coverageLimits": [
+        "Direct local observations remain unpaired by the agent; overall agreement is user-reported, with no itemized official-side evidence.",
+        "Only Unified mode observed; Standard mode not exercised.",
+        "All four selected markets have zero positions; nonzero position risk fields not exercised.",
+        "A transient order-sync degraded label was observed and later LIVE, without duration instrumentation; private-account stability is not passed by this spot check.",
+        "Connection rejection, disconnect, reload, account switch and private-account offline recovery not exercised.",
+        "Recent-fill and history limits apply; this is not a complete historical ledger audit."
+      ],
+      "financialMutations": "NONE",
+      "directBrowserComparison": "NOT_RUN",
+      "screenshotComparison": "NOT_RUN",
+      "userReport": {
+        "date": "2026-12-04",
+        "statement": "检查过了，没问题，接下来还有什么要做的吗",
+        "context": "Requested read-only comparison of local and official account funding and current orders.",
+        "itemizedResultsProvided": false,
+        "doesNotEstablish": [
+          "Nonzero position or Standard mode coverage",
+          "Private-account lifecycle and long-duration stability",
+          "Real order submission, cancellation, fills or fees generated by this app",
+          "Authorization to enable or execute mainnet trading"
+        ]
+      }
+    },
+    "smallLivePreparation": {
+      "status": "DRAFT_AWAITING_TEST_PARAMETERS_AND_ENFORCED_LIMITS",
+      "executionEnabled": false,
+      "actualOrders": "NOT_RUN",
+      "testSheet": "SMALL_LIVE_TEST.md",
+      "readiness": "NOT_READY",
+      "nextAction": "Implement and verify the proposed lower test limits; lock account, BTC market and test window before a separately authorized controlled build and user-executed test."
+    }
+  }
+}

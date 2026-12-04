@@ -1,0 +1,16 @@
+{
+  "classification": "synthetic-offline-public-test-key-1-expired-2023",
+  "officialSource": "hyperliquid-python-sdk 0.23.0 user_signed_payload",
+  "sourceSha256": "938ec0a1f9611874b423ca946696e19a71d32d14709f521ea5d526f4398c0b85",
+  "action": {
+    "type": "approveAgent",
+    "signatureChainId": "0x38",
+    "hyperliquidChain": "Testnet",
+    "agentAddress": "0x2222222222222222222222222222222222222222",
+    "agentName": "StockPerpTest valid_until 1700001800000",
+    "nonce": 1700000000000
+  },
+  "digest": "0x16a67aaae0ebaf159c20676ecc17edf52d42dda628fb3c71deb2e6ab5668891f",
+  "signature": "0x94cde110105869c0e5c3615431d4f65b4e5a1369ac30fc87f8b93d9a24fcc8395ca7914a2c85fdaa2619fd93f473262c2e552408a5c139e99714f203e2359b021c",
+  "address": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf"
+}

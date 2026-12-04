@@ -1,0 +1,21 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/batch-trading.spec.ts
+[WebServer] (node:97403) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:97407) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 9 tests using 1 worker
+
+(node:97436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:60:3 › 10 orders/cancels use one signed envelope each and independent results (3.8s)
+  ✓  2 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:60:3 › 50 orders/cancels use one signed envelope each and independent results (9.3s)
+  ✓  3 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:60:3 › 100 orders/cancels use one signed envelope each and independent results (4.9s)
+  ✓  4 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:114:1 › partial item failure is visible, no whole-batch success, and narrow layout stays usable (3.9s)
+  ✓  5 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:145:1 › lost batch reply recovers all cloids after reload without repeating the write (1.4s)
+  ✓  6 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:168:1 › mismatched response count never accepts children from that reply (3.0s)
+  ✓  7 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:179:1 › storage failure after batch dispatch remains unknown instead of claiming it was not sent (4.2s)
+  ✓  8 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:211:1 › insufficient aggregate funds stop the whole cohort before any write (744ms)
+  ✓  9 [testnet-chromium] › tests/e2e-testnet/batch-trading.spec.ts:226:1 › a throttled batch leaves batch cancellation available; removing its queue group sends nothing (1.4s)
+
+  9 passed (36.7s)

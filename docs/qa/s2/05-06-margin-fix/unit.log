@@ -1,0 +1,13 @@
+$ vitest run
+
+ RUN  v5.1.2 /Users/alvachen/Documents/ChatGPT/hyperliqued
+
+
+ Test Files  33 passed (33)
+      Tests  634 passed (634)
+   Start at  22:06:41
+   Duration  2.00s (tests 55%, import 37%, transform 7%, worker 1%)
+
+    Isolate  33 workers spawned · ~99ms startup each (spawn + environment, per file)
+             at least ~263ms faster with isolate: false — reuses workers across files instead of one per file
+

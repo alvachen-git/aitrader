@@ -1,0 +1,2 @@
+$ node --import tsx scripts/check-boundaries.ts
+S1 read-only / S2 testnet signing (no Exchange transport) source boundaries passed for 72 production files.

@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN" data-sp-theme="deep-sea-blue">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="StockPerp 深海蓝美术规范与离线组件示例。" />
+    <title>StockPerp · 深海蓝美术规范 v1</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="deep-sea-blue.tokens.css" />
+    <link rel="stylesheet" href="specimen.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="guide-header">
+      <a class="brand" href="#main">StockPerp<span>.</span></a>
+      <span>界面规范 / v1</span>
+      <a href="VISUAL_GUIDELINES.md">完整美术规范</a>
+    </header>
+    <main id="main">
+      <section class="intro" aria-labelledby="title">
+        <div>
+          <p class="eyebrow">已确定的视觉方向 · 2026.12.01</p>
+          <h1 id="title">深海蓝</h1>
+          <p class="lead">大图表，清楚的行情层级，右侧纵向交易面板。</p>
+          <p class="muted">本页是离线组件规范。所有数值均为示例，不连接钱包、不提交订单。</p>
+          <div class="links">
+            <a href="deep-sea-blue.tokens.css">查看样式变量</a>
+            <a href="QA.md">查看校验记录</a>
+          </div>
+        </div>
+        <figure class="reference">
+          <a href="references/approved-deep-sea-blue.png">
+            <img
+              src="references/approved-deep-sea-blue.png"
+              alt="用户选定的深海蓝桌面稿：顶部行情、大图表和右侧交易面板。点击查看原图。"
+              width="2112"
+              height="1494"
+            />
+          </a>
+          <figcaption>用户选定参考 · 点击查看完整图</figcaption>
+        </figure>
+      </section>
+
+      <section class="guide-section" aria-labelledby="colors-title">
+        <div class="section-title">
+          <h2 id="colors-title">颜色分工</h2>
+          <p>蓝色表达操作，涨跌和风险保留自己的颜色。</p>
+        </div>
+        <div class="swatches">
+          <div class="swatch" data-token="--sp-bg-canvas">
+            <span class="color-chip"></span><strong>页面底色</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-bg-panel">
+            <span class="color-chip"></span><strong>面板底色</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-bg-input">
+            <span class="color-chip"></span><strong>输入底色</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-brand">
+            <span class="color-chip"></span><strong>品牌蓝</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-text-primary">
+            <span class="color-chip"></span><strong>主要文字</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-text-secondary">
+            <span class="color-chip"></span><strong>次级文字</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-positive">
+            <span class="color-chip"></span><strong>上涨 / 正向</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-negative">
+            <span class="color-chip"></span><strong>下跌 / 负向</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-warning">
+            <span class="color-chip"></span><strong>警告 / 待核对</strong><code></code>
+          </div>
+          <div class="swatch" data-token="--sp-line-control">
+            <span class="color-chip"></span><strong>控件边界</strong><code></code>
+          </div>
+        </div>
+      </section>
+
+      <div class="component-grid">
+        <div>
+          <section class="guide-section" aria-labelledby="type-title">
+            <div class="section-title">
+              <h2 id="type-title">排版与数字</h2>
+              <p>系统字体、清晰标签、等宽数字。</p>
+            </div>
+            <div class="instrument-example">
+              <div>
+                <h3>NVDA 永续</h3>
+                <p class="muted">xyz:NVDA · 示例合约价格</p>
+              </div>
+              <div>
+                <strong class="price numeric">152.55</strong
+                ><span class="positive numeric">+1.37%</span>
+              </div>
+            </div>
+            <div class="type-scale">
+              <p><span>正文 16px</span>核对价格、数量与费用后再提交。</p>
+              <p><span>标签 14px</span><span class="label-example">限价（USD）</span></p>
+              <p>
+                <span>辅助 13px</span
+                ><span class="caption-example">缺失值用 —，已确认的零才显示 0。</span>
+              </p>
+            </div>
+          </section>
+          <section class="guide-section" aria-labelledby="controls-title">
+            <div class="section-title">
+              <h2 id="controls-title">按钮与输入状态</h2>
+              <p>可悬停或用 Tab 查看焦点。以下按钮仅展示样式。</p>
+            </div>
+            <div class="button-examples">
+              <button type="button" class="primary">主操作</button>
+              <button type="button" class="secondary">次操作</button>
+              <button type="button" class="secondary danger">危险操作</button>
+              <button type="button" disabled>暂不可用</button>
+            </div>
+            <p class="muted caption-example">禁用原因在按钮附近说明，不隐藏在悬浮提示里。</p>
+            <label class="field" for="invalid-example">数量（错误样式示例）</label>
+            <input
+              id="invalid-example"
+              value="0.000001"
+              readonly
+              aria-invalid="true"
+              aria-describedby="invalid-message"
+            />
+            <p class="error-text" id="invalid-message">小数位超过此市场允许的精度，请调整数量。</p>
+          </section>
+          <section class="guide-section" aria-labelledby="status-title">
+            <div class="section-title">
+              <h2 id="status-title">订单与异常状态</h2>
+              <p>颜色之外，始终提供文字解释。</p>
+            </div>
+            <div class="status-examples">
+              <span class="status info">挂单中</span
+              ><span class="status info">部分成交 · 0.10 / 0.20</span>
+              <span class="status success">已成交</span><span class="status neutral">已取消</span>
+              <span class="status warning">结果待核对</span
+              ><span class="status danger">订单未被接受</span>
+            </div>
+            <div class="notice warning">
+              <strong>报价已陈旧</strong>
+              <p>重新核对报价后再预览。已有委托仍按其实际状态处理。</p>
+            </div>
+            <div class="notice warning">
+              <strong>结果待核对，请勿重复提交</strong>
+              <p>系统会继续查询订单结果。未知不代表失败，也不会自动重发。</p>
+            </div>
+          </section>
+          <section class="guide-section" aria-labelledby="order-title">
+            <div class="section-title">
+              <h2 id="order-title">表格与对齐</h2>
+              <p>数值右对齐，方向与状态都有文字。</p>
+            </div>
+            <div
+              class="table-scroll"
+              tabindex="0"
+              role="region"
+              aria-label="示例委托表，可横向滚动"
+            >
+              <table>
+                <caption class="sr-only">
+                  合成委托示例，不是真实订单
+                </caption>
+                <thead>
+                  <tr>
+                    <th>市场</th>
+                    <th>方向</th>
+                    <th class="numeric">限价</th>
+                    <th class="numeric">数量</th>
+                    <th>状态</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>NVDA 永续</td>
+                    <td class="positive">买入</td>
+                    <td class="numeric">150.00</td>
+                    <td class="numeric">0.20</td>
+                    <td><span class="status info">挂单中</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+        <aside class="ticket" aria-labelledby="ticket-title">
+          <div class="ticket-heading">
+            <h2 id="ticket-title">交易</h2>
+            <span class="status info">组件示例</span>
+          </div>
+          <h3>NVDA 永续</h3>
+          <div class="segmented" aria-label="示例订单方向">
+            <button type="button" data-side="buy" aria-pressed="true">买入</button>
+            <button type="button" data-side="sell" aria-pressed="false">卖出</button>
+          </div>
+          <p class="order-type">限价</p>
+          <label class="field" for="sample-price">限价（USD）</label>
+          <input id="sample-price" value="150.00" readonly aria-describedby="sample-values-note" />
+          <label class="field" for="sample-quantity">数量（NVDA）</label>
+          <input id="sample-quantity" value="0.20" readonly aria-describedby="sample-values-note" />
+          <p class="caption-example muted" id="sample-values-note">固定示例值，用于比较样式。</p>
+          <dl class="summary">
+            <div>
+              <dt>示例可用测试 USDC</dt>
+              <dd class="numeric">1,000.00</dd>
+            </div>
+            <div>
+              <dt>订单金额</dt>
+              <dd class="numeric">30.00 USD</dd>
+            </div>
+          </dl>
+          <label class="check"><input type="checkbox" id="sample-reduce" />仅减仓</label>
+          <p class="muted caption-example">提交前核对价格、数量与费用。</p>
+          <button id="preview-button" type="button" class="primary full">预览买入</button>
+          <p class="caption-example muted">此按钮仅打开示例预览。</p>
+          <div class="account-example">
+            <h3>账户摘要（范围示例）</h3>
+            <dl class="summary">
+              <div>
+                <dt>Spot 总额</dt>
+                <dd class="numeric">1,000.00</dd>
+              </div>
+              <div>
+                <dt>占用</dt>
+                <dd class="numeric">0.00</dd>
+              </div>
+              <div>
+                <dt>本站保守可用额</dt>
+                <dd class="numeric">1,000.00</dd>
+              </div>
+            </dl>
+            <p class="caption-example muted">
+              账户摘要必须注明来源与范围，不能把当前 DEX 余额标成全账户总资产。
+            </p>
+          </div>
+        </aside>
+      </div>
+      <section class="guide-section" aria-labelledby="delivery-title">
+        <div class="section-title">
+          <h2 id="delivery-title">后续开发的对照基线</h2>
+          <p>样式规范与业务逻辑分别验证。</p>
+        </div>
+        <p>
+          桌面保留大图表与右侧交易面板；窄屏按行情、图表、交易、订单顺序重排。行情和订单使用真实数据，缺失值不补零，未实现工具不显示为可用。
+        </p>
+        <p class="muted">
+          图表绘图工具、更多周期、手机布局等需要在实际页面逐项验证。本页不是这些能力已经完成的证明。
+        </p>
+        <a href="VISUAL_GUIDELINES.md">阅读完整布局、状态和验收规则</a>
+      </section>
+    </main>
+    <footer class="guide-footer">StockPerp · 深海蓝 v1 · 规范与示例 · 未接入交易应用</footer>
+    <dialog id="preview-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-note">
+      <h2 id="dialog-title">示例订单预览</h2>
+      <p id="dialog-note" class="muted">仅演示视觉与焦点行为，不会发送任何请求。</p>
+      <dl class="summary">
+        <div>
+          <dt>市场</dt>
+          <dd>NVDA 永续</dd>
+        </div>
+        <div>
+          <dt>方向</dt>
+          <dd id="dialog-side">买入</dd>
+        </div>
+        <div>
+          <dt>限价 × 数量</dt>
+          <dd class="numeric">150.00 × 0.20</dd>
+        </div>
+        <div>
+          <dt>名义金额</dt>
+          <dd class="numeric">30.00 USD</dd>
+        </div>
+        <div>
+          <dt>仅减仓</dt>
+          <dd id="dialog-reduce">否</dd>
+        </div>
+      </dl>
+      <p class="notice">正式预览还必须展示已核对的费用、资金、账户设置和有效期。</p>
+      <form method="dialog"><button class="primary full">关闭示例</button></form>
+    </dialog>
+    <script>
+      const theme = getComputedStyle(document.documentElement);
+      for (const swatch of document.querySelectorAll('[data-token]')) {
+        const value = theme.getPropertyValue(swatch.dataset.token).trim();
+        swatch.querySelector('.color-chip').style.backgroundColor = value;
+        swatch.querySelector('code').textContent = value.toUpperCase();
+      }
+      let side = 'buy';
+      const preview = document.getElementById('preview-button');
+      const dialog = document.getElementById('preview-dialog');
+      for (const button of document.querySelectorAll('[data-side]')) {
+        button.addEventListener('click', () => {
+          side = button.dataset.side;
+          for (const option of document.querySelectorAll('[data-side]')) {
+            option.setAttribute('aria-pressed', String(option.dataset.side === side));
+          }
+          preview.textContent = side === 'buy' ? '预览买入' : '预览卖出';
+        });
+      }
+      preview.addEventListener('click', () => {
+        document.getElementById('dialog-side').textContent = side === 'buy' ? '买入' : '卖出';
+        document.getElementById('dialog-reduce').textContent = document.getElementById(
+          'sample-reduce',
+        ).checked
+          ? '是'
+          : '否';
+        dialog.showModal();
+      });
+      dialog.addEventListener('close', () => preview.focus());
+    </script>
+  </body>
+</html>

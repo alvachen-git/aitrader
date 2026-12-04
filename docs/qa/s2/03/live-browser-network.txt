@@ -1,0 +1,4 @@
+84. [GET] http://127.0.0.1:3150/?_rsc=n1ntndj4bPBGcSXL => [200] OK
+85. [GET] http://127.0.0.1:3150/?_rsc=OsF4ZC3DwlMkiVfD => [200] OK
+
+Note: 11 static requests not shown, run with "static" option to see them.

@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-12-02T13:23:17.624867+00:00",
+  "phase": "B - local testnet batch execution",
+  "buildId": "cO63npqQR2nsC6yonHU7p",
+  "checks": {
+    "unit": {
+      "command": "./pnpmw test",
+      "passed": 799,
+      "files": 56,
+      "log": "unit.log"
+    },
+    "browser_full": {
+      "command": "./pnpmw test:e2e:testnet",
+      "passed": 135,
+      "failed": 0,
+      "log": "full-e2e-final.log",
+      "note": "Full regression after recovery fixes, before final batch storage-error handling and narrow-layout adjustment."
+    },
+    "browser_final_batch": {
+      "command": "./pnpmw test:e2e:testnet tests/e2e-testnet/batch-trading.spec.ts",
+      "passed": 9,
+      "failed": 0,
+      "log": "batch-final.log",
+      "note": "Final served build; includes new storage failure case and updated editor screenshots."
+    },
+    "lint": {
+      "command": "./pnpmw lint",
+      "exitCode": 0,
+      "log": "lint.log"
+    },
+    "typecheck": {
+      "command": "./pnpmw typecheck",
+      "exitCode": 0,
+      "log": "typecheck.log"
+    },
+    "boundaries": {
+      "command": "./pnpmw check:boundaries",
+      "exitCode": 0,
+      "productionFiles": 107,
+      "log": "boundaries.log"
+    },
+    "build": {
+      "command": "./pnpmw build:testnet",
+      "exitCode": 0,
+      "log": "build-final.log"
+    },
+    "source_format": {
+      "command": "./pnpmw exec prettier --check apps packages scripts tests and changed documentation",
+      "exitCode": 0,
+      "log": "source-format.log"
+    },
+    "whole_workspace_format": {
+      "command": "./pnpmw format:check",
+      "exitCode": 1,
+      "log": "format.log",
+      "note": "49 generated snapshot/QA JSON artifacts require formatting; source and changed documentation pass. Unrelated historical snapshots were not rewritten."
+    }
+  },
+  "visuals": [
+    "output/playwright/batch-editor-desktop.png",
+    "output/playwright/batch-editor-390.png",
+    "output/playwright/batch-editor-320.png",
+    "output/playwright/batch-desktop.png",
+    "output/playwright/batch-390.png",
+    "output/playwright/batch-320.png"
+  ],
+  "syntheticLatency": [
+    {
+      "count": 10,
+      "receiptMs": 226,
+      "preflightReads": 1,
+      "writes": ["approveAgent", "order", "cancel"],
+      "batchSizes": [10, 10],
+      "environment": "Chromium synthetic wallet and exchange; not testnet latency"
+    },
+    {
+      "count": 50,
+      "receiptMs": 356,
+      "preflightReads": 1,
+      "writes": ["approveAgent", "order", "cancel"],
+      "batchSizes": [50, 50],
+      "environment": "Chromium synthetic wallet and exchange; not testnet latency"
+    },
+    {
+      "count": 100,
+      "receiptMs": 892,
+      "preflightReads": 1,
+      "writes": ["approveAgent", "order", "cancel"],
+      "batchSizes": [100, 100],
+      "environment": "Chromium synthetic wallet and exchange; not testnet latency"
+    }
+  ],
+  "realWalletBatchAcceptance": "NOT_RUN",
+  "realExchangeLatency": "NOT_MEASURED",
+  "productionDeployment": false,
+  "userWalletActions": false,
+  "remaining": [
+    "same-market GTC opening only; no batch reduce-only",
+    "no cross-market multi-leg strategy engine",
+    "no execution while browser is closed",
+    "real batch signing, sustained throughput, physical mobile and multiuser capacity not accepted"
+  ]
+}

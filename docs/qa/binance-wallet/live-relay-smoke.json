@@ -1,0 +1,14 @@
+{
+  "kind": "manual-browser-read-only-smoke",
+  "checkedAtUtc": "2026-11-29T13:19:04Z",
+  "sdk": "@binance/w3w-ethereum-provider@1.1.13",
+  "realRelay": true,
+  "realWalletAuthorized": false,
+  "qrVisible": true,
+  "parentPersistentSession": false,
+  "remainingFramesAfterCancel": 0,
+  "parentStorageItemsAfterCancel": 0,
+  "failedProbe": "wss://nbstream.binance.click/wallet-connector",
+  "result": "QR_READY_AND_CANCEL_VERIFIED",
+  "realWalletAcceptance": "NOT_RUN"
+}

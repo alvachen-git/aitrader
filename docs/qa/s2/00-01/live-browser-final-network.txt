@@ -1,0 +1,14 @@
+17. [GET] http://127.0.0.1:3150/ => [200] OK
+18. [GET] http://127.0.0.1:3150/_next/static/chunks/3-kgr6fwh72ya.css => [200] OK
+19. [GET] http://127.0.0.1:3150/_next/static/chunks/1j5aw_rqa9s2n.js => [200] OK
+20. [GET] http://127.0.0.1:3150/_next/static/chunks/0t9u82ptyo6sa.js => [200] OK
+21. [GET] http://127.0.0.1:3150/_next/static/chunks/04qe0cbwbhtxp.js => [200] OK
+22. [GET] http://127.0.0.1:3150/_next/static/chunks/turbopack-2u1d16houkiyo.js => [200] OK
+23. [GET] http://127.0.0.1:3150/_next/static/chunks/224dk-v0h2_ct.js => [200] OK
+24. [GET] http://127.0.0.1:3150/_next/static/chunks/1k6f8ape9t9bu.js => [200] OK
+25. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+26. [GET] http://127.0.0.1:3150/icon.svg?icon.2t2r-rqp3f0vu.svg => [200] OK
+27. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+28. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+29. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+30. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK

@@ -1,0 +1,16 @@
+[WebServer] (node:31742) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:31746) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:31752) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:6:1 › live public market, collapsible depth, price selection, deduplication and market isolation (926ms)
+  ✓  2 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:57:1 › public feed degrades on silence and reconnects without interfering with order sync (7.6s)
+  ✓  3 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:76:1 › mobile depth drawer, keyboard dismissal, no overflow and percent reduction controls (831ms)
+  ✓  4 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:30:3 › signed session, order, cancel, filled reduction and persistence 1440px (1.8s)
+  ✓  5 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:30:3 › signed session, order, cancel, filled reduction and persistence 390px (1.8s)
+
+  5 passed (15.8s)

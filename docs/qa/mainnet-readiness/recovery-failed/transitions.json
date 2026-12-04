@@ -1,0 +1,192 @@
+[
+  {
+    "page": 1,
+    "coin": "BTC",
+    "startedAt": 1796283597947,
+    "endedAt": 1796283709628,
+    "phases": [
+      {
+        "at": 1796283597947,
+        "phase": "connecting",
+        "reason": "startup",
+        "visible": true
+      },
+      {
+        "at": 1796283597968,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283598486,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283598545,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796283607093,
+        "phase": "degraded",
+        "reason": "book-stale",
+        "visible": true
+      },
+      {
+        "at": 1796283609093,
+        "phase": "degraded",
+        "reason": "stream-silent",
+        "visible": true
+      },
+      {
+        "at": 1796283634146,
+        "phase": "degraded",
+        "reason": "book-stale",
+        "visible": true
+      },
+      {
+        "at": 1796283639186,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796283706273,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283706572,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283706680,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:NVDA",
+    "startedAt": 1796283709628,
+    "endedAt": 1796283712214,
+    "phases": [
+      {
+        "at": 1796283709628,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796283709699,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283710017,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283710148,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:TSLA",
+    "startedAt": 1796283712214,
+    "endedAt": 1796283717575,
+    "phases": [
+      {
+        "at": 1796283712214,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796283712264,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283712565,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283712771,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:AMD",
+    "startedAt": 1796283717575,
+    "endedAt": 1796283722945,
+    "phases": [
+      {
+        "at": 1796283717575,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796283717631,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283718016,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "BTC",
+    "startedAt": 1796283722945,
+    "endedAt": 1796283739993,
+    "phases": [
+      {
+        "at": 1796283722945,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796283723014,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796283723457,
+        "phase": "connecting",
+        "reason": "baseline",
+        "visible": true
+      }
+    ]
+  }
+]

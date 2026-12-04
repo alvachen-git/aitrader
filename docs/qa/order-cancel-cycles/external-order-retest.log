@@ -1,0 +1,13 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/trading-realtime.spec.ts --grep 'external order notifications'
+[WebServer] (node:99204) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:99208) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:99245) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:224:1 › external order notifications refresh the exchange order list without creating local intents (9.1s)
+
+  1 passed (14.0s)

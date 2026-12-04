@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 3,
+  "buildId": "8SdvjMwyjAQE0uxh2p03T",
+  "sourceHash": "4e6302ae409e95ae99cccfab73bb28c020c15275ae7d97f30eca42103dd7ff04",
+  "network": "mainnet",
+  "scenario": "recovery",
+  "startedAt": "2026-12-03T07:39:57.671Z",
+  "requestedSeconds": 7200,
+  "observedSeconds": 141.017,
+  "runStatus": "COMPLETE",
+  "qualityStatus": "FAIL",
+  "qualityFailures": [
+    "DISPLAY_BUDGET_EXCEEDED",
+    "SOCKET_GROWTH",
+    "RECOVERY_THRESHOLD"
+  ],
+  "scope": "Public mainnet/testnet market only; no wallet, account, order, physical phone or operating-system sleep acceptance",
+  "marketQuality": [
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 111681,
+      "initialLiveMs": 598,
+      "eligibleMs": 111083,
+      "hiddenMs": 0,
+      "liveMs": 78583,
+      "liveRatio": 0.7074259787726295,
+      "longestGapMs": 32093,
+      "gapCount": 2,
+      "pass": false
+    },
+    {
+      "page": 1,
+      "coin": "xyz:NVDA",
+      "durationMs": 2586,
+      "initialLiveMs": 520,
+      "eligibleMs": 2066,
+      "hiddenMs": 0,
+      "liveMs": 2066,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:TSLA",
+      "durationMs": 5361,
+      "initialLiveMs": 557,
+      "eligibleMs": 4804,
+      "hiddenMs": 0,
+      "liveMs": 4804,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:AMD",
+      "durationMs": 5370,
+      "initialLiveMs": 441,
+      "eligibleMs": 4929,
+      "hiddenMs": 0,
+      "liveMs": 4929,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 17048,
+      "initialLiveMs": null,
+      "eligibleMs": 2048,
+      "hiddenMs": 0,
+      "liveMs": 0,
+      "liveRatio": 0,
+      "longestGapMs": 2048,
+      "gapCount": 1,
+      "pass": false
+    }
+  ],
+  "coverage": [
+    {
+      "page": 1,
+      "samples": 169,
+      "maxGapMs": 65030,
+      "pass": false
+    }
+  ],
+  "memory": [],
+  "requests": {
+    "started": 56,
+    "outcomes": {
+      "completed": 43,
+      "failed": 8,
+      "cancelled": 5
+    },
+    "overdue": 0,
+    "statuses": {
+      "200": 43
+    }
+  },
+  "unexpectedReads": [],
+  "maxTotalSockets": 3,
+  "pages": [
+    {
+      "id": 1,
+      "maxSockets": 3,
+      "maxReadsPerMinute": 37,
+      "closed": false
+    }
+  ],
+  "channels": {
+    "subscriptionResponse": 24,
+    "activeAssetCtx": 142,
+    "l2Book": 17,
+    "trades": 427,
+    "candle": 237,
+    "pong": 16
+  },
+  "render": {
+    "count": 469,
+    "p50Ms": 73.19999980926514,
+    "p95Ms": 88.19999980926514,
+    "maxMs": 94.59999990463257
+  },
+  "recoveries": [
+    {
+      "kind": "offline-30s",
+      "resumedAt": 1796283634082,
+      "freshBookAt": 1796283638687,
+      "recoveredAt": 1796283639190,
+      "pass": true
+    },
+    {
+      "kind": "page-freeze-60s",
+      "resumedAt": 1796283704216,
+      "freshBookAt": 1796283705515,
+      "recoveredAt": 1796283706251,
+      "pass": true
+    },
+    {
+      "kind": "reload",
+      "resumedAt": 1796283706251,
+      "freshBookAt": 1796283708764,
+      "recoveredAt": 1796283709628,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:NVDA",
+      "resumedAt": 1796283709628,
+      "freshBookAt": 1796283709808,
+      "recoveredAt": 1796283710212,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:TSLA",
+      "resumedAt": 1796283712214,
+      "freshBookAt": 1796283715250,
+      "recoveredAt": 1796283715572,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:AMD",
+      "resumedAt": 1796283717575,
+      "freshBookAt": 1796283720165,
+      "recoveredAt": 1796283720945,
+      "pass": true
+    },
+    {
+      "kind": "switch:BTC",
+      "resumedAt": 1796283722945,
+      "freshBookAt": 1796283727694,
+      "recoveredAt": null,
+      "pass": false
+    }
+  ],
+  "totalSamples": 169
+}

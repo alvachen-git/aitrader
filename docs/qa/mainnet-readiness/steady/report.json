@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "buildId": "8SdvjMwyjAQE0uxh2p03T",
+  "sourceHash": "6e8f03eac54f3b46a149af9d98ee0e6ef9e3690da610a22859788844d3442ec8",
+  "network": "mainnet",
+  "scenario": "steady",
+  "startedAt": "2026-12-03T05:06:02.161Z",
+  "requestedSeconds": 7200,
+  "observedSeconds": 7200.863,
+  "runStatus": "COMPLETE",
+  "qualityStatus": "PASS",
+  "qualityFailures": [],
+  "scope": "Public mainnet/testnet market only; no wallet, account, order, physical phone or operating-system sleep acceptance",
+  "marketQuality": [
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 1802076,
+      "initialLiveMs": 774,
+      "eligibleMs": 1801302,
+      "hiddenMs": 0,
+      "liveMs": 1801302,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:NVDA",
+      "durationMs": 1799796,
+      "initialLiveMs": 535,
+      "eligibleMs": 1799261,
+      "hiddenMs": 0,
+      "liveMs": 1799261,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:TSLA",
+      "durationMs": 1800083,
+      "initialLiveMs": 640,
+      "eligibleMs": 1799443,
+      "hiddenMs": 0,
+      "liveMs": 1799443,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:AMD",
+      "durationMs": 1799986,
+      "initialLiveMs": 849,
+      "eligibleMs": 1799137,
+      "hiddenMs": 0,
+      "liveMs": 1796839,
+      "liveRatio": 0.9987227209489883,
+      "longestGapMs": 2298,
+      "gapCount": 1,
+      "pass": true
+    }
+  ],
+  "memory": [
+    {
+      "page": 1,
+      "coin": "BTC",
+      "first": 7746012,
+      "last": 10017268,
+      "allowance": 33554432,
+      "checkpoints": 2,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:NVDA",
+      "first": 10009228,
+      "last": 10537656,
+      "allowance": 33554432,
+      "checkpoints": 2,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:TSLA",
+      "first": 10499508,
+      "last": 10589808,
+      "allowance": 33554432,
+      "checkpoints": 2,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:AMD",
+      "first": 10635408,
+      "last": 10625192,
+      "allowance": 33554432,
+      "checkpoints": 2,
+      "pass": true
+    }
+  ],
+  "requests": {
+    "started": 2147,
+    "outcomes": {
+      "completed": 2141,
+      "cancelled": 6
+    },
+    "overdue": 0,
+    "statuses": {
+      "200": 2141
+    }
+  },
+  "unexpectedReads": [],
+  "maxTotalSockets": 2,
+  "pages": [
+    {
+      "id": 1,
+      "maxSockets": 2,
+      "maxReadsPerMinute": 24,
+      "closed": false
+    }
+  ],
+  "channels": {
+    "subscriptionResponse": 16,
+    "activeAssetCtx": 7005,
+    "l2Book": 587,
+    "trades": 9886,
+    "candle": 5045
+  },
+  "render": {
+    "count": 18933,
+    "p50Ms": 69.59999990463257,
+    "p95Ms": 86.40000009536743,
+    "maxMs": 96.39999961853027
+  },
+  "recoveries": [],
+  "totalSamples": 7173
+}

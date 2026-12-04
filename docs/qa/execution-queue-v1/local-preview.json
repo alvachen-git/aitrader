@@ -1,0 +1,71 @@
+{
+  "url": "http://127.0.0.1:3150/trade",
+  "status": 200,
+  "buildId": "DrlRAhaC4qZ3vD13Peyp6",
+  "assets": [
+    {
+      "asset": "/_next/static/chunks/02n4oewsq0rd2.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/0c9m07r0ijerq.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/0q2dpnl8fdfyy.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/0rskidvuvpece.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/1b8e85anlwis1.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/1hm3anud-gya9.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/1z2qlfc5nx--o.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/1z_3t6ge01ca6.css",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/224dk-v0h2_ct.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/34q918_-sb-md.css",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/3xp8cyewmrz_4.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/4135skh0p8rec.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/42stup46v_pkx.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/44jff200q5pjj.js",
+      "status": 200
+    },
+    {
+      "asset": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "status": 200
+    }
+  ]
+}

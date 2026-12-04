@@ -1,0 +1,19 @@
+$ playwright test --config playwright.mainnet.config.ts --project=mainnet-preview
+[WebServer] (node:20339) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:20343) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:20379) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:20385) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 1 worker
+
+(node:20393) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:5:3 › preview is readable, correctly labelled and cannot sign or send 1440px (756ms)
+  ✓  2 [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:5:3 › preview is readable, correctly labelled and cannot sign or send 390px (717ms)
+  ✓  3 [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:44:1 › diagnostic download exports timing aggregates without wallet or order contents (577ms)
+
+  3 passed (10.0s)

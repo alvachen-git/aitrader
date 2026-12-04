@@ -1,0 +1,56 @@
+{
+  "provenance": "Synthetic S2-02 validation context. No account query or wallet call. openingStatus is artificial test evidence, not a statement about any live market.",
+  "now": 1800000000000,
+  "draft": { "side": "buy", "price": "60000", "quantity": "0.001", "reduceOnly": false },
+  "context": {
+    "scope": {
+      "network": "testnet",
+      "walletId": "synthetic-wallet",
+      "account": "0x0000000000000000000000000000000000000001"
+    },
+    "market": {
+      "reference": {
+        "key": { "network": "testnet", "dex": "", "coin": "BTC" },
+        "assetId": 3,
+        "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "szDecimals": 5,
+      "maxLeverage": 40,
+      "marginConstraint": "unspecified",
+      "isDelisted": false,
+      "collateral": "synthetic-usdc-token"
+    },
+    "metadataReceivedAtMs": 1799999999000,
+    "generation": 1,
+    "book": {
+      "reference": {
+        "key": { "network": "testnet", "dex": "", "coin": "BTC" },
+        "assetId": 3,
+        "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "receivedAtMs": 1799999999500,
+      "sourceAtMs": 1799999999000,
+      "bid": "60000",
+      "ask": "60010"
+    },
+    "account": {
+      "scope": {
+        "network": "testnet",
+        "walletId": "synthetic-wallet",
+        "account": "0x0000000000000000000000000000000000000001"
+      },
+      "reference": {
+        "key": { "network": "testnet", "dex": "", "coin": "BTC" },
+        "assetId": 3,
+        "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "receivedAtMs": 1799999999500,
+      "revision": "synthetic-account-1",
+      "mode": "standard",
+      "marginType": "cross",
+      "leverage": 10,
+      "positionSize": "0.5"
+    },
+    "openingStatus": "allowed"
+  }
+}

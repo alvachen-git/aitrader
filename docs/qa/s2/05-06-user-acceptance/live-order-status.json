@@ -1,0 +1,13 @@
+{
+  "recordedAtUtc": "2026-11-30T14:28:06.906960+00:00",
+  "network": "testnet",
+  "source": "orderStatus for two user-provided screenshot orders",
+  "results": [
+    { "queryResult": "order", "market": "BTC", "status": "canceled", "side": "B" },
+    { "queryResult": "order", "market": "BTC", "status": "filled", "side": "B" }
+  ],
+  "userInfoReads": 2,
+  "exchangeWrites": 0,
+  "walletRequests": 0,
+  "identifiersAndBalances": "not retained"
+}

@@ -1,0 +1,13 @@
+[WebServer] (node:22489) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:22493) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:22499) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:30:3 › signed session, order, cancel, filled reduction and persistence 1440px (2.2s)
+  ✓  2 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:30:3 › signed session, order, cancel, filled reduction and persistence 390px (1.8s)
+
+  2 passed (8.0s)

@@ -1,0 +1,218 @@
+.sp-dialog.sp-account-dialog {
+  width: min(420px, calc(100vw - 32px));
+  padding: 28px;
+  border-color: var(--sp-line-subtle);
+  border-radius: 12px;
+  background: var(--sp-bg-panel);
+}
+.sp-account-dialog h2 {
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 600;
+  margin-right: 32px;
+}
+.sp-account-dialog .sp-wallet-intro {
+  margin: 8px 0 24px;
+  font-size: 14px;
+}
+.sp-account-dialog .sp-dialog-close {
+  top: 15px;
+  right: 15px;
+  padding: 0;
+}
+.sp-wallet-list {
+  display: grid;
+  gap: 10px;
+}
+.sp-account-dialog .sp-wallet-option {
+  width: 100%;
+  min-height: 72px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: var(--sp-bg-input);
+}
+.sp-account-dialog .sp-wallet-option:hover:not(:disabled) {
+  border-color: var(--sp-line-control);
+  background: var(--sp-bg-hover);
+}
+.sp-wallet-logo {
+  display: grid;
+  place-items: center;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+}
+.sp-wallet-logo img {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+.sp-wallet-logo > svg {
+  width: 28px;
+  height: 28px;
+  color: var(--sp-text-secondary);
+}
+.sp-wallet-option-label {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sp-wallet-option-label strong {
+  font-size: 16px;
+  font-weight: 500;
+}
+.sp-wallet-option-label small {
+  color: var(--sp-text-secondary);
+  font-size: 12px;
+}
+.sp-wallet-arrow,
+.sp-wallet-spinner {
+  margin-left: auto;
+  flex: 0 0 16px;
+  color: var(--sp-text-secondary);
+}
+.sp-wallet-spinner {
+  animation: sp-wallet-wait 1s linear infinite;
+}
+@keyframes sp-wallet-wait {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.sp-account-dialog .sp-wallet-footnote {
+  font-size: 12px;
+  color: var(--sp-text-secondary);
+  text-align: center;
+  margin: 22px 0 0;
+}
+.sp-wallet-wait {
+  margin-top: 20px;
+  text-align: center;
+  color: var(--sp-text-secondary);
+}
+.sp-wallet-wait p {
+  font-size: 14px;
+}
+.sp-account-dialog .sp-wallet-text-button,
+.sp-account-dialog .sp-wallet-disconnect {
+  background: none;
+  border-color: transparent;
+  color: var(--sp-text-secondary);
+}
+.sp-wallet-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0 24px;
+  border-bottom: 1px solid var(--sp-line-subtle);
+}
+.sp-wallet-identity > div {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+.sp-wallet-identity strong {
+  font-size: 15px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.sp-wallet-identity span:not(.sp-wallet-logo) {
+  font-size: 13px;
+  color: var(--sp-text-secondary);
+}
+.sp-wallet-identity small {
+  color: var(--sp-positive);
+  font-size: 11px;
+  margin-left: 5px;
+}
+.sp-account-dialog .sp-wallet-copy {
+  margin-left: auto;
+  min-width: 44px;
+  padding: 8px;
+  background: none;
+  border-color: transparent;
+}
+.sp-wallet-enable {
+  padding-top: 24px;
+}
+.sp-wallet-enable h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--sp-text-primary);
+}
+.sp-wallet-enable p {
+  margin: 8px 0 20px;
+  color: var(--sp-text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.sp-account-dialog .sp-wallet-primary {
+  width: 100%;
+  min-height: 48px;
+  background: var(--sp-brand);
+  color: var(--sp-on-brand);
+  border-color: transparent;
+  font-weight: 600;
+}
+.sp-account-dialog .sp-wallet-primary:hover:not(:disabled) {
+  background: var(--sp-brand-hover);
+}
+.sp-account-dialog .sp-wallet-secondary {
+  width: 100%;
+  margin-top: 6px;
+  background: none;
+  border-color: transparent;
+  color: var(--sp-text-secondary);
+}
+.sp-wallet-details {
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--sp-text-secondary);
+}
+.sp-wallet-details summary {
+  cursor: pointer;
+  padding: 12px 0;
+  min-height: 44px;
+}
+.sp-wallet-details p {
+  margin: 0 0 12px;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.sp-wallet-details a {
+  display: inline-block;
+  padding: 4px 0 12px;
+}
+.sp-account-dialog .sp-wallet-disconnect {
+  margin-top: 8px;
+  width: 100%;
+  border-top: 1px solid var(--sp-line-subtle);
+  border-radius: 0;
+  padding-top: 16px;
+}
+.sp-account-dialog .sp-wallet-error {
+  margin: 18px 0 0;
+  color: var(--sp-negative);
+  font-size: 14px;
+}
+@media (max-width: 400px) {
+  .sp-dialog.sp-account-dialog {
+    padding: 24px 20px;
+  }
+  .sp-account-dialog .sp-wallet-option {
+    padding: 12px;
+    gap: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-wallet-spinner {
+    animation: none;
+  }
+}

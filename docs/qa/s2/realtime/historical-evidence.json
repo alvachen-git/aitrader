@@ -1,0 +1,162 @@
+{
+  "checked": 39,
+  "mismatches": [],
+  "files": [
+    {
+      "path": "docs/qa/s2/xyz-opening/REPORT.md",
+      "sha256": "e0979f05562c07cb3863910221fb01938c93bab19ac43f495f614c3795949939"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/live-preview-redacted.json",
+      "sha256": "18a27dd2a5e1cdb9e44ae7fa8858fa4a30998eb41f41fccb99983efd170cc07e"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/live-public-check.json",
+      "sha256": "69961e17057209422c46fa24ee40a423e1aab47c0d134b65715f67363159de1a"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/boundaries.log",
+      "sha256": "29057b50daf99c744b2267e9712ed07de539d7ba33455f0fcbcdd66993c7eabd"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/browser-final.log",
+      "sha256": "03543b2dfd67005e1cb031db11972ce46859a3cd048a25725328881ba74cb570"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/browser-full.log",
+      "sha256": "fb1ec9bce1f8a7d50abaffa37e0841efa9debaacb2e7f53a1abb6236f4d28085"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/build.log",
+      "sha256": "48d3eb621c9c3ecc0f61f8312f88249ea95da31ca98a91cf90423a14e647e173"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/format.log",
+      "sha256": "1d66faad74f5e8709353f7288592866bd3a9095da1174a916e7aa632949971e2"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/lint.log",
+      "sha256": "960f1eb37ac4d28430af9bef2c98f32333254854ffde619330f53d373ce0f632"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/typecheck.log",
+      "sha256": "6dbf4f2e988167ab6b801bfd6b94a829e8c7276e7504821cc0790a0c1ec993e6"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/unit.log",
+      "sha256": "250175309015c6f60e9e2e60a5a566090f1f2a77756d8d70f6fd9c9c6cc823d0"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/00-perpDexs.json",
+      "sha256": "70c5be62ad3d78e5f78d6d791ec46c645070f9e310ff38d64498f7239ddf358a"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/01-meta.json",
+      "sha256": "ad47fc5a2a31bb8cf6cca01a30e712ac7f381458d03b9228ee4b21964acd97c9"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/02-metaAndAssetCtxs.json",
+      "sha256": "b4007abce2b1f8485862ca49d3ac68b76f8f38301888dd686b3ab5c61639288d"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/03-perpDexLimits.json",
+      "sha256": "15d176edb70ff614c2ee71e083082943de8f50253331306cf5b320033ecac307"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/04-perpsAtOpenInterestCap.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/05-l2Book.json",
+      "sha256": "51e201a222177ce6883807cf16e3a67a0c9fa9d433e9b5ae3a6b27f71ab5bfee"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/06-l2Book.json",
+      "sha256": "55a48a3653eb8e6be98d35fdc27fbf9eb02f614a361e23234ce9bec80acc352d"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/07-l2Book.json",
+      "sha256": "7177f6860c522d89b9ff19361c86de968a7c15fc748e337c6b440e40256179fc"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/manifest.json",
+      "sha256": "96315de6ee7565ddcc56f39124e969bacdc77bd2b70ab34069ffedd53dc79ef8"
+    },
+    {
+      "path": "docs/qa/s2/xyz-user-acceptance/USER_ACCEPTANCE.md",
+      "sha256": "f6ea7689736510b667356454f9f462ed90259a098a04c1acd7ffcae095b6a653"
+    },
+    {
+      "path": "docs/qa/s2/xyz-user-acceptance/order-status-redacted.json",
+      "sha256": "00b0d1d2faf6d2a015c7b167044dfe636c4eaa647b4c274bf0ca375eec364c08"
+    },
+    {
+      "path": "output/playwright/s2-xyz-AMD-390.png",
+      "sha256": "10ec34736b4332a6ab8bf73ff086180c0956768481ddc9f8720d7c6a7ee9103a"
+    },
+    {
+      "path": "output/playwright/s2-xyz-NVDA-1440.png",
+      "sha256": "c5b51d0abb79d4eb4841bf757d5ce2ad64cd70554b2c2ea6f2fb7509c80cb776"
+    },
+    {
+      "path": "output/playwright/s2-xyz-TSLA-390.png",
+      "sha256": "4f3267a6a0c62561d8c19f293a9f03863bd4108e2f6d985434687571467834b2"
+    },
+    {
+      "path": "output/playwright/s2-xyz-funds-preview-mobile.png",
+      "sha256": "27cedf5cc8cf6d548c1e71dfe0ff86a266e5eded22626ac5b215808f574cbd23"
+    },
+    {
+      "path": "output/playwright/s2-xyz-margin-isolated.png",
+      "sha256": "77c288a5114cb8fb7e271428f0f39c090eb107c1e503b7ca7c387f3b3f0d4749"
+    },
+    {
+      "path": "output/playwright/s2-xyz-margin-zero-mobile.png",
+      "sha256": "509a415c2a7d8933640c4ce351a76c1c810b2db2ff3f46c168b1afe85e50dfd7"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-baseline-desktop.png",
+      "sha256": "1dd31c82450394150fb15662804aa26ffdb3f10d966a90f9b9d2100f6abdd3e3"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-baseline-mobile.png",
+      "sha256": "dbdb39c80636e64ec28ef42a08c3eab2213e8a2ccf920c29faf24fca393b9360"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-draft-1440.png",
+      "sha256": "105561cf8f7ce14f86f7904c3bf584037ec93abb7c5a431729f441dd486f0d1e"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-draft-390.png",
+      "sha256": "4cb9bca3a45350ef7a3da98ed7b8317aee7a678a97016ee1c382daabee78dbd5"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-recovery-1440.png",
+      "sha256": "dd7233c5e59e5ac7e92afe01e3fe813b23732acb6c4e850cb4cfefeac9d39563"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-recovery-390.png",
+      "sha256": "4781c5241701983de8528b64174b1dfda7c961e2355fa183eab9038322b32704"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-signing-1440.png",
+      "sha256": "af7173e2293b19c9d135ab273ebb4974dcc872df576cff73721b419906c1d68d"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-signing-390.png",
+      "sha256": "47b040a8eee39c8c6bab5cf43584b9fc0d2d003f739c569f6ff5af7cb7edb9df"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-signing-qr-390.png",
+      "sha256": "b3add12635ac5b3e1a1bbdbcc8c3f17650a5d0039c09e26d59246e53e47084dc"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-trade-1440.png",
+      "sha256": "5e454055a3d34b56d16b0cff28bac472e2d6ae5499a1e02dc6426d330bc4ccee"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-trade-390.png",
+      "sha256": "9cfca5fd3c0e29c65a2f5ed7ec192615f85f31e5c1c0ba7e44be909ae31a5d35"
+    }
+  ]
+}

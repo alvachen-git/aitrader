@@ -1,0 +1,39 @@
+{
+  "network": "testnet",
+  "endpoint": "https://api.hyperliquid-testnet.xyz/info",
+  "request": {
+    "type": "l2Book",
+    "coin": "xyz:TSLA"
+  },
+  "startedAtMs": 1796035441302,
+  "receivedAtMs": 1796035441517,
+  "data": {
+    "coin": "xyz:TSLA",
+    "time": 1796035441094,
+    "levels": [
+      [
+        {
+          "px": "254.91",
+          "sz": "0.078",
+          "n": 1
+        },
+        {
+          "px": "166.35",
+          "sz": "0.1",
+          "n": 1
+        },
+        {
+          "px": "100.0",
+          "sz": "0.11",
+          "n": 1
+        },
+        {
+          "px": "95.0",
+          "sz": "0.115",
+          "n": 1
+        }
+      ],
+      []
+    ]
+  }
+}

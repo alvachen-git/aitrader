@@ -1,0 +1,41 @@
+{
+  "kind": "manual-account-header-screenshot-followup",
+  "receivedDate": "2026-11-30",
+  "clientTimeZone": "Asia/Shanghai",
+  "captureTimeFromFilename": "2026-11-30 17:24:56 (filename label, not independently verified)",
+  "observation": {
+    "evidenceType": "USER_SUPPLIED_SCREENSHOT",
+    "sourceFileName": "截屏2026-11-30 下午5.24.56.png",
+    "sourceSha256": "cdaab6c0242c8bd369923a3d9dd0cef84624620d84497b23a68c6c6ca09cc069",
+    "rawImageCopiedToRepository": false,
+    "page": "http://127.0.0.1:3000/account",
+    "walletDisplayLabel": "Binance Wallet（擴充功能 / App 內建）",
+    "walletStatus": "connected",
+    "rawMode": "unifiedAccount",
+    "effectiveMode": "unified",
+    "balanceSource": "spot",
+    "selectedCoin": "xyz:NVDA",
+    "syncStatus": "DEGRADED",
+    "activeSubscriptions": 6,
+    "acknowledgedSubscriptions": 5,
+    "error": "INVALID_ACCOUNT_FRAME",
+    "privacy": "Address is redacted by user and was not recovered. No financial values, account identifiers or credentials recorded.",
+    "limitation": "User-supplied screenshot before fix; not developer-operated real-wallet verification or after-fix acceptance."
+  },
+  "attribution": {
+    "previousCrop": "docs/qa/s1-07/account-screenshot-2026-11-30-171941.json",
+    "accountLabel": "Unified",
+    "basis": "User supplied header following request for account-header details; context only, addresses not compared."
+  },
+  "acceptanceDecision": {
+    "walletAndUnifiedModeVisible": true,
+    "knownSyncDefect": "INVALID_ACCOUNT_FRAME / 5 of 6 acknowledgements",
+    "postFixRealAccountRetest": "NOT_RUN",
+    "ac30Overall": "NOT_RUN"
+  },
+  "previousEvidence": {
+    "path": "docs/qa/s1-07/account-screenshot-2026-11-30-171941.json",
+    "sha256": "e2adbc2d9c1e8a616fd4a22d8b819db7076d9a62a85407349408bfef350b1e71",
+    "preserved": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@stockperp/domain",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "decimal.js": "10.6.0"
+  }
+}

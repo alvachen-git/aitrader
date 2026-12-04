@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 4,
+  "buildId": "cwK5vNjGOqrM2VaG68Vc5",
+  "sourceHash": "2f08c1226cf97a81a3947919791401e137c2b51df9e2bcfa9a7ae0a3cef40fd2",
+  "network": "mainnet",
+  "scenario": "recovery",
+  "startedAt": "2026-12-03T13:24:14.447Z",
+  "requestedSeconds": 120,
+  "observedSeconds": 119.171,
+  "runStatus": "COMPLETE",
+  "qualityStatus": "PASS",
+  "qualityFailures": [],
+  "scope": "Public mainnet/testnet market only; no wallet, account, order, physical phone or operating-system sleep acceptance",
+  "marketQuality": [
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 109462,
+      "initialLiveMs": 771,
+      "eligibleMs": 108691,
+      "hiddenMs": 0,
+      "liveMs": 76878,
+      "liveRatio": 0.7073078727769548,
+      "longestGapMs": 31098,
+      "gapCount": 2,
+      "pass": false
+    },
+    {
+      "page": 1,
+      "coin": "xyz:NVDA",
+      "durationMs": 2844,
+      "initialLiveMs": 724,
+      "eligibleMs": 2120,
+      "hiddenMs": 0,
+      "liveMs": 2120,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:TSLA",
+      "durationMs": 2556,
+      "initialLiveMs": 499,
+      "eligibleMs": 2057,
+      "hiddenMs": 0,
+      "liveMs": 2057,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:AMD",
+      "durationMs": 2841,
+      "initialLiveMs": 608,
+      "eligibleMs": 2233,
+      "hiddenMs": 0,
+      "liveMs": 2233,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 2564,
+      "initialLiveMs": 511,
+      "eligibleMs": 2053,
+      "hiddenMs": 0,
+      "liveMs": 2053,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    }
+  ],
+  "coverage": [
+    {
+      "page": 1,
+      "samples": 84,
+      "maxGapMs": 65014,
+      "pass": false
+    }
+  ],
+  "memory": [],
+  "requests": {
+    "started": 55,
+    "outcomes": {
+      "completed": 47,
+      "failed": 8
+    },
+    "overdue": 0,
+    "statuses": {
+      "200": 47
+    }
+  },
+  "unexpectedReads": [],
+  "maxTotalSockets": 1,
+  "closedTabProof": null,
+  "pages": [
+    {
+      "id": 1,
+      "maxSockets": 1,
+      "maxReadsPerDocumentMinute": 20,
+      "maxReadsPerMinuteAcrossReload": 36,
+      "documents": 2,
+      "closed": false
+    }
+  ],
+  "channels": {
+    "subscriptionResponse": 24,
+    "activeAssetCtx": 121,
+    "l2Book": 16,
+    "trades": 590,
+    "candle": 246,
+    "pong": 16
+  },
+  "render": {
+    "acceptanceScope": "diagnostic-only; recovery latency is gated separately",
+    "count": 453,
+    "p50Ms": 65.40000009536743,
+    "p95Ms": 84.7999997138977,
+    "maxMs": 101.90000009536743
+  },
+  "recoveries": [
+    {
+      "kind": "offline-30s",
+      "resumedAt": 1796304291008,
+      "freshBookAt": 1796304294764,
+      "recoveredAt": 1796304295312,
+      "pass": true
+    },
+    {
+      "kind": "page-freeze-60s",
+      "resumedAt": 1796304360324,
+      "freshBookAt": 1796304362872,
+      "recoveredAt": 1796304363367,
+      "pass": true
+    },
+    {
+      "kind": "reload",
+      "resumedAt": 1796304363367,
+      "freshBookAt": 1796304363888,
+      "recoveredAt": 1796304364270,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:NVDA",
+      "resumedAt": 1796304364270,
+      "freshBookAt": 1796304364497,
+      "recoveredAt": 1796304365113,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:TSLA",
+      "resumedAt": 1796304367114,
+      "freshBookAt": 1796304367241,
+      "recoveredAt": 1796304367669,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:AMD",
+      "resumedAt": 1796304369670,
+      "freshBookAt": 1796304369963,
+      "recoveredAt": 1796304370510,
+      "pass": true
+    },
+    {
+      "kind": "switch:BTC",
+      "resumedAt": 1796304372511,
+      "freshBookAt": 1796304372671,
+      "recoveredAt": 1796304373075,
+      "pass": true
+    }
+  ],
+  "totalSamples": 84
+}

@@ -1,0 +1,12 @@
+{
+  "capturedAt": "2026-12-02T07:09:00.625645+00:00",
+  "buildId": "1HNuGkKPtI7ZWf1iXhtOt",
+  "url": "http://127.0.0.1:3150/trade",
+  "publicMarketStatus": "LIVE",
+  "walletConnected": false,
+  "signedActions": 0,
+  "consoleErrors": 0,
+  "consoleWarnings": 0,
+  "observation": "Real public testnet chart displayed. Brief snapshot/degraded state observed, then LIVE again. Short read-only check, not a soak.",
+  "screenshot": "output/playwright/indexed-execution-v1/public-3150.png"
+}

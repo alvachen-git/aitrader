@@ -1,0 +1,13 @@
+{
+  "checkedAtUtc": "2026-12-01T03:01:39.784Z",
+  "status": "READ_ONLY_PREVIEW_PASS",
+  "coin": "xyz:NVDA",
+  "mode": "unified",
+  "marginType": "cross",
+  "xyzChecks": true,
+  "previewNotExpired": true,
+  "infoReads": 14,
+  "walletRequests": 0,
+  "exchangeWrites": 0,
+  "note": "Existing user-provided account, read-only preview; no wallet signature or order submission; address, balances, positions and full response omitted."
+}

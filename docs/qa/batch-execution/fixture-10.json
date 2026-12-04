@@ -1,0 +1,15 @@
+{
+  "count": 10,
+  "receiptMs": 224,
+  "preflightReads": 1,
+  "writes": [
+    "approveAgent",
+    "order",
+    "cancel"
+  ],
+  "batchSizes": [
+    10,
+    10
+  ],
+  "environment": "Chromium synthetic wallet and exchange; not testnet latency"
+}

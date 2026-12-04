@@ -1,0 +1,9 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  esbuild: true
+  sharp: true
+  '@tailwindcss/oxide': true
+patchedDependencies:
+  '@binance/w3w-utils@1.1.8': patches/@binance__w3w-utils@1.1.8.patch

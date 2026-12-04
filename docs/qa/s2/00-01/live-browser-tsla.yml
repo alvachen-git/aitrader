@@ -1,0 +1,42 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - strong [ref=e4]: StockPerp.
+      - generic [ref=e5]: Testnet · 只讀
+    - generic [ref=e6]:
+      - paragraph [ref=e7]: S2 / 測試網環境核對
+      - heading "交易測試，從資料開始。" [level=1] [ref=e8]
+      - paragraph [ref=e9]: 獨立測試網的公開市場與委託簿快照。簽名、下單、撤單和減倉將在後續工作包開放。
+      - paragraph [ref=e10]: 資料來源：api.hyperliquid-testnet.xyz · 本頁不連接錢包
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - text: 測試市場
+        - combobox "測試市場" [ref=e13] [cursor=pointer]
+      - button "重新核對市場" [ref=e14] [cursor=pointer]
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - heading "xyz:TSLA" [level=2] [ref=e130]
+        - generic [ref=e21]: xyz
+      - generic [ref=e22]:
+        - generic [ref=e23]
+        - generic [ref=e26]
+        - generic [ref=e29]
+        - generic [ref=e32]
+      - paragraph [ref=e35]:
+        - text: 保證金模式：
+        - strong [ref=e36]: default
+        - text: · 僅逐倉：否 · 已下架：否
+      - group [ref=e37]:
+        - generic "市場核對資訊" [ref=e38] [cursor=pointer]
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - heading "委託簿快照" [level=2] [ref=e41]
+        - button "更新快照" [ref=e42] [cursor=pointer]
+      - paragraph [ref=e43]: 手動更新；30 秒後標示陳舊。單邊或空盤不補造價格。
+      - paragraph [ref=e132]: 已取得快照 · 接收 下午6:50:31 · 來源 下午6:50:31
+      - paragraph [ref=e133]: 單邊委託簿
+      - generic [ref=e134]:
+        - generic [ref=e135]
+        - generic [ref=e155]
+    - generic [ref=e16]: 測試網市場存在或有報價，不代表已完成交易驗證。原有主網只讀入口仍獨立運行於 3000 端口。
+  - alert [ref=e17]

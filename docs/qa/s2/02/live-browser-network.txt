@@ -1,0 +1,11 @@
+39. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+40. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+41. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+42. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+43. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+44. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+45. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+46. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+47. [POST] https://api.hyperliquid-testnet.xyz/info => [200] OK
+
+Note: 8 static requests not shown, run with "static" option to see them.

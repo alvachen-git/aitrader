@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 4,
+  "buildId": "X24SZTzxW6tWAxcFtScg0",
+  "sourceHash": "f16a3efcefcc84d713503804853ed2492b1fcd55f3b6489624f27055db802ccf",
+  "network": "mainnet",
+  "scenario": "background",
+  "startedAt": "2026-12-03T08:01:23.909Z",
+  "requestedSeconds": 7200,
+  "observedSeconds": 35.17,
+  "runStatus": "COMPLETE",
+  "qualityStatus": "PASS",
+  "qualityFailures": [],
+  "scope": "Public mainnet/testnet market only; no wallet, account, order, physical phone or operating-system sleep acceptance",
+  "marketQuality": [
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 36680,
+      "initialLiveMs": 889,
+      "eligibleMs": 4460,
+      "hiddenMs": 31331,
+      "liveMs": 4091,
+      "liveRatio": 0.9172645739910313,
+      "longestGapMs": 369,
+      "gapCount": 1,
+      "pass": false
+    }
+  ],
+  "coverage": [
+    {
+      "page": 1,
+      "samples": 47,
+      "maxGapMs": 1187,
+      "pass": true
+    }
+  ],
+  "memory": [],
+  "requests": {
+    "started": 9,
+    "outcomes": {
+      "completed": 9
+    },
+    "overdue": 0,
+    "statuses": {
+      "200": 9
+    }
+  },
+  "unexpectedReads": [],
+  "maxTotalSockets": 1,
+  "pages": [
+    {
+      "id": 1,
+      "maxSockets": 1,
+      "maxReadsPerDocumentMinute": 9,
+      "maxReadsPerMinuteAcrossReload": 9,
+      "documents": 1,
+      "closed": false
+    }
+  ],
+  "channels": {
+    "subscriptionResponse": 8,
+    "activeAssetCtx": 6,
+    "l2Book": 2,
+    "trades": 14,
+    "candle": 10
+  },
+  "render": {
+    "count": 25,
+    "p50Ms": 71.5,
+    "p95Ms": 95.39999961853027,
+    "maxMs": 121.7999997138977
+  },
+  "recoveries": [
+    {
+      "kind": "visible-after-hidden-30s",
+      "resumedAt": 1796284918033,
+      "freshBookAt": 1796284921087,
+      "recoveredAt": 1796284921862,
+      "pass": true
+    }
+  ],
+  "totalSamples": 47
+}

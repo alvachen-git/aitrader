@@ -1,0 +1,25 @@
+[WebServer] (node:25512) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:25516) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 12 tests using 1 worker
+
+(node:25526) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:6:1 › home shows public testnet charts without connecting or signing, and switches market identity (1.0s)
+  ✓   2 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:47:1 › approved terminal layout, account and preview focus, responsive order ticket and records (1.9s)
+  ✓   3 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:116:1 › quote freshness expires without mislabeling order synchronization (296ms)
+  ✓   4 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:128:1 › chart fills released space and market picker remains the single keyboard-accessible entry (973ms)
+  ✓   5 [testnet-chromium] › tests/e2e-testnet/order-experience.spec.ts:39:1 › canceled orders include exchange history, filter/pagination and failures never become an empty history (689ms)
+  ✓   6 [testnet-chromium] › tests/e2e-testnet/order-experience.spec.ts:74:1 › order report paints before slow HTTP receipt/account reads and cancellation is immediately discoverable (834ms)
+  ✓   7 [testnet-chromium] › tests/e2e-testnet/order-experience.spec.ts:122:1 › warm WebSocket sends signed submit/cancel once; a lost reply never falls back to HTTP (1.0s)
+  ✓   8 [testnet-chromium] › tests/e2e-testnet/order-experience.spec.ts:140:1 › account invalidation clears pushed/history data and pending history cannot repopulate it (414ms)
+  ✓   9 [testnet-chromium] › tests/e2e-testnet/trade-history.spec.ts:30:1 › exchange trade history includes external fills, deduplicates and filters exact markets across reconnect (1.1s)
+  ✓  10 [testnet-chromium] › tests/e2e-testnet/trade-history.spec.ts:74:1 › failed history keeps previous rows, recovers and new external fill push updates without a local intent (8.9s)
+  ✓  11 [testnet-chromium] › tests/e2e-testnet/trade-history.spec.ts:103:1 › accepted order unlocks immediately while account refresh is slow, with a separate fills view (776ms)
+(node:25773) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  12 [testnet-chromium] › tests/e2e-testnet/slow-feedback.spec.ts:24:1 › slow submission and cancellation remain readable and interactive (15.1s)
+
+  12 passed (38.8s)

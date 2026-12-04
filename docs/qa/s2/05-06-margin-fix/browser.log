@@ -1,0 +1,30 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/trading.spec.ts tests/e2e-testnet/trading-margin.spec.ts
+[WebServer] (node:1820) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:1824) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 18 tests using 1 worker
+
+(node:1830) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:28:3 › isolated BTC disabled: conservative mark reserve, exact funded boundary and signed order (1.3s)
+  ✓   2 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:28:3 › isolated BTC unifiedAccount: conservative mark reserve, exact funded boundary and signed order (943ms)
+  ✓   3 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:58:1 › zero isolated funds show faucet guidance beside the form, then recover after refresh (618ms)
+  ✓   4 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:93:3 › changed marginType between preview and confirmation requires a fresh review (722ms)
+  ✓   5 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:93:3 › changed leverage between preview and confirmation requires a fresh review (700ms)
+  ✓   6 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:93:3 › changed mode between preview and confirmation requires a fresh review (720ms)
+  ✓   7 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:110:1 › unified spot funds still bound isolated openings (420ms)
+  ✓   8 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:121:1 › zero withdrawable funds do not block verified isolated reduction (807ms)
+  ✓   9 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:28:3 › signed session, order, cancel, filled reduction and persistence 1440px (1.9s)
+  ✓  10 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:28:3 › signed session, order, cancel, filled reduction and persistence 390px (1.9s)
+  ✓  11 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:75:1 › lost response recovers across refresh without resending or retaining the session key (855ms)
+  ✓  12 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:91:1 › unknownOid remains unresolved and blocks duplicate new orders after reauthorization (1.3s)
+  ✓  13 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:109:1 › partial fills survive recovery, duplicate fill replay and cancellation (1.1s)
+  ✓  14 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:125:1 › wallet refusal and inadequate funds do not submit orders (565ms)
+  ✓  15 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:140:1 › unsupported stock opening, excessive size, stale preview, mainnet CSP and no automatic trade (1.1s)
+  ✓  16 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:176:1 › Binance App encrypted relay approves session on chain 1 and places a test order (6.1s)
+  ✓  17 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:197:1 › storage failure blocks sending; changed wallet invalidates ready session (689ms)
+  ✓  18 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:220:1 › cross-tab account lock prevents order dispatch while another tab operation is active (668ms)
+
+  18 passed (25.7s)

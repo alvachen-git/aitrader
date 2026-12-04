@@ -1,0 +1,62 @@
+{
+  "kind": "synthetic",
+  "purpose": "S1-02 adversarial registry tests. Invented indices, tokens and prices; never mainnet evidence.",
+  "perpDexs": [null, null, { "name": "xyz" }, { "name": "other" }],
+  "spotMeta": {
+    "tokens": [
+      { "index": 7, "name": "TEST", "szDecimals": 6, "weiDecimals": 8, "tokenId": "synthetic-7" },
+      { "index": 0, "name": "USDC", "szDecimals": 8, "weiDecimals": 8, "tokenId": "synthetic-0" }
+    ],
+    "universe": []
+  },
+  "xyz": {
+    "universe": [
+      { "name": "xyz:UNSELECTED", "szDecimals": 2, "maxLeverage": 5, "marginTableId": 5 },
+      {
+        "name": "xyz:NVDA",
+        "szDecimals": 3,
+        "maxLeverage": 10,
+        "marginTableId": 10,
+        "marginMode": "noCross",
+        "onlyIsolated": true
+      },
+      { "name": "xyz:TSLA", "szDecimals": 3, "maxLeverage": 20, "marginTableId": 20 },
+      { "name": "xyz:AMD", "szDecimals": 3, "maxLeverage": 10, "marginTableId": 51 }
+    ],
+    "marginTables": [
+      [
+        51,
+        {
+          "description": "synthetic tiered",
+          "marginTiers": [
+            { "lowerBound": "0.0", "maxLeverage": 10 },
+            { "lowerBound": "10000.0", "maxLeverage": 5 }
+          ]
+        }
+      ]
+    ],
+    "collateralToken": 7
+  },
+  "other": {
+    "universe": [{ "name": "other:NVDA", "szDecimals": 1, "maxLeverage": 5, "marginTableId": 5 }],
+    "marginTables": [],
+    "collateralToken": 0
+  },
+  "native": {
+    "universe": [{ "name": "NVDA", "szDecimals": 1, "maxLeverage": 5, "marginTableId": 5 }],
+    "marginTables": [],
+    "collateralToken": 0
+  },
+  "context": {
+    "markPx": "123.000000000000000001",
+    "oraclePx": "122.99",
+    "midPx": null,
+    "prevDayPx": "121",
+    "funding": "-0.00001",
+    "premium": null,
+    "openInterest": "100",
+    "dayNtlVlm": "999.00",
+    "dayBaseVlm": "8",
+    "impactPxs": null
+  }
+}

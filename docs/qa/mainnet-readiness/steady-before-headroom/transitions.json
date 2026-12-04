@@ -1,0 +1,172 @@
+[
+  {
+    "page": 1,
+    "coin": "BTC",
+    "startedAt": 1796292951084,
+    "endedAt": 1796294752551,
+    "phases": [
+      {
+        "at": 1796292951084,
+        "phase": "connecting",
+        "reason": "startup",
+        "visible": true
+      },
+      {
+        "at": 1796292951139,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796292951668,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796293578915,
+        "phase": "degraded",
+        "reason": "book-stale",
+        "visible": true
+      },
+      {
+        "at": 1796293580527,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:NVDA",
+    "startedAt": 1796294752551,
+    "endedAt": 1796296553130,
+    "phases": [
+      {
+        "at": 1796294752551,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796294752658,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796294753106,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796294753225,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796295066027,
+        "phase": "degraded",
+        "reason": "book-stale",
+        "visible": true
+      },
+      {
+        "at": 1796295067964,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796296225218,
+        "phase": "reconnecting",
+        "reason": "reconnecting",
+        "visible": true
+      },
+      {
+        "at": 1796296226717,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796296227556,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:TSLA",
+    "startedAt": 1796296553130,
+    "endedAt": 1796298352743,
+    "phases": [
+      {
+        "at": 1796296553130,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796296553224,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796296553612,
+        "phase": "connecting",
+        "reason": "baseline",
+        "visible": true
+      },
+      {
+        "at": 1796296554075,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796297546925,
+        "phase": "degraded",
+        "reason": "book-stale",
+        "visible": true
+      },
+      {
+        "at": 1796297548504,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:AMD",
+    "startedAt": 1796298352743,
+    "endedAt": 1796300153148,
+    "phases": [
+      {
+        "at": 1796298352743,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796298352845,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796298353324,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  }
+]

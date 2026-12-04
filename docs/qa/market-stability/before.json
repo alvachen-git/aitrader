@@ -1,0 +1,575 @@
+{
+  "started": 1796271460607,
+  "ended": 1796271577669,
+  "events": [
+    {
+      "at": 1796271460651,
+      "kind": "created",
+      "url": "wss://api.hyperliquid.xyz/ws"
+    },
+    {
+      "at": 1796271460861,
+      "kind": "open"
+    },
+    {
+      "at": 1796271460861,
+      "kind": "sent",
+      "method": "subscribe",
+      "subscription": {
+        "type": "activeAssetCtx",
+        "coin": "BTC"
+      }
+    },
+    {
+      "at": 1796271460861,
+      "kind": "sent",
+      "method": "subscribe",
+      "subscription": {
+        "type": "l2Book",
+        "coin": "BTC"
+      }
+    },
+    {
+      "at": 1796271460862,
+      "kind": "sent",
+      "method": "subscribe",
+      "subscription": {
+        "type": "trades",
+        "coin": "BTC"
+      }
+    },
+    {
+      "at": 1796271460862,
+      "kind": "sent",
+      "method": "subscribe",
+      "subscription": {
+        "type": "candle",
+        "coin": "BTC",
+        "interval": "1h"
+      }
+    }
+  ],
+  "samples": [
+    {
+      "at": 1796271461109,
+      "status": "行情：LIVE",
+      "bookLag": 170,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271461042,
+        "l2Book": 1796271461042,
+        "trades": 1796271461042,
+        "candle": 1796271461051
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 1,
+        "l2Book": 1,
+        "trades": 1,
+        "candle": 1
+      }
+    },
+    {
+      "at": 1796271471109,
+      "status": "行情：LIVE",
+      "bookLag": 175,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271470268,
+        "l2Book": 1796271466350,
+        "trades": 1796271469320,
+        "candle": 1796271469449
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 10,
+        "l2Book": 2,
+        "trades": 18,
+        "candle": 12
+      }
+    },
+    {
+      "at": 1796271471609,
+      "status": "行情：降級更新",
+      "bookLag": 175,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271471143,
+        "l2Book": 1796271466350,
+        "trades": 1796271471285,
+        "candle": 1796271469449
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 11,
+        "l2Book": 2,
+        "trades": 19,
+        "candle": 12
+      }
+    },
+    {
+      "at": 1796271479108,
+      "status": "行情：LIVE",
+      "bookLag": 177,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271478344,
+        "l2Book": 1796271478949,
+        "trades": 1796271478537,
+        "candle": 1796271478683
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 18,
+        "l2Book": 3,
+        "trades": 34,
+        "candle": 23
+      }
+    },
+    {
+      "at": 1796271484109,
+      "status": "行情：降級更新",
+      "bookLag": 177,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271483386,
+        "l2Book": 1796271478949,
+        "trades": 1796271483964,
+        "candle": 1796271483731
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 23,
+        "l2Book": 3,
+        "trades": 48,
+        "candle": 30
+      }
+    },
+    {
+      "at": 1796271485109,
+      "status": "行情：LIVE",
+      "bookLag": 177,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271484411,
+        "l2Book": 1796271478949,
+        "trades": 1796271483964,
+        "candle": 1796271484215
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 24,
+        "l2Book": 3,
+        "trades": 48,
+        "candle": 31
+      }
+    },
+    {
+      "at": 1796271489609,
+      "status": "行情：降級更新",
+      "bookLag": 177,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271489460,
+        "l2Book": 1796271478949,
+        "trades": 1796271489228,
+        "candle": 1796271489228
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 29,
+        "l2Book": 3,
+        "trades": 56,
+        "candle": 36
+      }
+    },
+    {
+      "at": 1796271491609,
+      "status": "行情：LIVE",
+      "bookLag": 191,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271491532,
+        "l2Book": 1796271491493,
+        "trades": 1796271491076,
+        "candle": 1796271491358
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 31,
+        "l2Book": 4,
+        "trades": 60,
+        "candle": 40
+      }
+    },
+    {
+      "at": 1796271496608,
+      "status": "行情：降級更新",
+      "bookLag": 191,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271495643,
+        "l2Book": 1796271491493,
+        "trades": 1796271496190,
+        "candle": 1796271496434
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 35,
+        "l2Book": 4,
+        "trades": 73,
+        "candle": 51
+      }
+    },
+    {
+      "at": 1796271504108,
+      "status": "行情：LIVE",
+      "bookLag": 163,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271503876,
+        "l2Book": 1796271503802,
+        "trades": 1796271503378,
+        "candle": 1796271503378
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 43,
+        "l2Book": 5,
+        "trades": 82,
+        "candle": 58
+      }
+    },
+    {
+      "at": 1796271509109,
+      "status": "行情：降級更新",
+      "bookLag": 163,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271508930,
+        "l2Book": 1796271503802,
+        "trades": 1796271508845,
+        "candle": 1796271508846
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 48,
+        "l2Book": 5,
+        "trades": 86,
+        "candle": 62
+      }
+    },
+    {
+      "at": 1796271510109,
+      "status": "行情：LIVE",
+      "bookLag": 163,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271509984,
+        "l2Book": 1796271503802,
+        "trades": 1796271508845,
+        "candle": 1796271508846
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 49,
+        "l2Book": 5,
+        "trades": 86,
+        "candle": 62
+      }
+    },
+    {
+      "at": 1796271515109,
+      "status": "行情：降級更新",
+      "bookLag": 163,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271515044,
+        "l2Book": 1796271503802,
+        "trades": 1796271514607,
+        "candle": 1796271514883
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 54,
+        "l2Book": 5,
+        "trades": 95,
+        "candle": 68
+      }
+    },
+    {
+      "at": 1796271516608,
+      "status": "行情：LIVE",
+      "bookLag": 230,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271516093,
+        "l2Book": 1796271516341,
+        "trades": 1796271514607,
+        "candle": 1796271514883
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 55,
+        "l2Book": 6,
+        "trades": 95,
+        "candle": 68
+      }
+    },
+    {
+      "at": 1796271522109,
+      "status": "行情：降級更新",
+      "bookLag": 230,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271521086,
+        "l2Book": 1796271516341,
+        "trades": 1796271520663,
+        "candle": 1796271520664
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 60,
+        "l2Book": 6,
+        "trades": 101,
+        "candle": 73
+      }
+    },
+    {
+      "at": 1796271528608,
+      "status": "行情：LIVE",
+      "bookLag": 199,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271528338,
+        "l2Book": 1796271528337,
+        "trades": 1796271528169,
+        "candle": 1796271528466
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 67,
+        "l2Book": 7,
+        "trades": 107,
+        "candle": 78
+      }
+    },
+    {
+      "at": 1796271533609,
+      "status": "行情：降級更新",
+      "bookLag": 199,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271533394,
+        "l2Book": 1796271528337,
+        "trades": 1796271533262,
+        "candle": 1796271533481
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 72,
+        "l2Book": 7,
+        "trades": 113,
+        "candle": 83
+      }
+    },
+    {
+      "at": 1796271534109,
+      "status": "行情：LIVE",
+      "bookLag": 199,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271533394,
+        "l2Book": 1796271528337,
+        "trades": 1796271533803,
+        "candle": 1796271533919
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 72,
+        "l2Book": 7,
+        "trades": 114,
+        "candle": 84
+      }
+    },
+    {
+      "at": 1796271539109,
+      "status": "行情：降級更新",
+      "bookLag": 199,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271538486,
+        "l2Book": 1796271528337,
+        "trades": 1796271537588,
+        "candle": 1796271537793
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 77,
+        "l2Book": 7,
+        "trades": 122,
+        "candle": 90
+      }
+    },
+    {
+      "at": 1796271541109,
+      "status": "行情：LIVE",
+      "bookLag": 279,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271540511,
+        "l2Book": 1796271540806,
+        "trades": 1796271540841,
+        "candle": 1796271540841
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 79,
+        "l2Book": 8,
+        "trades": 127,
+        "candle": 93
+      }
+    },
+    {
+      "at": 1796271546110,
+      "status": "行情：降級更新",
+      "bookLag": 279,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271545783,
+        "l2Book": 1796271540806,
+        "trades": 1796271545976,
+        "candle": 1796271545822
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 84,
+        "l2Book": 8,
+        "trades": 145,
+        "candle": 103
+      }
+    },
+    {
+      "at": 1796271553609,
+      "status": "行情：LIVE",
+      "bookLag": 185,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271552847,
+        "l2Book": 1796271553164,
+        "trades": 1796271553316,
+        "candle": 1796271553560
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 91,
+        "l2Book": 9,
+        "trades": 155,
+        "candle": 114
+      }
+    },
+    {
+      "at": 1796271558110,
+      "status": "行情：降級更新",
+      "bookLag": 185,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271556986,
+        "l2Book": 1796271553164,
+        "trades": 1796271558063,
+        "candle": 1796271558036
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 95,
+        "l2Book": 9,
+        "trades": 166,
+        "candle": 120
+      }
+    },
+    {
+      "at": 1796271559109,
+      "status": "行情：LIVE",
+      "bookLag": 185,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271559084,
+        "l2Book": 1796271553164,
+        "trades": 1796271558462,
+        "candle": 1796271558706
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 97,
+        "l2Book": 9,
+        "trades": 170,
+        "candle": 122
+      }
+    },
+    {
+      "at": 1796271563609,
+      "status": "行情：降級更新",
+      "bookLag": 185,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271563101,
+        "l2Book": 1796271553164,
+        "trades": 1796271563432,
+        "candle": 1796271562886
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 101,
+        "l2Book": 9,
+        "trades": 181,
+        "candle": 129
+      }
+    },
+    {
+      "at": 1796271566109,
+      "status": "行情：LIVE",
+      "bookLag": 176,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271565223,
+        "l2Book": 1796271565587,
+        "trades": 1796271565982,
+        "candle": 1796271566076
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 103,
+        "l2Book": 10,
+        "trades": 184,
+        "candle": 132
+      }
+    },
+    {
+      "at": 1796271571109,
+      "status": "行情：降級更新",
+      "bookLag": 176,
+      "last": {
+        "subscriptionResponse": 1796271461043,
+        "activeAssetCtx": 1796271570270,
+        "l2Book": 1796271565587,
+        "trades": 1796271570685,
+        "candle": 1796271570685
+      },
+      "frames": {
+        "subscriptionResponse": 4,
+        "activeAssetCtx": 108,
+        "l2Book": 10,
+        "trades": 200,
+        "candle": 141
+      }
+    }
+  ],
+  "frames": {
+    "subscriptionResponse": 4,
+    "activeAssetCtx": 115,
+    "l2Book": 10,
+    "trades": 216,
+    "candle": 150
+  },
+  "closes": []
+}

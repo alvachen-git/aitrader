@@ -1,0 +1,27 @@
+{
+  "kind": "S2-existing-user-browser-reconnect-observation",
+  "recordedAtUtc": "2026-12-01T04:21:50.876416+00:00",
+  "parents": [
+    {
+      "path": "docs/qa/s2/realtime/delivery.json",
+      "sha256": "6790ae44d82d1bc52bbbdb3d0631401b03746503c15c02897299695ffd125504"
+    },
+    {
+      "path": "docs/qa/s2/realtime-user-acceptance/delivery.json",
+      "sha256": "4b891b7c71566c02a22bf0f8f024600ecdbceb8b0875947fc6d8851d0f3dc176"
+    }
+  ],
+  "previousManifestEntriesVerified": 160,
+  "codeChanged": false,
+  "testsRerun": false,
+  "files": [
+    {
+      "path": "docs/qa/s2/realtime-browser-acceptance/REPORT.md",
+      "sha256": "50402076c3f3b209681d007300502a85cbb17f25d1df10bf77e9199279aa2d98"
+    },
+    {
+      "path": "docs/qa/s2/realtime-browser-acceptance/observation.json",
+      "sha256": "fd7dac425c4e38b2b4d8b68441326f165373bebe8dd1a04d6f9645f18aa6c473"
+    }
+  ]
+}

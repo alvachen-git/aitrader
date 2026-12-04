@@ -1,0 +1,4 @@
+Total messages: 2 (Errors: 1, Warnings: 1)
+
+[WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ http://127.0.0.1:3150/wallet/binance?lang=zh-TW:1
+[ERROR] WebSocket connection to 'wss://nbstream.binance.click/wallet-connector' failed: Error in connection establishment: net::ERR_CONNECTION_CLOSED @ http://127.0.0.1:3150/_next/static/chunks/2r4axi5dy7xeh.js:1

@@ -1,0 +1,20 @@
+$ playwright test --config playwright.testnet.config.ts --grep 'three paced|genuine capacity|public feed degrades|approved terminal layout|XYZ fill push|xyz:TSLA unifiedAccount|lost response recovers across'
+[WebServer] (node:42010) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:42014) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:42034) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:8:3 › three paced orders and a cancellation stay usable with real read budgets 1440px (19.7s)
+  ✓  2 [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:8:3 › three paced orders and a cancellation stay usable with real read budgets 390px (19.4s)
+  ✓  3 [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:123:1 › a genuine capacity wait is visible immediately, remains cancelable, and never submits an order (9.0s)
+  ✓  4 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:57:1 › public feed degrades on silence and reconnects without interfering with order sync (7.7s)
+  ✓  5 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:47:1 › approved terminal layout, account and preview focus, responsive order ticket and records (1.8s)
+  ✓  6 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:104:1 › XYZ fill push updates the selected stock and keeps native/stock identities separate (1.0m)
+  ✓  7 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:35:3 › xyz:TSLA unifiedAccount: rest, cancel, fill, reduce and recover 390px (3.3s)
+  ✓  8 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:109:1 › lost response recovers across refresh without resending or retaining the session key (1.1s)
+
+  8 passed (2.1m)

@@ -1,0 +1,92 @@
+[
+  {
+    "width": 1440,
+    "cpuRate": 1,
+    "metrics": {
+      "review.visible": {
+        "n": 5,
+        "medianMs": 30.899999618530273,
+        "maxMs": 31.800000190734863,
+        "p95NearestRankMs": 31.800000190734863
+      },
+      "submit.feedback": {
+        "n": 5,
+        "medianMs": 31.100000381469727,
+        "maxMs": 32,
+        "p95NearestRankMs": 32
+      },
+      "cancel.feedback": {
+        "n": 5,
+        "medianMs": 30.59999990463257,
+        "maxMs": 31,
+        "p95NearestRankMs": 31
+      },
+      "receipt.visible": {
+        "n": 14,
+        "medianMs": 11.75,
+        "maxMs": 24.40000009536743,
+        "p95NearestRankMs": 24.40000009536743
+      }
+    }
+  },
+  {
+    "width": 390,
+    "cpuRate": 4,
+    "metrics": {
+      "review.visible": {
+        "n": 5,
+        "medianMs": 25,
+        "maxMs": 26.5,
+        "p95NearestRankMs": 26.5
+      },
+      "submit.feedback": {
+        "n": 5,
+        "medianMs": 28.59999990463257,
+        "maxMs": 30.09999990463257,
+        "p95NearestRankMs": 30.09999990463257
+      },
+      "cancel.feedback": {
+        "n": 5,
+        "medianMs": 26.800000190734863,
+        "maxMs": 27.09999990463257,
+        "p95NearestRankMs": 27.09999990463257
+      },
+      "receipt.visible": {
+        "n": 15,
+        "medianMs": 17.800000190734863,
+        "maxMs": 35.19999980926514,
+        "p95NearestRankMs": 35.19999980926514
+      }
+    }
+  },
+  {
+    "width": 320,
+    "cpuRate": 4,
+    "metrics": {
+      "review.visible": {
+        "n": 5,
+        "medianMs": 26.40000009536743,
+        "maxMs": 30.5,
+        "p95NearestRankMs": 30.5
+      },
+      "submit.feedback": {
+        "n": 5,
+        "medianMs": 26.699999809265137,
+        "maxMs": 29.300000190734863,
+        "p95NearestRankMs": 29.300000190734863
+      },
+      "cancel.feedback": {
+        "n": 5,
+        "medianMs": 26,
+        "maxMs": 27.90000009536743,
+        "p95NearestRankMs": 27.90000009536743
+      },
+      "receipt.visible": {
+        "n": 15,
+        "medianMs": 20.199999809265137,
+        "maxMs": 30.40000009536743,
+        "p95NearestRankMs": 30.40000009536743
+      }
+    }
+  }
+]

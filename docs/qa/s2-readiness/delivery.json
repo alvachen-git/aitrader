@@ -1,0 +1,124 @@
+{
+  "kind": "s1-closeout-and-s2-readiness-delivery",
+  "recordedAtUtc": "2026-11-30T10:15:32.860824+00:00",
+  "scope": "Documents, user evidence and public testnet discovery only",
+  "productionCodeChanged": false,
+  "dependenciesChanged": false,
+  "signatureRequests": 0,
+  "exchangeRequests": 0,
+  "accountQueries": 0,
+  "checks": {
+    "prettier": "PASS",
+    "readOnlyBoundary": "PASS (41 production files)",
+    "publicSamples": "PASS (8 HTTP 200 responses; JSON, SHA-256, size, identity and selected shape checks)",
+    "sourceBaseline": "PASS (143 code/config/fixture/lock files unchanged)",
+    "localLinks": "PASS",
+    "s1Matrix": "28 PASS / 3 NOT_RUN"
+  },
+  "softwareTestsRerun": false,
+  "scopeLimit": "No new signature, execution, wallet lifecycle, hourly or market-session acceptance. Prior automated results retain their original version and scope.",
+  "parentEvidence": [
+    {
+      "path": "docs/qa/s1-07/account-frame-fix/source-hashes.json",
+      "sha256": "ff2acacc6033f7416b9ebe140501997ad2f1b97f95ba1c5fafd521c221e3ed6b",
+      "preserved": true
+    },
+    {
+      "path": "docs/qa/s1-07/account-frame-fix/user-confirmation-2026-11-30.json",
+      "sha256": "f71e1b5b97c8d2b89c56bc75a08efcc7311b8cc3b85cd7c21d3abae87e808721",
+      "preserved": true
+    }
+  ],
+  "documentationFiles": [
+    {
+      "path": ".prettierignore",
+      "sha256": "37ac5259b326f9fb68477585993a0f8ee4f182aae14936b4da98e15eac391ced"
+    },
+    {
+      "path": "README.md",
+      "sha256": "0f3d7d6b15eec2d40cf5dd9b4b209f69b6c1e62a5c36b04006cd01707ae28b4d"
+    },
+    {
+      "path": "StockPerp_V0.3_PRD_Tech_Spec.md",
+      "sha256": "951f7025207410f757485aff02b428a521447782e5df6d8b7e41463a308f2a83"
+    },
+    {
+      "path": "StockPerp_S2_Testnet_Development_Plan.md",
+      "sha256": "79a20f99e94b8935bc975018f461c951af9ef9cbc5f88cd91ff7bf6708fc7757"
+    },
+    {
+      "path": "docs/qa/s1/acceptance-matrix.md",
+      "sha256": "630a5eaacb22bef431be976e90383ea7c2d18ff197bcd0a32e3ea26a70cc86a8"
+    },
+    {
+      "path": "docs/qa/s1-07/REPORT.md",
+      "sha256": "060d4e7d5b548a91229e159e33c3369b20657648240495f6c14ec96296d7f0fb"
+    },
+    {
+      "path": "docs/qa/s1-07/windows.md",
+      "sha256": "221ea85e416dfc8810370aaf992a0bb75a40a49cbbf8de89b1e88980dcb51a2a"
+    },
+    {
+      "path": "docs/qa/s1-07/CLOSEOUT.md",
+      "sha256": "79cbb298e0329cf94e9c7fa9f4b2a4a6751a98840547aca9ed2941baff2f454c"
+    },
+    {
+      "path": "docs/qa/s1-07/account-checklist.md",
+      "sha256": "bd48731de4c5b51b361049bb6b033faa773f301e9e6af0f482fcaf031468b65c"
+    },
+    {
+      "path": "docs/qa/s1-07/real-accounts.json",
+      "sha256": "efe63f75f2348d9310a03542375934e1f0d0c2b4fe214df0d1ea16892c6d46b5"
+    },
+    {
+      "path": "docs/qa/s2-readiness/REPORT.md",
+      "sha256": "1816174637b641c81aaf4c01f90de503932e560f139b6f50a5f04382c530e531"
+    },
+    {
+      "path": "docs/qa/s2-readiness/user-wallet-followup.json",
+      "sha256": "adb4708459dd3af6f52c2e2f9d7ae03aeab2cd01400816baeef9f53995e6c6a5"
+    }
+  ],
+  "publicEvidence": [
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-04-37.045Z/manifest.json",
+      "sha256": "8d36d74131ece3e799a59688170431645420355aa894f6868b0fb940f3f8175b"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-04-37.045Z/perp-dexs.json",
+      "sha256": "30110604b9d199ebad4ce47ba82af3b9055832b11474b75f99d1d8b8729339ed"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-04-37.045Z/native-meta.json",
+      "sha256": "7427e4738f1722b6217d9ed0e11f7eac3a009aa68d2d41bd08ac6e4df6b58efd"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-04-37.045Z/xyz-meta.json",
+      "sha256": "ad47fc5a2a31bb8cf6cca01a30e712ac7f381458d03b9228ee4b21964acd97c9"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-04-37.045Z/native-book.json",
+      "sha256": "56b88930e284a98a343fdd56c520d2b1f432be6c459f77a846b6e2430c93f7fa"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-05-56.469Z/manifest.json",
+      "sha256": "605bdc3037e5c29224fd332bbe981a9c797b200d4a96135f12359251187cdb53"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-05-56.469Z/spot-meta.json",
+      "sha256": "7fb18a2321829f822189c32e46151f990451eab0c999f941d92c888609dfaae8"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-05-56.469Z/xyz-NVDA-book.json",
+      "sha256": "0b36ffa891d6295b1184b7e5e5108c0828c1e315e7bc65c171577aa9b66aa10c"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-05-56.469Z/xyz-TSLA-book.json",
+      "sha256": "9df584b1c4d863b8f6815c7ac1612e8ce321a47e83e4f1afb8aeacc349bb24c0"
+    },
+    {
+      "path": "docs/qa/s2-readiness/testnet-public/2026-11-30T10-05-56.469Z/xyz-AMD-book.json",
+      "sha256": "4c375ce620f492ed31e94b9095553738ebd0006270f1fb6b2326a7b5b835b3f9"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "provenance": "Synthetic protocol examples; no wallet, signature or exchange request was used.",
+  "resting": {
+    "status": "ok",
+    "response": { "type": "order", "data": { "statuses": [{ "resting": { "oid": 501 } }] } }
+  },
+  "filled": {
+    "status": "ok",
+    "response": {
+      "type": "order",
+      "data": { "statuses": [{ "filled": { "oid": 501, "totalSz": "0.125", "avgPx": "100.25" } }] }
+    }
+  },
+  "itemRejected": {
+    "status": "ok",
+    "response": {
+      "type": "order",
+      "data": { "statuses": [{ "error": "Reduce only order would increase position." }] }
+    }
+  },
+  "mixedBatch": {
+    "status": "ok",
+    "response": {
+      "type": "order",
+      "data": {
+        "statuses": [{ "resting": { "oid": 501 } }, { "error": "Synthetic item rejection" }]
+      }
+    }
+  },
+  "protocolRejected": { "status": "err", "response": "Synthetic pre-validation failure" },
+  "canceled": {
+    "status": "ok",
+    "response": { "type": "cancel", "data": { "statuses": ["success"] } }
+  },
+  "cancelRejected": {
+    "status": "ok",
+    "response": {
+      "type": "cancel",
+      "data": { "statuses": [{ "error": "Order was never placed, already canceled, or filled." }] }
+    }
+  },
+  "unknownOid": { "status": "unknownOid" },
+  "partialOrder": {
+    "status": "order",
+    "order": {
+      "order": {
+        "coin": "xyz:NVDA",
+        "side": "B",
+        "limitPx": "100.25",
+        "sz": "0.075",
+        "origSz": "0.125",
+        "oid": 501,
+        "timestamp": 1700000000000,
+        "cloid": "0x00000000000000000000000000000001"
+      },
+      "status": "open",
+      "statusTimestamp": 1700000001000
+    }
+  },
+  "fillSnapshot": {
+    "channel": "userFills",
+    "data": {
+      "isSnapshot": true,
+      "user": "0x0000000000000000000000000000000000000001",
+      "fills": [
+        {
+          "coin": "xyz:NVDA",
+          "px": "100.25",
+          "sz": "0.05",
+          "side": "B",
+          "time": 1700000001000,
+          "startPosition": "0",
+          "dir": "Open Long",
+          "closedPnl": "0",
+          "hash": "synthetic-fill-hash",
+          "oid": 501,
+          "crossed": true,
+          "fee": "0.0025",
+          "tid": 9001,
+          "feeToken": "USDC",
+          "builderFee": "0.0005"
+        }
+      ]
+    }
+  }
+}

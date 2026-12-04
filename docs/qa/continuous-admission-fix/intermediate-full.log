@@ -1,0 +1,751 @@
+$ playwright test --config playwright.testnet.config.ts
+[WebServer] (node:26273) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:26277) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 118 tests using 1 worker
+
+(node:26307) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓    1 [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:8:3 › three paced orders and a cancellation stay usable with real read budgets 1440px (19.7s)
+  ✓    2 [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:8:3 › three paced orders and a cancellation stay usable with real read budgets 390px (18.9s)
+  ✓    3 [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:123:1 › a genuine capacity wait is visible immediately, remains cancelable, and never submits an order (9.0s)
+  ✓    4 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:51:1 › canonical exact draft preview is local and explicitly cannot submit (318ms)
+  ✓    5 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:76:1 › invalid exponent, zero, minimum notional, significant figures and precision are visible (409ms)
+  ✓    6 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:94:1 › refresh revokes preview, market change clears inputs, and reload clears in-memory drafts (493ms)
+  ✓    7 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:120:1 › preview expires and refreshed data cannot silently restore it (405ms)
+  ✓    8 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:141:1 › one-sided opens fail while reduce-only math retains explicit position and mode prerequisites (386ms)
+  ✓    9 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:161:3 › draft and preview fit 1440px without horizontal overflow (338ms)
+  ✓   10 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:161:3 › draft and preview fit 390px without horizontal overflow (307ms)
+  ✓   11 [testnet-chromium] › tests/e2e-testnet/execution-queue.spec.ts:39:1 › normal backoff stays interactive, cancellation bypasses it, removed work never sends, and local archive is visible (1.3s)
+  ✓   12 [testnet-chromium] › tests/e2e-testnet/execution-queue.spec.ts:98:1 › two pending receipts do not block another preview, queue removal or the reserved cancel lane (1.7s)
+  ✓   13 [testnet-chromium] › tests/e2e-testnet/execution-queue.spec.ts:190:1 › unknown receipt retains budget, permits only remaining funds and never replays on reload (1.6s)
+  ✓   14 [testnet-chromium] › tests/e2e-testnet/execution-queue.spec.ts:222:1 › disconnect aborts an unsent queued order while sent outcomes retain their reservations (1.1s)
+  ✓   15 [testnet-chromium] › tests/e2e-testnet/execution-queue.spec.ts:255:1 › removing a checking order stops immediately even when the wallet extension never answers (730ms)
+  ✓   16 [testnet-chromium] › tests/e2e-testnet/execution-storage.spec.ts:51:1 › version 1 migration preserves unknown intents, signer scope and nonce high-water (193ms)
+  ✓   17 [testnet-chromium] › tests/e2e-testnet/execution-storage.spec.ts:90:1 › two real tabs cannot reserve the same unified funds through different signers or markets (383ms)
+  ✓   18 [testnet-chromium] › tests/e2e-testnet/execution-storage.spec.ts:144:1 › removal fences a prepared intent; sent unknown work keeps collateral after expiry and stale leases cannot dispatch (179ms)
+  ✓   19 [testnet-chromium] › tests/e2e-testnet/execution-storage.spec.ts:221:1 › real queue dispatches cancellations past blocked openings, expires queued consent, and close discards unsent jobs (623ms)
+indexed-journal-local-probe {
+  samples: 1500,
+  p50: 0.7000002861022949,
+  p95: 0.9000000953674316,
+  p99: 1.5
+}
+  ✓   20 [testnet-chromium] › tests/e2e-testnet/execution-storage.spec.ts:287:1 › indexed migration retains original backup, passes 500 historical records, pages every record and writes only the changed order (1.9s)
+  ✓   21 [testnet-chromium] › tests/e2e-testnet/execution-storage.spec.ts:419:1 › corrupt legacy migration rolls back with source records intact (172ms)
+  ✓   22 [testnet-chromium] › tests/e2e-testnet/execution-storage.spec.ts:466:1 › same-account quota is shared across tabs and normal-action backoff leaves the cancellation lane available (619ms)
+  ✓   23 [testnet-chromium] › tests/e2e-testnet/execution-storage.spec.ts:521:1 › HTTP budget survives reload, sheds background reads, reserves cancellation headroom and honors global backoff (435ms)
+  ✘   24 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:6:1 › live public market, collapsible depth, price selection, deduplication and market isolation (7.0s)
+(node:27011) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   25 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:57:1 › public feed degrades on silence and reconnects without interfering with order sync (21.6s)
+(node:27302) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   26 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:76:1 › mobile depth drawer, keyboard dismissal, no overflow and percent reduction controls (855ms)
+  ✘   27 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:6:1 › home shows public testnet charts without connecting or signing, and switches market identity (5.7s)
+(node:27394) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   28 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:47:1 › approved terminal layout, account and preview focus, responsive order ticket and records (1.9s)
+  ✓   29 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:116:1 › quote freshness expires without mislabeling order synchronization (339ms)
+  ✓   30 [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:128:1 › chart fills released space and market picker remains the single keyboard-accessible entry (1.0s)
+  ✓   31 [testnet-chromium] › tests/e2e-testnet/latency-benchmark.spec.ts:8:1 › fixed 200ms transport benchmark: preview, preflight, receipt and cancellation (14.0s)
+  ✓   32 [testnet-chromium] › tests/e2e-testnet/order-experience.spec.ts:39:1 › canceled orders include exchange history, filter/pagination and failures never become an empty history (745ms)
+  ✓   33 [testnet-chromium] › tests/e2e-testnet/order-experience.spec.ts:74:1 › order report paints before slow HTTP receipt/account reads and cancellation is immediately discoverable (4.7s)
+  ✓   34 [testnet-chromium] › tests/e2e-testnet/order-experience.spec.ts:122:1 › warm WebSocket sends signed submit/cancel once; a lost reply never falls back to HTTP (1.1s)
+  ✓   35 [testnet-chromium] › tests/e2e-testnet/order-experience.spec.ts:140:1 › account invalidation clears pushed/history data and pending history cannot repopulate it (466ms)
+  ✓   36 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:44:1 › separate testnet market IDs, one-sided books and isolated restrictions (304ms)
+  ✓   37 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:77:1 › metadata and book failures can be retried without keeping old market data (372ms)
+  ✓   38 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:105:1 › late book replies cannot replace the newly selected market; narrow view fits (255ms)
+  ✓   39 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:136:1 › CSP refuses mainnet and testnet exchange calls before they reach the network (171ms)
+  ✓   40 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:162:1 › a newly received old source snapshot is stale immediately, without waiting for the clock tick (320ms)
+  ✓   41 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:19:1 › real IndexedDB survives reload; unknownOid/failure never resends or clears; partial replay dedupes (667ms)
+  ✓   42 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:58:1 › two tabs serialize reservations; a consumed nonce is never reused in the same millisecond (578ms)
+  ✓   43 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:90:1 › switching synthetic accounts hides old intents without deleting them (300ms)
+  ✓   44 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:102:1 › transaction failure is visible and cannot return a usable intent or consume a nonce (328ms)
+  ✓   45 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:119:1 › unsupported locking and corrupt storage fail closed (127ms)
+  ✓   46 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:127:1 › corrupt version and disallowed persisted fields are not reset to a fresh nonce (280ms)
+  ✓   47 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:157:3 › recovery lab visible without overflow at 1440px (424ms)
+  ✓   48 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:157:3 › recovery lab visible without overflow at 390px (398ms)
+  ✓   49 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:25:3 › immediate truthful feedback and next-draft interaction 1440px (15.6s)
+  ✓   50 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:25:3 › immediate truthful feedback and next-draft interaction 390px (17.9s)
+  ✓   51 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:25:3 › immediate truthful feedback and next-draft interaction 320px (18.2s)
+  ✓   52 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:95:1 › preview paints first, can be canceled; a failed send preserves the newer draft (2.1s)
+  ✓   53 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:124:1 › unknown receipt stays confirming, duplicate click sends once, slow funds do not delay cancel (2.4s)
+  ✓   54 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:154:1 › sound preference persists alone, blocked audio and reduced motion do not affect execution (1.2s)
+  ✘   55 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:191:1 › fill wins cancellation race; early duplicate push and HTTP acknowledgment create one row (6.0s)
+(node:28450) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   56 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:209:1 › switching wallet during preflight discards feedback and never signs or dispatches the order (915ms)
+  ✓   57 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:41:3 › extension compatibility check verifies and does not persist, 1440px (447ms)
+  ✓   58 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:41:3 › extension compatibility check verifies and does not persist, 390px (402ms)
+  ✓   59 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:81:3 › extension reject has explicit feedback and no fallback (244ms)
+  ✓   60 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:81:3 › extension unsupported has explicit feedback and no fallback (237ms)
+  ✓   61 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:95:3 › extension cancel discards a late valid signature (267ms)
+  ✓   62 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:95:3 › extension accountsChanged discards a late valid signature (269ms)
+  ✓   63 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:95:3 › extension chainChanged discards a late valid signature (263ms)
+  ✓   64 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:95:3 › extension disconnect discards a late valid signature (247ms)
+  ✓   65 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:122:3 › Binance real SDK QR encrypted relay approve signing (synthetic phone) (5.8s)
+  ✓   66 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:122:3 › Binance real SDK QR encrypted relay reject signing (synthetic phone) (5.8s)
+  ✓   67 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:139:1 › QR frame denies forged source, mainnet signing and transfers; narrow QR cancel tears down relay (5.7s)
+  ✓   68 [testnet-chromium] › tests/e2e-testnet/trade-history.spec.ts:30:1 › exchange trade history includes external fills, deduplicates and filters exact markets across reconnect (1.3s)
+  ✓   69 [testnet-chromium] › tests/e2e-testnet/trade-history.spec.ts:74:1 › failed history keeps previous rows, recovers and new external fill push updates without a local intent (575ms)
+  ✘   70 [testnet-chromium] › tests/e2e-testnet/trade-history.spec.ts:103:1 › accepted order unlocks immediately while account refresh is slow, with a separate fills view (7.2s)
+(node:28776) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   71 [testnet-chromium] › tests/e2e-testnet/trading-funds.spec.ts:23:1 › Unified funded Spot + zero DEX balance displays the right source and permits isolated BTC order (1.0s)
+  ✓   72 [testnet-chromium] › tests/e2e-testnet/trading-funds.spec.ts:52:1 › Standard zero DEX funds stay blocked; unavailable Unified Spot remains unknown without fallback (706ms)
+  ✓   73 [testnet-chromium] › tests/e2e-testnet/trading-funds.spec.ts:73:1 › Unified held funds are excluded and refreshed again before sending (834ms)
+  ✓   74 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:30:3 › isolated BTC disabled: conservative mark reserve, exact funded boundary and signed order (903ms)
+  ✓   75 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:30:3 › isolated BTC unifiedAccount: conservative mark reserve, exact funded boundary and signed order (863ms)
+  ✓   76 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:60:1 › zero isolated funds show faucet guidance beside the form, then recover after refresh (766ms)
+  ✓   77 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:95:3 › changed marginType between preview and confirmation requires a fresh review (778ms)
+  ✓   78 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:95:3 › changed leverage between preview and confirmation requires a fresh review (727ms)
+  ✓   79 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:95:3 › changed mode between preview and confirmation requires a fresh review (730ms)
+  ✓   80 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:112:1 › unified spot funds still bound isolated openings (522ms)
+  ✓   81 [testnet-chromium] › tests/e2e-testnet/trading-margin.spec.ts:123:1 › zero withdrawable funds do not block verified isolated reduction (863ms)
+  ✘   82 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:64:3 › push updates partial/full fills and exact fees once, ignoring duplicate/out-of-order evidence 1440px (13.1s)
+(node:29100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   83 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:64:3 › push updates partial/full fills and exact fees once, ignoring duplicate/out-of-order evidence 390px (13.2s)
+(node:29270) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   84 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:104:1 › XYZ fill push updates the selected stock and keeps native/stock identities separate (13.4s)
+(node:29414) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   85 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:124:1 › reconnect fills the gap after a disconnect without reapproval or resending (13.3s)
+(node:29569) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   86 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:140:1 › rate limiting preserves unknown status then resumes from REST evidence on the next notification (21.3s)
+(node:29797) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   87 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:158:1 › lost cancel response is resolved automatically by an order update, with one cancel POST (13.4s)
+(node:29946) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   88 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:174:1 › an order missing from open orders stays unknown until a terminal status or fill is verified (13.3s)
+(node:30086) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   89 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:190:1 › periodic reconciliation finds a silent fill without a push message (1.3m)
+(node:30987) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   90 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:205:1 › wallet change clears the old account and late push messages cannot restore its orders (1.1s)
+  ✓   91 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:224:1 › external order notifications refresh the exchange order list without creating local intents (8.5s)
+  ✘   92 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:251:1 › a burst affecting several local orders drains fairly without duplicate writes (1.6m)
+(node:32109) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   93 [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:284:1 › CSP keeps mainnet sockets blocked and execution subscriptions unavailable on read-only routes (245ms)
+  ✓   94 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:35:3 › xyz:NVDA disabled: rest, cancel, fill, reduce and recover 1440px (4.5s)
+  ✓   95 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:35:3 › xyz:TSLA unifiedAccount: rest, cancel, fill, reduce and recover 390px (4.8s)
+  ✓   96 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:35:3 › xyz:AMD disabled: rest, cancel, fill, reduce and recover 390px (4.8s)
+  ✓   97 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:86:3 › XYZ cap after preview blocks dispatch; fresh rules cannot be bypassed (933ms)
+  ✓   98 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:86:3 › XYZ oracle after preview blocks dispatch; fresh rules cannot be bypassed (922ms)
+  ✓   99 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:86:3 › XYZ read-failure after preview blocks dispatch; fresh rules cannot be bypassed (929ms)
+  ✓  100 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:105:1 › AMD cross margin explains the isolated requirement without changing wallet/account settings (641ms)
+  ✓  101 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:115:1 › XYZ exchange rejection is recorded; no automatic retry on refresh (1.3s)
+  ✘  102 [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:129:1 › XYZ lost partial-fill reply recovers by full coin identity and deduplicates fills (6.5s)
+(node:32352) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  103 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:36:3 › signed session, order, cancel, filled reduction and persistence 1440px (3.6s)
+  ✓  104 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:36:3 › signed session, order, cancel, filled reduction and persistence 390px (3.3s)
+  ✘  105 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:109:1 › lost response recovers across refresh without resending or retaining the session key (6.1s)
+(node:32604) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  106 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:125:1 › legacy unknownOid without a reservation still blocks new orders after reauthorization (1.6s)
+  ✓  107 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:159:1 › partial fills survive recovery, duplicate fill replay and cancellation (1.0s)
+  ✓  108 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:176:1 › wallet refusal and inadequate funds do not submit orders (661ms)
+  ✓  109 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:192:1 › stock price deviation, excessive size, stale preview, mainnet CSP and no automatic trade (2.6s)
+  ✓  110 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:229:1 › Binance App encrypted relay approves session on chain 1 and places a test order (6.0s)
+  ✓  111 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:253:1 › storage failure blocks sending; changed wallet invalidates ready session (682ms)
+  ✓  112 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:276:1 › a slow account recovery lock does not block reserved order execution (740ms)
+  ✓  113 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:297:3 › one-sided BTC book explains the applicable restriction without sending (591ms)
+  ✓  114 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:297:3 › one-sided xyz:TSLA book explains the applicable restriction without sending (652ms)
+  ✓  115 [testnet-chromium] › tests/e2e-testnet/wallet-panel.spec.ts:5:1 › wallet list connects the chosen provider only; activation stays a separate explicit action (1.2s)
+  ✓  116 [testnet-chromium] › tests/e2e-testnet/wallet-panel.spec.ts:114:1 › canceling a pending wallet request restores choices and closing the dialog cancels too (464ms)
+  ✓  117 [testnet-chromium] › tests/e2e-testnet/wallet-panel.spec.ts:145:1 › connection rejection stays readable and English mobile wallet selection fits (358ms)
+(node:32769) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  118 [testnet-chromium] › tests/e2e-testnet/slow-feedback.spec.ts:24:1 › slow submission and cancellation remain readable and interactive (14.7s)
+
+
+  1) [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:6:1 › live public market, collapsible depth, price selection, deduplication and market isolation 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('market-live')
+    Expected substring: "LIVE"
+    Received string:    "行情：降級更新"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('market-live') with timeout 5000ms
+      - waiting for getByTestId('market-live')
+        2 × locator resolved to <span data-testid="market-live">…</span>
+          - unexpected value "行情：連接中"
+        12 × locator resolved to <span data-testid="market-live">…</span>
+           - unexpected value "行情：降級更新"
+
+
+      43 |   await expect(page.locator('.sp-depth-trade')).toHaveCount(1);
+      44 |   await selectMarket(page, 'xyz:NVDA');
+    > 45 |   await expect(page.getByTestId('market-live')).toContainText('LIVE');
+         |                                                 ^
+      46 |   await expect(page.locator('.sp-depth-trade')).toHaveCount(0);
+      47 |   await page.getByRole('tab', { name: '盤口', exact: true }).click();
+      48 |   await expect(page.getByRole('button', { name: '填入限價 201', exact: true })).toBeVisible();
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/experience.spec.ts:45:49
+
+    Error Context: test-results/testnet/experience-live-public-mar-32c54-cation-and-market-isolation-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/experience-live-public-mar-32c54-cation-and-market-isolation-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/experience-live-public-mar-32c54-cation-and-market-isolation-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:57:1 › public feed degrades on silence and reconnects without interfering with order sync 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('market-live')
+    Expected substring: "LIVE"
+    Received string:    "行情：降級更新"
+    Timeout: 15000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('market-live') with timeout 15000ms
+      - waiting for getByTestId('market-live')
+        2 × locator resolved to <span data-testid="market-live">…</span>
+          - unexpected value "行情：降級更新"
+        4 × locator resolved to <span data-testid="market-live">…</span>
+          - unexpected value "行情：重連中"
+        28 × locator resolved to <span data-testid="market-live">…</span>
+           - unexpected value "行情：降級更新"
+
+
+      70 |   wire.marketSockets.at(-1)!.close();
+      71 |   wire.pauseMarket = false;
+    > 72 |   await expect(page.getByTestId('market-live')).toContainText('LIVE', { timeout: 15000 });
+         |                                                 ^
+      73 |   expect(wire.writes).toEqual([]);
+      74 | });
+      75 |
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/experience.spec.ts:72:49
+
+    Error Context: test-results/testnet/experience-public-feed-deg-1aa80-interfering-with-order-sync-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/experience-public-feed-deg-1aa80-interfering-with-order-sync-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/experience-public-feed-deg-1aa80-interfering-with-order-sync-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:6:1 › home shows public testnet charts without connecting or signing, and switches market identity 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.sp-ohlc')
+    Expected substring: "Vol"
+    Received string:    "等待 K 線資料"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('.sp-ohlc') with timeout 5000ms
+      - waiting for locator('.sp-ohlc')
+        14 × locator resolved to <div class="sp-ohlc">…</div>
+           - unexpected value "等待 K 線資料"
+
+
+      30 |   wire.failCandles = false;
+      31 |   await page.getByRole('button', { name: '4小時', exact: true }).click();
+    > 32 |   await expect(page.locator('.sp-ohlc')).toContainText('Vol');
+         |                                          ^
+      33 |   await page.getByRole('button', { name: 'English', exact: true }).click();
+      34 |   await page.setViewportSize({ width: 320, height: 800 });
+      35 |   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/homepage.spec.ts:32:42
+
+    Error Context: test-results/testnet/homepage-home-shows-public-0aad0-nd-switches-market-identity-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/homepage-home-shows-public-0aad0-nd-switches-market-identity-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/homepage-home-shows-public-0aad0-nd-switches-market-identity-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:191:1 › fill wins cancellation race; early duplicate push and HTTP acknowledgment create one row 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected substring: "已成交 0.0002 / 0.0002"
+    Received string:    "BTC · 掛單中 · 已成交 0 / 0.0002 · 80010xa2502f34b0ea75f4f32651586d174a18"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 5000ms
+      - waiting for getByTestId('journal-row')
+        5 × locator resolved to <p data-testid="journal-row">…</p>
+          - unexpected value "BTC · 結果未知 · 已成交 0 / 0.0002 · —0xa2502f34b0ea75f4f32651586d174a18"
+        9 × locator resolved to <p data-testid="journal-row">…</p>
+          - unexpected value "BTC · 掛單中 · 已成交 0 / 0.0002 · 80010xa2502f34b0ea75f4f32651586d174a18"
+
+
+      202 |   await page.getByRole('button', { name: '撤銷此單', exact: true }).click();
+      203 |   await expect(page.getByTestId('operation-feedback')).toHaveAttribute('data-phase', 'filled');
+    > 204 |   await expect(page.getByTestId('journal-row')).toContainText('已成交 0.0002 / 0.0002');
+          |                                                 ^
+      205 |   await expect(page.getByTestId('recorded-fees')).toContainText('0.001 USDC');
+      206 |   expect(wire.writes).toEqual(['approveAgent', 'order', 'cancel']);
+      207 | });
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/responsiveness.spec.ts:204:49
+
+    Error Context: test-results/testnet/responsiveness-fill-wins-c-a9460-knowledgment-create-one-row-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/responsiveness-fill-wins-c-a9460-knowledgment-create-one-row-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/responsiveness-fill-wins-c-a9460-knowledgment-create-one-row-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [testnet-chromium] › tests/e2e-testnet/trade-history.spec.ts:103:1 › accepted order unlocks immediately while account refresh is slow, with a separate fills view 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('trade-position')
+    Expected substring: "0.0002"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toContainText" getByTestId('trade-position') with timeout 5000ms
+      - waiting for getByTestId('trade-position')
+
+
+      141 |     release();
+      142 |   }
+    > 143 |   await expect(page.getByTestId('trade-position')).toContainText('0.0002');
+          |                                                    ^
+      144 | });
+      145 |
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trade-history.spec.ts:143:52
+
+    Error Context: test-results/testnet/trade-history-accepted-ord-1d4fd--with-a-separate-fills-view-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trade-history-accepted-ord-1d4fd--with-a-separate-fills-view-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trade-history-accepted-ord-1d4fd--with-a-separate-fills-view-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:64:3 › push updates partial/full fills and exact fees once, ignoring duplicate/out-of-order evidence 1440px 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected substring: "0.0002 / 0.0004"
+    Received string:    "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010xec2f3564eae48ee8ae9da2381692041a"
+    Timeout: 12000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 12000ms
+      - waiting for getByTestId('journal-row')
+        28 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010xec2f3564eae48ee8ae9da2381692041a"
+
+
+      76 |     push(wire, { channel: 'userFills', data: { user: syntheticAddress, fills: [first, first] } });
+      77 |     pushOrder(wire);
+    > 78 |     await expect(page.getByTestId('journal-row')).toContainText('0.0002 / 0.0004', {
+         |                                                   ^
+      79 |       timeout: 12000,
+      80 |     });
+      81 |     await expect(page.getByTestId('recorded-fees')).toContainText('0.001 USDC · 1');
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:78:51
+
+    Error Context: test-results/testnet/trading-realtime-push-upda-a59c7-ut-of-order-evidence-1440px-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-push-upda-a59c7-ut-of-order-evidence-1440px-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-push-upda-a59c7-ut-of-order-evidence-1440px-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:64:3 › push updates partial/full fills and exact fees once, ignoring duplicate/out-of-order evidence 390px 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected substring: "0.0002 / 0.0004"
+    Received string:    "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010x1a460e491b8687404834e8709a0ad1c0"
+    Timeout: 12000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 12000ms
+      - waiting for getByTestId('journal-row')
+        28 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010x1a460e491b8687404834e8709a0ad1c0"
+
+
+      76 |     push(wire, { channel: 'userFills', data: { user: syntheticAddress, fills: [first, first] } });
+      77 |     pushOrder(wire);
+    > 78 |     await expect(page.getByTestId('journal-row')).toContainText('0.0002 / 0.0004', {
+         |                                                   ^
+      79 |       timeout: 12000,
+      80 |     });
+      81 |     await expect(page.getByTestId('recorded-fees')).toContainText('0.001 USDC · 1');
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:78:51
+
+    Error Context: test-results/testnet/trading-realtime-push-upda-90470-out-of-order-evidence-390px-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-push-upda-90470-out-of-order-evidence-390px-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-push-upda-90470-out-of-order-evidence-390px-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:104:1 › XYZ fill push updates the selected stock and keeps native/stock identities separate 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected pattern: / · 已成交 · /
+    Received string:  "xyz:NVDA · 掛單中 · 已成交 0 / 0.1 · 80010xfaed9c29c87d506818f57ea783fea2ce"
+    Timeout: 12000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 12000ms
+      - waiting for getByTestId('journal-row')
+        28 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "xyz:NVDA · 掛單中 · 已成交 0 / 0.1 · 80010xfaed9c29c87d506818f57ea783fea2ce"
+
+
+      58 | }
+      59 | async function waitFilled(page: Page) {
+    > 60 |   await expect(page.getByTestId('journal-row')).toContainText(/ · 已成交 · /, { timeout: 12000 });
+         |                                                 ^
+      61 | }
+      62 |
+      63 | for (const width of [1440, 390])
+        at waitFilled (/Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:60:49)
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:114:9
+
+    Error Context: test-results/testnet/trading-realtime-XYZ-fill--7f8d8-e-stock-identities-separate-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-XYZ-fill--7f8d8-e-stock-identities-separate-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-XYZ-fill--7f8d8-e-stock-identities-separate-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:124:1 › reconnect fills the gap after a disconnect without reapproval or resending 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected pattern: / · 已成交 · /
+    Received string:  "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010xb990256eec7c2632b264cb5edbb08413"
+    Timeout: 12000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 12000ms
+      - waiting for getByTestId('journal-row')
+        28 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010xb990256eec7c2632b264cb5edbb08413"
+
+
+      58 | }
+      59 | async function waitFilled(page: Page) {
+    > 60 |   await expect(page.getByTestId('journal-row')).toContainText(/ · 已成交 · /, { timeout: 12000 });
+         |                                                 ^
+      61 | }
+      62 |
+      63 | for (const width of [1440, 390])
+        at waitFilled (/Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:60:49)
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:134:9
+
+    Error Context: test-results/testnet/trading-realtime-reconnect-37a39-out-reapproval-or-resending-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-reconnect-37a39-out-reapproval-or-resending-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-reconnect-37a39-out-reapproval-or-resending-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:140:1 › rate limiting preserves unknown status then resumes from REST evidence on the next notification 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected pattern: / · 已成交 · /
+    Received string:  "BTC · 結果未知 · 已成交 0 / 0.0004 · 80010x3eedcca2caba15b890f35ec9efcb317c"
+    Timeout: 12000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 12000ms
+      - waiting for getByTestId('journal-row')
+        28 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "BTC · 結果未知 · 已成交 0 / 0.0004 · 80010x3eedcca2caba15b890f35ec9efcb317c"
+
+
+      58 | }
+      59 | async function waitFilled(page: Page) {
+    > 60 |   await expect(page.getByTestId('journal-row')).toContainText(/ · 已成交 · /, { timeout: 12000 });
+         |                                                 ^
+      61 | }
+      62 |
+      63 | for (const width of [1440, 390])
+        at waitFilled (/Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:60:49)
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:154:9
+
+    Error Context: test-results/testnet/trading-realtime-rate-limi-11d1c-ce-on-the-next-notification-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-rate-limi-11d1c-ce-on-the-next-notification-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-rate-limi-11d1c-ce-on-the-next-notification-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:158:1 › lost cancel response is resolved automatically by an order update, with one cancel POST 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected substring: "已取消"
+    Received string:    "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010xbae553a5a8c58e9b50033e48e25fb0a2"
+    Timeout: 12000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 12000ms
+      - waiting for getByTestId('journal-row')
+        28 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010xbae553a5a8c58e9b50033e48e25fb0a2"
+
+
+      167 |   await expect(page.getByTestId('trade-error')).toContainText('撤單結果未知');
+      168 |   pushOrder(wire);
+    > 169 |   await expect(page.getByTestId('journal-row')).toContainText('已取消', { timeout: 12000 });
+          |                                                 ^
+      170 |   await expect(page.getByTestId('trade-error')).toHaveCount(0, { timeout: 12000 });
+      171 |   expect(wire.writes).toEqual(['approveAgent', 'order', 'cancel']);
+      172 | });
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:169:49
+
+    Error Context: test-results/testnet/trading-realtime-lost-canc-61f7e-update-with-one-cancel-POST-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-lost-canc-61f7e-update-with-one-cancel-POST-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-lost-canc-61f7e-update-with-one-cancel-POST-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:174:1 › an order missing from open orders stays unknown until a terminal status or fill is verified 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected substring: "結果未知"
+    Received string:    "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010xf21d3d764d52613cfab8c3fd25b624a9"
+    Timeout: 12000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 12000ms
+      - waiting for getByTestId('journal-row')
+        28 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010xf21d3d764d52613cfab8c3fd25b624a9"
+
+
+      183 |   wire.statuses.clear();
+      184 |   push(wire, { channel: 'orderUpdates', data: [{ ...old, status: 'filled' }] });
+    > 185 |   await expect(page.getByTestId('journal-row')).toContainText('結果未知', { timeout: 12000 });
+          |                                                 ^
+      186 |   await expect(page.getByTestId('journal-row')).toContainText('0 / 0.0004');
+      187 |   expect(wire.writes).toEqual(['approveAgent', 'order']);
+      188 | });
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:185:49
+
+    Error Context: test-results/testnet/trading-realtime-an-order--d9964--status-or-fill-is-verified-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-an-order--d9964--status-or-fill-is-verified-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-an-order--d9964--status-or-fill-is-verified-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:190:1 › periodic reconciliation finds a silent fill without a push message 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected pattern: / · 已成交 · /
+    Received string:  "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010x376715892526bc7917f151d22b825cfe"
+    Timeout: 75000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 75000ms
+      - waiting for getByTestId('journal-row')
+        152 × locator resolved to <p data-testid="journal-row">…</p>
+            - unexpected value "BTC · 掛單中 · 已成交 0 / 0.0004 · 80010x376715892526bc7917f151d22b825cfe"
+
+
+      199 |   await page.clock.resume();
+      200 |   // Retain real read budgets: the rolling minute may defer the background-only reconciliation.
+    > 201 |   await expect(page.getByTestId('journal-row')).toContainText(/ · 已成交 · /, { timeout: 75_000 });
+          |                                                 ^
+      202 |   expect(wire.writes).toEqual(['approveAgent', 'order']);
+      203 | });
+      204 |
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:201:49
+
+    Error Context: test-results/testnet/trading-realtime-periodic--cc1ac-fill-without-a-push-message-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-periodic--cc1ac-fill-without-a-push-message-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-periodic--cc1ac-fill-without-a-push-message-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:251:1 › a burst affecting several local orders drains fairly without duplicate writes 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 3
+    Received: 1
+
+    Call Log:
+    - Timeout 95000ms exceeded while waiting on the predicate
+
+      277 |       { timeout: 95_000 },
+      278 |     )
+    > 279 |     .toBe(3);
+          |      ^
+      280 |   await expect(page.getByTestId('execution-live')).toContainText('LIVE', { timeout: 15_000 });
+      281 |   expect(wire.writes).toEqual(['approveAgent', 'order', 'order', 'order']);
+      282 | });
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-realtime.spec.ts:279:6
+
+    Error Context: test-results/testnet/trading-realtime-a-burst-a-84e80-ly-without-duplicate-writes-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-realtime-a-burst-a-84e80-ly-without-duplicate-writes-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-realtime-a-burst-a-84e80-ly-without-duplicate-writes-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:129:1 › XYZ lost partial-fill reply recovers by full coin identity and deduplicates fills 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected substring: "xyz:NVDA · 部分成交"
+    Received string:    "xyz:NVDA · 結果未知 · 已成交 0 / 0.1 · —0x5687db254cd055e724964b23106e397e"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 5000ms
+      - waiting for getByTestId('journal-row')
+        14 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "xyz:NVDA · 結果未知 · 已成交 0 / 0.1 · —0x5687db254cd055e724964b23106e397e"
+
+
+      142 |   await expireSyntheticReadWindow(page);
+      143 |   await connect(page);
+    > 144 |   await expect(page.getByTestId('journal-row')).toContainText('xyz:NVDA · 部分成交');
+          |                                                 ^
+      145 |   await expect(page.getByTestId('journal-row')).toContainText('0.05 / 0.1');
+      146 |   await expect(page.getByTestId('trade-position')).toContainText('xyz:NVDA · 0.05');
+      147 |   expect(wire.writes).toEqual(['approveAgent', 'order']);
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading-xyz.spec.ts:144:49
+
+    Error Context: test-results/testnet/trading-xyz-XYZ-lost-parti-25f41-tity-and-deduplicates-fills-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-xyz-XYZ-lost-parti-25f41-tity-and-deduplicates-fills-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-xyz-XYZ-lost-parti-25f41-tity-and-deduplicates-fills-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16) [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:109:1 › lost response recovers across refresh without resending or retaining the session key 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('journal-row')
+    Expected substring: "掛單中"
+    Received string:    "BTC · 結果未知 · 已成交 0 / 0.0002 · —0xe251a42989c16e86775ac6d8d765c270"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('journal-row') with timeout 5000ms
+      - waiting for getByTestId('journal-row')
+        14 × locator resolved to <p data-testid="journal-row">…</p>
+           - unexpected value "BTC · 結果未知 · 已成交 0 / 0.0002 · —0xe251a42989c16e86775ac6d8d765c270"
+
+
+      119 |   await expect(page.getByTestId('trade-error')).toContainText('訂單結果未知');
+      120 |   await connect(page);
+    > 121 |   await expect(page.getByTestId('journal-row')).toContainText('掛單中');
+          |                                                 ^
+      122 |   expect(wire.writes).toEqual(['approveAgent', 'order']);
+      123 |   await expect(page.getByTestId('trade-session')).toContainText('尚無可用');
+      124 | });
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/trading.spec.ts:121:49
+
+    Error Context: test-results/testnet/trading-lost-response-reco-e0f24-r-retaining-the-session-key-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/trading-lost-response-reco-e0f24-r-retaining-the-session-key-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/trading-lost-response-reco-e0f24-r-retaining-the-session-key-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16 failed
+    [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:6:1 › live public market, collapsible depth, price selection, deduplication and market isolation 
+    [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:57:1 › public feed degrades on silence and reconnects without interfering with order sync 
+    [testnet-chromium] › tests/e2e-testnet/homepage.spec.ts:6:1 › home shows public testnet charts without connecting or signing, and switches market identity 
+    [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:191:1 › fill wins cancellation race; early duplicate push and HTTP acknowledgment create one row 
+    [testnet-chromium] › tests/e2e-testnet/trade-history.spec.ts:103:1 › accepted order unlocks immediately while account refresh is slow, with a separate fills view 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:64:3 › push updates partial/full fills and exact fees once, ignoring duplicate/out-of-order evidence 1440px 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:64:3 › push updates partial/full fills and exact fees once, ignoring duplicate/out-of-order evidence 390px 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:104:1 › XYZ fill push updates the selected stock and keeps native/stock identities separate 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:124:1 › reconnect fills the gap after a disconnect without reapproval or resending 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:140:1 › rate limiting preserves unknown status then resumes from REST evidence on the next notification 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:158:1 › lost cancel response is resolved automatically by an order update, with one cancel POST 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:174:1 › an order missing from open orders stays unknown until a terminal status or fill is verified 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:190:1 › periodic reconciliation finds a silent fill without a push message 
+    [testnet-chromium] › tests/e2e-testnet/trading-realtime.spec.ts:251:1 › a burst affecting several local orders drains fairly without duplicate writes 
+    [testnet-chromium] › tests/e2e-testnet/trading-xyz.spec.ts:129:1 › XYZ lost partial-fill reply recovers by full coin identity and deduplicates fills 
+    [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:109:1 › lost response recovers across refresh without resending or retaining the session key 
+  102 passed (10.0m)
+[ELIFECYCLE] Command failed with exit code 1.

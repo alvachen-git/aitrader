@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "live-public-mainnet-ws",
+  "workPackage": "S1-03",
+  "runId": "2026-11-29T11-56-53-597Z-9ff89118",
+  "startedAtUtc": "2026-11-29T11:56:53.603Z",
+  "completedAtUtc": "2026-11-29T11:59:23.681Z",
+  "requestedSeconds": 150,
+  "exercise": true,
+  "liveMarkets": [
+    "xyz:NVDA",
+    "xyz:TSLA",
+    "xyz:AMD"
+  ],
+  "forcedDisconnectMs": 30000,
+  "liveAfterRecovery": true,
+  "network": "mainnet",
+  "endpoints": [
+    "https://api.hyperliquid.xyz/info",
+    "wss://api.hyperliquid.xyz/ws"
+  ],
+  "file": "events.ndjson",
+  "bytes": 1026426,
+  "lines": 692,
+  "sha256": "c01c0b027a9f03799ab8bc8263ec02cef88d94b20308c855ca7b25d61b3d42f2",
+  "maxMinuteWeight": 204,
+  "budget": {
+    "totalWeight": 362,
+    "rollingMinuteWeight": 138,
+    "requests": 28,
+    "retries": 0,
+    "pending": 0
+  },
+  "redaction": "Public trade users arrays removed; no wallet/account requests. JSON reserialized, not original wire bytes.",
+  "result": "PASS",
+  "error": null,
+  "limits": "Short diagnostic observation only. Local forced disconnect is not a provider outage. No 60-minute stability, market-hours, account, order or complete trade-history acceptance."
+}

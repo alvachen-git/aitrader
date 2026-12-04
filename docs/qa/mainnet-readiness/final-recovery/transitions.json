@@ -1,0 +1,198 @@
+[
+  {
+    "page": 1,
+    "coin": "BTC",
+    "startedAt": 1796304254808,
+    "endedAt": 1796304364270,
+    "phases": [
+      {
+        "at": 1796304254808,
+        "phase": "connecting",
+        "reason": "startup",
+        "visible": true
+      },
+      {
+        "at": 1796304254867,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304255444,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304255579,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796304264032,
+        "phase": "degraded",
+        "reason": "book-stale",
+        "visible": true
+      },
+      {
+        "at": 1796304266032,
+        "phase": "degraded",
+        "reason": "stream-silent",
+        "visible": true
+      },
+      {
+        "at": 1796304291030,
+        "phase": "degraded",
+        "reason": "book-stale",
+        "visible": true
+      },
+      {
+        "at": 1796304295130,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796304363408,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304363821,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304364123,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:NVDA",
+    "startedAt": 1796304364270,
+    "endedAt": 1796304367114,
+    "phases": [
+      {
+        "at": 1796304364270,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796304364353,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304364804,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304364994,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:TSLA",
+    "startedAt": 1796304367114,
+    "endedAt": 1796304369670,
+    "phases": [
+      {
+        "at": 1796304367114,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796304367163,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304367613,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "xyz:AMD",
+    "startedAt": 1796304369670,
+    "endedAt": 1796304372511,
+    "phases": [
+      {
+        "at": 1796304369670,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796304369748,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304370125,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304370278,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "page": 1,
+    "coin": "BTC",
+    "startedAt": 1796304372511,
+    "endedAt": 1796304375075,
+    "phases": [
+      {
+        "at": 1796304372511,
+        "phase": "connecting",
+        "reason": "market-switch",
+        "visible": true
+      },
+      {
+        "at": 1796304372564,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304372820,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796304373022,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  }
+]

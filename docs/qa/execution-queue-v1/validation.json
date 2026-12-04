@@ -1,0 +1,51 @@
+{
+  "buildId": "DrlRAhaC4qZ3vD13Peyp6",
+  "scope": "local testnet only",
+  "unit": {
+    "files": 50,
+    "passed": 756
+  },
+  "browserFull": {
+    "passed": 109,
+    "buildId": "ZAne9EV2g3ATnJnKjwJLM"
+  },
+  "browserFinalFocused": {
+    "passed": 27,
+    "buildId": "DrlRAhaC4qZ3vD13Peyp6",
+    "includesAdditionalSilentWalletCase": true
+  },
+  "checks": {
+    "build": "PASS",
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "sourceBoundaries": "PASS",
+    "changedSourceFormat": "PASS",
+    "wholeRepositoryFormat": "23 generated snapshot/QA files not formatted"
+  },
+  "syntheticConcurrency": {
+    "cancelVisibleMs": 230,
+    "twoOrderReceiptsWereHeld": true,
+    "notExchangeLatency": true
+  },
+  "livePublicRead": {
+    "pageStatus": 200,
+    "assets200": 16,
+    "marketStatus": "LIVE",
+    "walletConnected": false,
+    "signedTradesExecuted": 0,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "screenshot": "output/playwright/execution-queue-v1/live-public.png"
+  },
+  "files": {
+    "packages/hyperliquid-testnet/src/execution-work.ts": "a3e568b5b20e9ef25a070e75637be4074a9ca74363a3e83c8127805ea6301b2c",
+    "packages/hyperliquid-testnet/src/execution-queue.ts": "0c0546a14c777eb4122c76f770f9129fa46e04bc09672bf4fed78be23fb31265",
+    "packages/hyperliquid-testnet/src/journal.ts": "5c5a554e5dbe2d4f20e88da6c9071bb3fac3d8d25fb7129bada0ea096ffdda75",
+    "packages/hyperliquid-testnet/src/trading.ts": "68fd49b759b43d740484ec4d7b5428277da4c11f08db149bfe7fca8ee877dad4",
+    "packages/hyperliquid-testnet/src/wallet/policy.ts": "8a0ee57be5a8d0cb1f8a23889cd09a73b4d747919c1c27f9a45bf952d0b3d71f",
+    "packages/hyperliquid-testnet/src/trading-risk.ts": "aabd239ee52a37c8c36371fd2fd16aa833b35d5d5d244d210628f03a6e92f4f5",
+    "packages/execution-domain/src/intent.ts": "465c0eb0f1bb338b2e52d6257137767f414b62e198f66440fde954043a2ea6de",
+    "apps/testnet-web/app/trade/page.tsx": "c587be6d40e9fa3fe8d19803f02a09cb03d5fa27e21c3ddc07ac948ab861c193",
+    "apps/testnet-web/components/terminal/operation-feedback.ts": "159c364624b91e751e9be50c552f68d051450506b8578be4cd8f3054e2dc39fa"
+  }
+}

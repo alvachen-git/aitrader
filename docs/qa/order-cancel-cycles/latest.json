@@ -1,0 +1,749 @@
+{
+  "synthetic": true,
+  "clockAccelerated": false,
+  "budgetReset": false,
+  "samples": [
+    {
+      "stage": "idle",
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 2,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 1,
+        "clearinghouseState": 1,
+        "userAbstraction": 1,
+        "spotClearinghouseState": 1,
+        "userRateLimit": 1,
+        "extraAgents": 1
+      }
+    },
+    {
+      "cycle": 1,
+      "previewMs": 838,
+      "submitMs": 1328,
+      "cancelMs": 1310,
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 4,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 1,
+        "clearinghouseState": 3,
+        "userAbstraction": 3,
+        "spotClearinghouseState": 3,
+        "userRateLimit": 2,
+        "extraAgents": 3,
+        "activeAssetData": 2,
+        "userFees": 2,
+        "orderStatus": 3
+      }
+    },
+    {
+      "cycle": 2,
+      "previewMs": 61,
+      "submitMs": 816,
+      "cancelMs": 1301,
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 5,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 2,
+        "clearinghouseState": 4,
+        "userAbstraction": 4,
+        "spotClearinghouseState": 4,
+        "userRateLimit": 2,
+        "extraAgents": 5,
+        "activeAssetData": 3,
+        "userFees": 3,
+        "orderStatus": 6,
+        "userFillsByTime": 1
+      }
+    },
+    {
+      "cycle": 3,
+      "previewMs": 69,
+      "submitMs": 831,
+      "cancelMs": 1312,
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 6,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 2,
+        "clearinghouseState": 5,
+        "userAbstraction": 5,
+        "spotClearinghouseState": 5,
+        "userRateLimit": 2,
+        "extraAgents": 7,
+        "activeAssetData": 4,
+        "userFees": 4,
+        "orderStatus": 10,
+        "userFillsByTime": 2
+      }
+    },
+    {
+      "cycle": 4,
+      "previewMs": 62,
+      "submitMs": 1343,
+      "cancelMs": 1312,
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 7,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 2,
+        "meta": 4,
+        "spotMeta": 2,
+        "frontendOpenOrders": 2,
+        "clearinghouseState": 6,
+        "userAbstraction": 6,
+        "spotClearinghouseState": 6,
+        "userRateLimit": 2,
+        "extraAgents": 9,
+        "activeAssetData": 5,
+        "userFees": 5,
+        "orderStatus": 15,
+        "userFillsByTime": 3
+      }
+    },
+    {
+      "cycle": 5,
+      "previewMs": 55,
+      "submitMs": 1323,
+      "cancelMs": 1305,
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 8,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 2,
+        "meta": 4,
+        "spotMeta": 2,
+        "frontendOpenOrders": 2,
+        "clearinghouseState": 7,
+        "userAbstraction": 7,
+        "spotClearinghouseState": 7,
+        "userRateLimit": 3,
+        "extraAgents": 11,
+        "activeAssetData": 6,
+        "userFees": 6,
+        "orderStatus": 19,
+        "userFillsByTime": 4
+      }
+    },
+    {
+      "cycle": 6,
+      "previewMs": 57,
+      "submitMs": 833,
+      "cancelMs": 1332,
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 9,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 2,
+        "meta": 4,
+        "spotMeta": 2,
+        "frontendOpenOrders": 2,
+        "clearinghouseState": 8,
+        "userAbstraction": 8,
+        "spotClearinghouseState": 8,
+        "userRateLimit": 3,
+        "extraAgents": 13,
+        "activeAssetData": 7,
+        "userFees": 7,
+        "orderStatus": 23,
+        "userFillsByTime": 5
+      }
+    },
+    {
+      "stage": "archive-converged",
+      "canceled": 6
+    }
+  ],
+  "reads": {
+    "metaAndAssetCtxs": 1,
+    "l2Book": 9,
+    "candleSnapshot": 1,
+    "recentTrades": 1,
+    "perpDexs": 2,
+    "meta": 4,
+    "spotMeta": 2,
+    "frontendOpenOrders": 3,
+    "clearinghouseState": 8,
+    "userAbstraction": 8,
+    "spotClearinghouseState": 8,
+    "userRateLimit": 3,
+    "extraAgents": 13,
+    "activeAssetData": 7,
+    "userFees": 7,
+    "orderStatus": 24,
+    "userFillsByTime": 6
+  },
+  "writes": [
+    "approveAgent",
+    "order",
+    "cancel",
+    "order",
+    "cancel",
+    "order",
+    "cancel",
+    "order",
+    "cancel",
+    "order",
+    "cancel",
+    "order",
+    "cancel"
+  ],
+  "budget": {
+    "at": 1796272190914,
+    "state": {
+      "buckets": [
+        {
+          "at": 1796272130938,
+          "weight": 1,
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272130940,
+          "weight": 20,
+          "id": "aaf5a060-906b-44bc-905a-c0a8454505cc",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272130940,
+          "weight": 2,
+          "id": "f7077ede-046e-4554-ac1c-92e42719b392",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272131469,
+          "weight": 2,
+          "id": "3d4dc845-144c-492f-8a79-862ea38540c0",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272131881,
+          "weight": 2,
+          "id": "0aed23aa-11a8-479b-980b-d183b6538d8f",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272132135,
+          "weight": 20,
+          "id": "f7a52bdd-fccb-4e52-bcb4-1dc8f336cda9",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272132391,
+          "weight": 20,
+          "id": "6746ead6-b9aa-4d03-9227-8ed71d420674",
+          "priority": "background"
+        },
+        {
+          "at": 1796272138836,
+          "weight": 1,
+          "priority": "normal"
+        },
+        {
+          "at": 1796272138839,
+          "weight": 20,
+          "id": "7f9ade6b-a1ab-4d04-aab0-30f4c7038fcc",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272138839,
+          "weight": 20,
+          "id": "479081bd-bc37-40df-8190-d025ce9c07be",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272138840,
+          "weight": 2,
+          "id": "014d7493-3aec-43a4-a748-7a4d7f52d3e3",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272138840,
+          "weight": 20,
+          "id": "60b825ff-32a5-46b4-a0ff-99baacb5e5c7",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272138840,
+          "weight": 20,
+          "id": "11d50f22-ea76-4927-8d0a-ac55325de572",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272138840,
+          "weight": 2,
+          "id": "87a9a667-676f-478b-a602-55ebc005cf24",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272138841,
+          "weight": 2,
+          "id": "87305b65-7871-488f-b5b1-dc8c6a1a4ecf",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272139637,
+          "weight": 1,
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272139638,
+          "weight": 20,
+          "id": "1a89c08f-dc24-4217-9ab9-3d346d18f217",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272139638,
+          "weight": 2,
+          "id": "622740ce-9459-4804-a33e-1facdecfdbcf",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272140157,
+          "weight": 2,
+          "id": "eb54e0d5-2ba9-4224-b228-2eef701922da",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272140395,
+          "weight": 2,
+          "id": "9cf297e6-460d-4bae-85e0-a134d8187989",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272140908,
+          "weight": 2,
+          "id": "7865d5a4-d1c8-425e-8fac-22d85d628eea",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272141164,
+          "weight": 20,
+          "id": "a3acba7c-07ae-41a6-89df-3667e975beb7",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272147552,
+          "weight": 1,
+          "priority": "normal"
+        },
+        {
+          "at": 1796272147554,
+          "weight": 20,
+          "id": "686313bc-a302-46f7-b457-8e0d92e10fc4",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272147565,
+          "weight": 20,
+          "id": "edf12170-0d34-4641-9e84-810f12224941",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272147566,
+          "weight": 2,
+          "id": "2b99de34-dc64-4b37-aeed-1d6ada4ad8ec",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272147567,
+          "weight": 20,
+          "id": "7450ccbe-b7b1-4246-bdc7-56e2ef41ae5f",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272147567,
+          "weight": 20,
+          "id": "d530ea28-7679-4167-82b6-d6c4000431ee",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272147567,
+          "weight": 2,
+          "id": "e803cac4-f709-4527-8e8d-7cb002df7407",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272147568,
+          "weight": 2,
+          "id": "53446dcd-e533-480d-84e1-408c32228730",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272148371,
+          "weight": 1,
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272148372,
+          "weight": 20,
+          "id": "0d953abb-099a-4ed0-b9fc-4a1cd7c0ff57",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272148373,
+          "weight": 2,
+          "id": "f21c15a1-b9bd-4ca6-94cc-e7c028826f75",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272148900,
+          "weight": 2,
+          "id": "f264ef78-1da7-4f48-97a2-38a438f97d87",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272148905,
+          "weight": 2,
+          "id": "dfac7db5-4901-45f4-b9b2-f2356d7870fc",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272149417,
+          "weight": 2,
+          "id": "3e8b28f6-09c9-460b-99f9-e84c59d29f52",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272149672,
+          "weight": 20,
+          "id": "4e5f1924-741f-465c-8421-8470e1690abd",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156268,
+          "weight": 1,
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156270,
+          "weight": 20,
+          "id": "d6776447-12fe-4010-b272-48d2457917e2",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156272,
+          "weight": 20,
+          "id": "2e9f916d-5845-49b1-9aea-0decb6c93f8f",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156272,
+          "weight": 2,
+          "id": "981afab9-cadc-41da-b290-f99b12a1e2ee",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156272,
+          "weight": 20,
+          "id": "8e87f078-e29c-4c42-becc-5d7a5653e7a6",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156273,
+          "weight": 20,
+          "id": "cc494c14-004c-4698-a810-14d2237c3d9c",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156273,
+          "weight": 20,
+          "id": "83e7196b-d4b5-434d-bd42-9c36a6b90292",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156273,
+          "weight": 20,
+          "id": "19f0301e-0f5e-4ef1-a097-eb856a275582",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156273,
+          "weight": 20,
+          "id": "61eb1a0a-2444-4738-bc02-a124f0642faa",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156526,
+          "weight": 20,
+          "id": "74c53d32-8147-4b1c-b302-539a5b5d4131",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156536,
+          "weight": 2,
+          "id": "13db6008-f2ac-4de4-bf02-1cbda3da0ebe",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272156537,
+          "weight": 2,
+          "id": "1fea0716-4412-4b85-83cf-c227594c2f85",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272157427,
+          "weight": 2,
+          "id": "7730aed2-38ad-4b4f-b304-8cd1ff767cef",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272157588,
+          "weight": 1,
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272157603,
+          "weight": 20,
+          "id": "e2ac144c-58ad-49d5-a189-0d295b18019a",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272157603,
+          "weight": 2,
+          "id": "fa137c79-4b54-44b3-bfaa-97f19c7128ec",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272158135,
+          "weight": 2,
+          "id": "08cda770-4fc0-41a0-ad86-3a56660c0bfa",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272158551,
+          "weight": 2,
+          "id": "2a9840de-f712-45a5-96a1-ba6ba1e23f29",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272158808,
+          "weight": 20,
+          "id": "f063981a-c886-4c82-9c91-cb7ad10f47c6",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165503,
+          "weight": 20,
+          "id": "e6cc513d-a513-4e03-a338-5253cd5d0f79",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165758,
+          "weight": 1,
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165760,
+          "weight": 20,
+          "id": "8d4d010c-c1de-42c1-97f7-86b1afdffa84",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165761,
+          "weight": 20,
+          "id": "1824d02a-97b3-48ad-ac73-37564e8a28f4",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165762,
+          "weight": 2,
+          "id": "3b85a043-44b2-40b9-9c97-94316f18f8ca",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165762,
+          "weight": 20,
+          "id": "47342e7b-a6bd-4660-ab82-d17f49e78c45",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165762,
+          "weight": 20,
+          "id": "4f63c316-85d4-4c3e-9cae-bdea7a2aebd2",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165763,
+          "weight": 2,
+          "id": "3a38f7ed-66a4-4243-b010-409026d79f1a",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272165763,
+          "weight": 2,
+          "id": "52f43cd3-eb3c-4d1f-828a-a06dc4750d3e",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272166554,
+          "weight": 2,
+          "id": "52d95637-fbed-4d22-a25b-2ea90598bf53",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272166804,
+          "weight": 1,
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272166817,
+          "weight": 20,
+          "id": "ca9ea7e2-c7ce-45b5-b460-9d2c538a1b32",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272166818,
+          "weight": 2,
+          "id": "c8cb508c-790b-4c56-89c0-2660f1da8d1f",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272167344,
+          "weight": 2,
+          "id": "339435ec-7e2d-4e49-89e3-9b5f1440293b",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272167756,
+          "weight": 2,
+          "id": "db21cd46-8fdb-400f-975c-1de38728d05f",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272168012,
+          "weight": 20,
+          "id": "bf24ac78-8d29-4fe7-b0c6-6b693f5f41c7",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272174719,
+          "weight": 1,
+          "priority": "normal"
+        },
+        {
+          "at": 1796272174722,
+          "weight": 20,
+          "id": "31e0c49e-e7b2-4616-8c4b-82287d9646f1",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272174734,
+          "weight": 20,
+          "id": "88d6039c-a274-4f59-924b-c75829d53490",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272174735,
+          "weight": 2,
+          "id": "869b655a-83f9-49ff-a7f9-18a1f074c60c",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272174735,
+          "weight": 20,
+          "id": "66806573-5716-4cac-a1f9-1f288f253138",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272174736,
+          "weight": 20,
+          "id": "f37f3847-8009-4942-83ae-e3d13d0dc4b8",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272174736,
+          "weight": 2,
+          "id": "3b3f5b53-1fcd-45b7-9e50-e34a538df52f",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272174737,
+          "weight": 2,
+          "id": "43045697-5d42-469e-ad6b-e095d4d4a6ae",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272175423,
+          "weight": 2,
+          "id": "69267074-c1d9-4554-9dd4-b04d5bb333f9",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272175555,
+          "weight": 1,
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272175568,
+          "weight": 20,
+          "id": "03a85daf-ee2e-4485-9974-9ffba13e6351",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272175569,
+          "weight": 2,
+          "id": "c8262618-36e8-4437-bceb-f75c48158cb7",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272176090,
+          "weight": 2,
+          "id": "fb16df17-e6ea-4583-b242-8cf5cddbb070",
+          "priority": "cancel"
+        },
+        {
+          "at": 1796272176501,
+          "weight": 2,
+          "id": "eea75ae0-6368-431b-9c01-0744932afecc",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272189803,
+          "weight": 2,
+          "id": "38aa400a-c343-4928-834c-1cd89c3bda21",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272190063,
+          "weight": 20,
+          "id": "68c93b83-a03d-4aea-808f-dd5aa2db0e90",
+          "priority": "normal"
+        },
+        {
+          "at": 1796272190333,
+          "weight": 20,
+          "id": "9edb237b-8f09-4b2a-b1c6-3edb835108c3",
+          "priority": "background"
+        }
+      ],
+      "blockedUntil": 0,
+      "strikes": 0,
+      "lastFailure": 0,
+      "used": 0,
+      "cap": null,
+      "quotaAt": 0,
+      "lastSlow": 0
+    }
+  }
+}

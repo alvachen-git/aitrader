@@ -1,0 +1,43 @@
+$ playwright test
+[WebServer] (node:87715) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:87719) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 29 tests using 1 worker
+
+(node:87751) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [chromium] › tests/e2e/account.spec.ts:5:1 › wallet selection, rejection, Standard→Unified switch and local disconnect stay read-only (682ms)
+  ✓   2 [chromium] › tests/e2e/account.spec.ts:58:1 › chooses Rabby and requires a new explicit connection after refresh (367ms)
+  ✓   3 [chromium] › tests/e2e/account.spec.ts:82:1 › no-extension and narrow screen states remain usable without network or prompts (117ms)
+  ✓   4 [chromium] › tests/e2e/account.spec.ts:97:1 › unknown mode keeps confirmed raw sources without claiming Standard balances (249ms)
+  ✓   5 [chromium] › tests/e2e/account.spec.ts:112:1 › failed XYZ state remains unavailable rather than zero or empty, while other sources render (3.0s)
+  ✓   6 [chromium] › tests/e2e/account.spec.ts:126:1 › Binance Unified account confirms all six streams and uses only the selected provider (275ms)
+  ✓   7 [chromium] › tests/e2e/binance-wallet.spec.ts:4:1 › real SDK renders QR; cancel destroys relay context and retry works without persisting sessions (11.1s)
+  ✓   8 [chromium] › tests/e2e/binance-wallet.spec.ts:36:1 › actual SDK handles phone rejection, approval, account change and disconnect with memory-only storage (11.0s)
+  ✓   9 [chromium] › tests/e2e/binance-wallet.spec.ts:71:1 › wallet frame refuses transaction RPC and parent ignores forged events (6.0s)
+  ✓  10 [chromium] › tests/e2e/faults.spec.ts:14:1 › 30 seconds of transport outage clears calculations, preserves risk and recovers both sessions (1.1m)
+  ✓  11 [chromium] › tests/e2e/faults.spec.ts:60:1 › late address A response cannot overwrite B in the full terminal (474ms)
+  ✓  12 [chromium] › tests/e2e/faults.spec.ts:93:1 › XYZ HTTP 429 is explicit and recovers without fabricating an empty account (3.8s)
+  ✓  13 [chromium] › tests/e2e/faults.spec.ts:113:1 › visibility lifecycle pauses sockets and rechecks the current wallet before resuming (1.0m)
+  ✓  14 [chromium] › tests/e2e/faults.spec.ts:144:1 › twenty real-time market and interval changes return to one public socket and six subscriptions (5.0m)
+  ✓  15 [chromium] › tests/e2e/foundation.spec.ts:4:1 › home discovers default candidate, routes to it, and never requests a wallet automatically (258ms)
+  ✓  16 [chromium] › tests/e2e/foundation.spec.ts:32:1 › home selects a discovered available candidate rather than assuming NVDA exists (225ms)
+  ✓  17 [chromium] › tests/e2e/observations.spec.ts:4:1 › decimal depth, partial coverage and funding directions preserve language but reset with market (481ms)
+  ✓  18 [chromium] › tests/e2e/observations.spec.ts:53:1 › stale book clears estimates and fresh source data restores them (22.8s)
+  ✓  19 [chromium] › tests/e2e/observations.spec.ts:74:3 › missing funding is distinct from zero (null) (254ms)
+  ✓  20 [chromium] › tests/e2e/observations.spec.ts:74:3 › missing funding is distinct from zero (0) (224ms)
+  ✓  21 [chromium] › tests/e2e/observations.spec.ts:94:3 › filled observation tools fit 1440px in both languages (468ms)
+  ✓  22 [chromium] › tests/e2e/observations.spec.ts:94:3 › filled observation tools fit 390px in both languages (455ms)
+  ✓  23 [chromium] › tests/e2e/terminal.spec.ts:6:1 › direct routes, language, interval and market switches keep one page lifecycle (2.0m)
+  ✓  24 [chromium] › tests/e2e/terminal.spec.ts:77:1 › unavailable route retains wallet and all existing positions; no fabricated protocol coin (514ms)
+  ✓  25 [chromium] › tests/e2e/terminal.spec.ts:102:1 › empty and one-sided data keep explicit states and never substitute Mark for Last (195ms)
+  ✓  26 [chromium] › tests/e2e/terminal.spec.ts:114:1 › metadata failure and no available candidates give retryable unavailable pages (225ms)
+  ✓  27 [chromium] › tests/e2e/terminal.spec.ts:134:3 › terminal is readable at 1440x900 in both languages (425ms)
+  ✓  28 [chromium] › tests/e2e/terminal.spec.ts:134:3 › terminal is readable at 1280x800 in both languages (419ms)
+  ✓  29 [chromium] › tests/e2e/terminal.spec.ts:134:3 › terminal is readable at 390x844 in both languages (383ms)
+
+  Slow test file: [chromium] › tests/e2e/faults.spec.ts (7.2m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  29 passed (10.3m)

@@ -1,0 +1,82 @@
+{
+  "kind": "account-ack-fix-validation",
+  "date": "2026-11-30",
+  "productionBuildId": "e2qzQNgGUvGWdYfEj8xX3",
+  "environment": {
+    "node": "24.22.3",
+    "pnpm": "11.25.0",
+    "platform": "macOS arm64",
+    "browser": "Chromium"
+  },
+  "commands": [
+    {
+      "command": "./pnpmw test",
+      "exitCode": 0,
+      "files": 21,
+      "tests": 331
+    },
+    {
+      "command": "./pnpmw typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "./pnpmw lint",
+      "exitCode": 0
+    },
+    {
+      "command": "./pnpmw format:check",
+      "exitCode": 0
+    },
+    {
+      "command": "./pnpmw build",
+      "exitCode": 0
+    },
+    {
+      "command": "./pnpmw test:e2e",
+      "exitCode": 0,
+      "tests": 29,
+      "reportedDuration": "10.3m",
+      "log": "browser-regression.log"
+    },
+    {
+      "command": "./pnpmw verify:fixtures",
+      "exitCode": 0,
+      "samples": 30
+    },
+    {
+      "command": "./pnpmw verify:observations",
+      "exitCode": 0,
+      "scope": "Archive integrity; historical INCOMPLETE retained"
+    },
+    {
+      "command": "./pnpmw verify:accounts",
+      "exitCode": 0,
+      "scope": "Existing zero-address shapes, not real-wallet acceptance"
+    },
+    {
+      "command": "./pnpmw verify:terminal",
+      "exitCode": 0,
+      "scope": "Archive integrity; historical FAIL attempts retained, no new hourly observation"
+    },
+    {
+      "command": "./pnpmw check:boundaries",
+      "exitCode": 0,
+      "productionFiles": 41
+    },
+    {
+      "command": "./pnpmw exec node --import tsx scripts/probe-account-acks.ts",
+      "exitCode": 0,
+      "status": "ACKS_VERIFIED",
+      "confirmed": 6,
+      "errors": 0,
+      "file": "probes/2026-11-30T09-35-47.343Z.json"
+    }
+  ],
+  "localAccountPageHttpStatus": 200,
+  "postFixRealWalletAcceptance": "NOT_RUN",
+  "hourlyObservationRerun": "NOT_RUN",
+  "cleanDependencyInstallRerun": "NOT_RUN",
+  "dependencyLockChanged": false,
+  "remoteCI": "NOT_RUN",
+  "publicationOrDeployment": false
+}

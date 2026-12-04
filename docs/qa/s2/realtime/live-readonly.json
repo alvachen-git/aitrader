@@ -1,0 +1,108 @@
+{
+  "startedAt": "2026-12-01T03:49:16.467Z",
+  "finishedAt": "2026-12-01T03:50:21.483Z",
+  "durationSeconds": 65,
+  "network": "testnet",
+  "accountRedacted": true,
+  "financialPayloadsRetained": false,
+  "writes": 0,
+  "methods": ["subscribe", "ping"],
+  "channels": { "subscriptionResponse": 4, "userFills": 2, "pong": 11 },
+  "snapshots": 2,
+  "invalidEvents": 0,
+  "syncs": 6,
+  "connections": 2,
+  "liveConnections": [1, 2],
+  "states": [
+    {
+      "phase": "connecting",
+      "reason": null,
+      "acknowledgements": 0,
+      "connection": 0
+    },
+    {
+      "phase": "syncing",
+      "reason": null,
+      "acknowledgements": 0,
+      "connection": 1
+    },
+    {
+      "phase": "degraded",
+      "reason": "PUSH_UNAVAILABLE",
+      "acknowledgements": 0,
+      "connection": 1
+    },
+    {
+      "phase": "degraded",
+      "reason": "PUSH_UNAVAILABLE",
+      "acknowledgements": 1,
+      "connection": 1
+    },
+    {
+      "phase": "degraded",
+      "reason": "PUSH_UNAVAILABLE",
+      "acknowledgements": 2,
+      "connection": 1
+    },
+    {
+      "phase": "syncing",
+      "reason": "PUSH_UNAVAILABLE",
+      "acknowledgements": 2,
+      "connection": 1
+    },
+    { "phase": "live", "reason": null, "acknowledgements": 2, "connection": 1 },
+    {
+      "phase": "reconnecting",
+      "reason": "STREAM_DISCONNECTED",
+      "acknowledgements": 0,
+      "connection": 1
+    },
+    {
+      "phase": "syncing",
+      "reason": "STREAM_DISCONNECTED",
+      "acknowledgements": 0,
+      "connection": 2
+    },
+    {
+      "phase": "syncing",
+      "reason": "STREAM_DISCONNECTED",
+      "acknowledgements": 1,
+      "connection": 2
+    },
+    {
+      "phase": "syncing",
+      "reason": "STREAM_DISCONNECTED",
+      "acknowledgements": 2,
+      "connection": 2
+    },
+    { "phase": "live", "reason": null, "acknowledgements": 2, "connection": 2 },
+    {
+      "phase": "syncing",
+      "reason": null,
+      "acknowledgements": 2,
+      "connection": 2
+    },
+    { "phase": "live", "reason": null, "acknowledgements": 2, "connection": 2 },
+    {
+      "phase": "syncing",
+      "reason": null,
+      "acknowledgements": 2,
+      "connection": 2
+    },
+    { "phase": "live", "reason": null, "acknowledgements": 2, "connection": 2 },
+    {
+      "phase": "syncing",
+      "reason": null,
+      "acknowledgements": 2,
+      "connection": 2
+    },
+    { "phase": "live", "reason": null, "acknowledgements": 2, "connection": 2 },
+    {
+      "phase": "closed",
+      "reason": null,
+      "acknowledgements": 0,
+      "connection": 2
+    }
+  ],
+  "pass": true
+}

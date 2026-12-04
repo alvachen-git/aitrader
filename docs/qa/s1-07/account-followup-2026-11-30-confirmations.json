@@ -1,0 +1,63 @@
+{
+  "kind": "manual-account-acceptance-followup",
+  "receivedDate": "2026-11-30",
+  "timeZone": "Asia/Shanghai",
+  "testTimestamp": null,
+  "evidenceSource": "User self-report in project chat; not direct developer observation",
+  "responses": [
+    {
+      "accountLabel": "Standard",
+      "questionScope": "Compare native DEX / XYZ balances, existing positions and orders with the official Hyperliquid application; identify wallet, raw mode and one existing market/item.",
+      "answerVerbatim": "一致",
+      "comparison": "USER_REPORTED_MATCH"
+    },
+    {
+      "accountLabel": "Unified",
+      "questionScope": "Compare spot-based balance, existing positions and orders with the official Hyperliquid application without adding DEX accountValue; identify wallet, raw mode and one existing market/item.",
+      "answerVerbatim": "一致",
+      "comparison": "USER_REPORTED_MATCH"
+    }
+  ],
+  "missingForEachAccount": [
+    "wallet name",
+    "raw mode",
+    "market code",
+    "position or order item kind, or explicit absence"
+  ],
+  "existingPositionOrOrderCoverage": "UNCONFIRMED",
+  "metamaskOrRabbyEvidence": "NOT_RUN",
+  "ac30Overall": "NOT_RUN",
+  "decision": "Record positive user feedback as partial real-account evidence; do not infer missing metadata or close the full acceptance item.",
+  "baseDeliverySnapshot": {
+    "path": "docs/qa/s1-07/source-hashes.json",
+    "sha256": "36fc502a03985a8b6359f037ed05327dbcb169b488ac6350ac5a60c8caa284d5",
+    "preserved": true
+  },
+  "productionAndAutomatedEvidenceUnchanged": true,
+  "documentationFiles": [
+    {
+      "path": "README.md",
+      "sha256": "290f36e1b097bd365739e142c680d53128d1c8c3e4b2d2e808a3ed1519225dbd"
+    },
+    {
+      "path": "docs/API_CONTRACTS.md",
+      "sha256": "b6652676cb6f2088f42638456bbba7f5b1267d653590f28e5fc4048b4e733800"
+    },
+    {
+      "path": "docs/qa/s1/acceptance-matrix.md",
+      "sha256": "af444c52ecfd2314f9a87e25931def106b664cdb0be175ddbaa71cd64aa32bba"
+    },
+    {
+      "path": "docs/qa/s1-07/REPORT.md",
+      "sha256": "88ff318350e42079ddcd899d0a55a2b9c96856bc0267b92837c56e74efcb13e0"
+    },
+    {
+      "path": "docs/qa/s1-07/real-accounts.json",
+      "sha256": "60c13d7afc69314630a9b3cf0d14a609f51f8a7e6be055062fbcbe6df91c980c"
+    },
+    {
+      "path": "docs/qa/s1-07/account-checklist.md",
+      "sha256": "ac302ca5db8b172a9f306b3aaa99578abe1ecda08d015090deb820076832bcc1"
+    }
+  ]
+}

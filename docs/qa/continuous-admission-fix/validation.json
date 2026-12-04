@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-02T16:14:07.187296+08:00",
+  "buildId": "-zinHV0ElyYhx6Jm11mhh",
+  "checks": {
+    "unit": {
+      "passed": 776,
+      "files": 53
+    },
+    "browser": {
+      "passed": 118,
+      "failed": 0,
+      "duration": "7.3m",
+      "retries": 0
+    },
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "boundaries": "PASS",
+    "productionBuild": "PASS",
+    "modifiedSourceFormat": "PASS"
+  },
+  "continuousFlow": {
+    "realClock": true,
+    "budgetReset": false,
+    "infoDelayMs": 250,
+    "exchangeDelayMs": 250,
+    "orderGapMs": 3500,
+    "ordersPerRun": 3,
+    "cancelsPerRun": 1,
+    "metrics": [
+      {
+        "width": 1440,
+        "price": "58000",
+        "reviewMs": 845,
+        "orderReportedMs": 992
+      },
+      {
+        "width": 1440,
+        "price": "57900",
+        "reviewMs": 855,
+        "orderReportedMs": 840
+      },
+      {
+        "width": 1440,
+        "price": "57800",
+        "reviewMs": 853,
+        "orderReportedMs": 827
+      },
+      {
+        "width": 1440,
+        "cancelReportedMs": 1331
+      },
+      {
+        "width": 390,
+        "price": "58000",
+        "reviewMs": 822,
+        "orderReportedMs": 830
+      },
+      {
+        "width": 390,
+        "price": "58000",
+        "reviewMs": 854,
+        "orderReportedMs": 807
+      },
+      {
+        "width": 390,
+        "price": "58000",
+        "reviewMs": 832,
+        "orderReportedMs": 826
+      },
+      {
+        "width": 390,
+        "cancelReportedMs": 1317
+      }
+    ]
+  },
+  "walletAndExchange": "synthetic",
+  "realWalletTrading": "NOT_RUN",
+  "productionSources": {
+    "packages/hyperliquid-testnet/src/rate-budget.ts": "9af94ce6088d19cd04d43f047dcc99e0dffc94758d05c069fa29998278768259",
+    "packages/hyperliquid-testnet/src/http.ts": "c81520aeda83e53bc8d447cd4652b1c98906d0906de292599577f44329e08620",
+    "packages/hyperliquid-testnet/src/read-batch.ts": "0f3177a8a88b799e93252214920b09e0a9d02a8dea574633ef6398459b15337e",
+    "packages/hyperliquid-testnet/src/reader.ts": "4d15aebe9b3d6fa6b5804baebf6e125c0a142909d3cf167c831763e0a9c3a1ad",
+    "packages/hyperliquid-testnet/src/trading-risk.ts": "aa9a1d4afefad2ab3771e7960e1feb82f116af46aa095b94190055722bf8a5c7",
+    "packages/hyperliquid-testnet/src/recovery-reader.ts": "95fd534025f6c89ff3240fd58095e3f989e21a8a705ae6792f8da3f97a6fcac7",
+    "packages/hyperliquid-testnet/src/trading.ts": "ac46a139e6ea68114256a0e4718221135ad93cf2a9cd888cee84a07caa975eb4",
+    "packages/hyperliquid-testnet/src/execution-stream.ts": "2e6f2a4e79d3797a4152e2c2f8570b43bb0a01ed8a541490958ce7ee29cbc5a4",
+    "packages/hyperliquid-testnet/src/index.ts": "832247d3635a3de2d0d2ef1139dfcd3fbfc906f76593ecbad9bf6a40f0ac3ac0",
+    "packages/hyperliquid-testnet/src/market-stream.ts": "fa22239e88c673a1745160a95769564dca0e3ecf6c1342e9e0a0fe062d0460f1",
+    "apps/testnet-web/app/trade/page.tsx": "6359d3b92df01b6ed4ec70189ba1eca0a69c327113bfbb007fd6eb3da3a4b93e",
+    "apps/testnet-web/components/terminal/use-market.ts": "a0b9915ebcb7ccab2509f2f37d3247f48c41cf150111f7fe3fde0f23cca8dd59"
+  }
+}

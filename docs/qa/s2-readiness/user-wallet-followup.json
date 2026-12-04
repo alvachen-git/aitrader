@@ -1,0 +1,33 @@
+{
+  "kind": "manual-wallet-availability-followup",
+  "receivedDate": "2026-11-30",
+  "recordedAtUtc": "2026-11-30T10:14:04.087513+00:00",
+  "clientTimeZone": "Asia/Shanghai",
+  "testTime": null,
+  "source": "User reply in this project chat",
+  "userReply": "币安 App 手机扫码连接测试过，结果ok，其他MetaMask、Rabby 没有账号，无法测试",
+  "binanceAppQrConnection": {
+    "status": "USER_REPORTED_PASS",
+    "scope": "Mobile App QR connection only",
+    "developerDirectObservation": false,
+    "transactionSigning": "NOT_RUN",
+    "extendedLifecycle": "NOT_RUN"
+  },
+  "metamaskRabby": {
+    "status": "NOT_RUN",
+    "availability": "UNAVAILABLE_FOR_CURRENT_TESTER",
+    "reason": "User has no accounts available and cannot test them."
+  },
+  "standardAccountDetails": "STILL_NOT_PROVIDED",
+  "specificationScopeWaiver": false,
+  "s1Overall": "ENGINEERING_CANDIDATE",
+  "ac14": "NOT_RUN",
+  "ac29": "NOT_RUN",
+  "ac30": "NOT_RUN",
+  "previousEvidence": {
+    "path": "docs/qa/s1-07/account-frame-fix/user-confirmation-2026-11-30.json",
+    "sha256": "f71e1b5b97c8d2b89c56bc75a08efcc7311b8cc3b85cd7c21d3abae87e808721",
+    "preserved": true
+  },
+  "privacy": "No addresses, balances, signatures or credentials requested or recorded."
+}

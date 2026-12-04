@@ -1,0 +1,41 @@
+{
+  "completed_at": "2026-12-01T14:09:08.556743+00:00",
+  "build_id": "WjPanqQ8WWwQcQakUe21z",
+  "production_source_sha256": "9248642348c24cd8d0081699c3878abc7c84196d6348c7a7907bd50882bdbb75",
+  "checks": {
+    "unit_and_contract": {
+      "status": "PASS",
+      "files": 45,
+      "tests": 731,
+      "command": "./pnpmw test"
+    },
+    "testnet_browser": {
+      "status": "PASS",
+      "tests": 98,
+      "duration": "5.5m",
+      "command": "./pnpmw exec playwright test --config playwright.testnet.config.ts"
+    },
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "testnet_mainnet_boundaries": {
+      "status": "PASS",
+      "production_files": 97
+    },
+    "testnet_production_build": "PASS",
+    "changed_source_format": "PASS",
+    "local_3150_readonly_browser": {
+      "status": "PASS",
+      "http_status": 200,
+      "market_status": "LIVE",
+      "wallet_connected": false,
+      "sound_toggle": "PASS"
+    }
+  },
+  "not_run": [
+    "real wallet trade latency",
+    "physical phone and speaker/audio acceptance",
+    "new long-running trading stress test"
+  ],
+  "publication": "local only; no deployment or repository publication",
+  "execution": "all test orders and wallet signatures use synthetic fixtures"
+}

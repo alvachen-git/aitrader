@@ -1,0 +1,34 @@
+{
+  "capturedAt": "2026-12-02T07:10:47.021767+00:00",
+  "buildId": "1HNuGkKPtI7ZWf1iXhtOt",
+  "checks": {
+    "unit": {
+      "command": "./pnpmw test",
+      "filesPassed": 52,
+      "testsPassed": 765
+    },
+    "browser": {
+      "command": "STOCKPERP_QA_DIR=docs/qa/indexed-execution-v1 STOCKPERP_QA_IMAGES=output/playwright/indexed-execution-v1 ./pnpmw test:e2e:testnet",
+      "passed": 115,
+      "failed": 0,
+      "durationMinutes": 7.6
+    },
+    "typecheck": "passed",
+    "lint": "passed",
+    "boundaries": {
+      "status": "passed",
+      "productionFiles": 105
+    },
+    "build:testnet": "passed",
+    "scopedFormatting": "passed"
+  },
+  "evidenceBoundaries": {
+    "browserTrading": "synthetic wallets and exchange responses; actual Chromium storage and UI",
+    "isolatedLatency": "read window aged between independent samples; not sustained throughput",
+    "continuousBudgetCases": "unmodified rolling read budget",
+    "publicMarket": "real testnet, short read-only observation with brief degradation and recovery",
+    "userWalletActions": 0,
+    "realSignedTrading": "not run",
+    "mainnetTrading": "not run"
+  }
+}

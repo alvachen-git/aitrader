@@ -1,0 +1,131 @@
+{
+  "kind": "manual-real-account-acceptance",
+  "recordedDate": "2026-11-30",
+  "source": "User messages in this project chat",
+  "status": "PARTIAL_USER_REPORTED",
+  "userReportedBinanceConnected": true,
+  "userReportedStandardAndUnifiedAvailable": true,
+  "standard": {
+    "wallet": null,
+    "rawMode": null,
+    "balanceComparison": "USER_REPORTED_MATCH",
+    "positionOrOrderComparison": "USER_REPORTED_MATCH",
+    "market": null,
+    "userReply": "一致",
+    "comparison": "USER_REPORTED_MATCH",
+    "itemKind": null,
+    "existingPositionOrOrderCoverage": "UNCONFIRMED"
+  },
+  "unified": {
+    "wallet": "Binance Wallet",
+    "rawMode": "unifiedAccount",
+    "spotBalanceComparison": "USER_REPORTED_MATCH",
+    "positionOrOrderComparison": "USER_REPORTED_MATCH",
+    "market": "xyz:NVDA",
+    "userReply": "一致",
+    "comparison": "USER_REPORTED_MATCH",
+    "itemKind": "position",
+    "existingPositionOrOrderCoverage": "USER_SCREENSHOT_SEQUENCE_CONTEXT",
+    "walletDisplayLabel": "Binance Wallet（擴充功能 / App 內建）",
+    "effectiveMode": "unified",
+    "balanceSource": "spot",
+    "postFixRealAccountRetest": "USER_REPORTED_PASS",
+    "connectionObservation": {
+      "walletStatus": "connected",
+      "syncStatus": "DEGRADED",
+      "activeSubscriptions": 6,
+      "acknowledgedSubscriptions": 5,
+      "error": "INVALID_ACCOUNT_FRAME",
+      "fixReport": "docs/qa/s1-07/account-frame-fix/REPORT.md",
+      "stage": "BEFORE_FIX_USER_SCREENSHOT"
+    },
+    "attributionLimitation": "Header directly confirms Unified and Binance; prior position/order crop is associated by conversation continuity, not independent address matching.",
+    "postFixConnectionConfirmation": {
+      "evidenceType": "USER_REPORTED",
+      "userReply": "是",
+      "syncStatus": "LIVE",
+      "activeSubscriptions": 6,
+      "acknowledgedSubscriptions": 6,
+      "invalidAccountFrameErrorAbsent": true,
+      "evidence": "docs/qa/s1-07/account-frame-fix/user-confirmation-2026-11-30.json",
+      "limitation": "User confirms the three requested synchronization checks. No new balance/position/order comparison or developer-operated wallet observation is asserted."
+    }
+  },
+  "metamaskOrRabbyEvidence": "NOT_RUN",
+  "note": "Both account comparisons are user-reported matches. Screenshots confirm Binance connected, raw unifiedAccount and spot source, with a pre-fix acknowledgement parser failure. Following the local fix, the user answered 是 to LIVE, 6/6 acknowledgements and disappearance of INVALID_ACCOUNT_FRAME; recorded as USER_REPORTED_PASS for this synchronization retest only. Prior non-empty BTC/NVDA items are associated to Unified by conversation continuity, without address comparison. Standard details and MetaMask/Rabby evidence remain pending. User subsequently reported successful Binance App QR connection. MetaMask/Rabby cannot currently be tested because the user has no accounts available. Standard metadata remains unprovided; do not infer any scope waiver.",
+  "confirmationReceivedDate": "2026-11-30",
+  "confirmationTimeZone": "Asia/Shanghai",
+  "testTime": null,
+  "screenshotEvidence": [
+    {
+      "evidenceType": "USER_SUPPLIED_SCREENSHOT",
+      "sourceFileName": "截屏2026-11-30 下午5.19.41.png",
+      "sourceSha256": "c92e9a34e56a390967cc10a79e5bf7e6eec0e6594c308ef32ad44337de7086a0",
+      "rawImageCopiedToRepository": false,
+      "accountLabel": "Unified (contextual association from subsequent header)",
+      "wallet": null,
+      "rawMode": null,
+      "nonEmptyPositionOrOrderRows": "OBSERVED_IN_USER_SCREENSHOT",
+      "spotCoinVisible": "USDC",
+      "visibleItems": [
+        {
+          "dex": "",
+          "coin": "BTC",
+          "kind": "position"
+        },
+        {
+          "dex": "",
+          "coin": "BTC",
+          "kind": "open_orders",
+          "count": 2,
+          "displayedTypes": ["Limit", "Stop Market"]
+        },
+        {
+          "dex": "xyz",
+          "coin": "xyz:NVDA",
+          "kind": "position"
+        }
+      ],
+      "xyzOrdersCoverage": "NOT_VISIBLE",
+      "uiReceiptTimeLabel": "17:19:40",
+      "uiNativeAndXyzPositionSourceTimeLabel": "17:19:39",
+      "uiTimeZone": "NOT_SHOWN",
+      "comparisonWithOfficialSource": "USER_REPORTED_MATCH_PREVIOUSLY; official comparison not visible in this image",
+      "privacy": "Only market codes, item types and display status recorded. No balances, position sizes, prices, PnL, order IDs or account identifiers copied.",
+      "limitation": "Original crop has no header. Later user-supplied header confirms Unified/Binance; associated by conversation continuity only. No address recovery or independent address comparison."
+    },
+    {
+      "evidenceType": "USER_SUPPLIED_SCREENSHOT",
+      "sourceFileName": "截屏2026-11-30 下午5.24.56.png",
+      "sourceSha256": "cdaab6c0242c8bd369923a3d9dd0cef84624620d84497b23a68c6c6ca09cc069",
+      "rawImageCopiedToRepository": false,
+      "page": "http://127.0.0.1:3000/account",
+      "walletDisplayLabel": "Binance Wallet（擴充功能 / App 內建）",
+      "walletStatus": "connected",
+      "rawMode": "unifiedAccount",
+      "effectiveMode": "unified",
+      "balanceSource": "spot",
+      "selectedCoin": "xyz:NVDA",
+      "syncStatus": "DEGRADED",
+      "activeSubscriptions": 6,
+      "acknowledgedSubscriptions": 5,
+      "error": "INVALID_ACCOUNT_FRAME",
+      "privacy": "Address is redacted by user and was not recovered. No financial values, account identifiers or credentials recorded.",
+      "limitation": "User-supplied screenshot before fix; not developer-operated real-wallet verification or after-fix acceptance."
+    }
+  ],
+  "binanceAppQrConnection": {
+    "status": "USER_REPORTED_PASS",
+    "receivedDate": "2026-11-30",
+    "evidenceType": "USER_REPORTED",
+    "userReply": "币安 App 手机扫码连接测试过，结果ok，其他MetaMask、Rabby 没有账号，无法测试",
+    "scope": "Mobile App QR connection only",
+    "lifecycleAndSigningAcceptance": "NOT_RUN",
+    "evidence": "docs/qa/s2-readiness/user-wallet-followup.json"
+  },
+  "metamaskOrRabbyAvailability": {
+    "status": "UNAVAILABLE_FOR_CURRENT_TESTER",
+    "reason": "User reports having no MetaMask or Rabby accounts and cannot test them.",
+    "evidence": "docs/qa/s2-readiness/user-wallet-followup.json"
+  }
+}

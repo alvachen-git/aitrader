@@ -1,0 +1,2 @@
+$ node --import tsx scripts/check-boundaries.ts
+Read-only / build-bound testnet-mainnet execution and ephemeral session signing boundaries passed for 120 production files.

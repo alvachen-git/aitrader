@@ -1,0 +1,15 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/experience.spec.ts
+[WebServer] (node:18698) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:18702) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 1 worker
+
+(node:18710) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:6:1 › live public market, collapsible depth, price selection, deduplication and market isolation (1.0s)
+  ✓  2 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:57:1 › public feed degrades on silence and reconnects without interfering with order sync (7.7s)
+  ✓  3 [testnet-chromium] › tests/e2e-testnet/experience.spec.ts:76:1 › mobile depth drawer, keyboard dismissal, no overflow and percent reduction controls (802ms)
+
+  3 passed (14.5s)

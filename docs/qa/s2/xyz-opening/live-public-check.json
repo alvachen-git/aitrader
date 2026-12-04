@@ -1,0 +1,120 @@
+{
+  "checkedAtUtc": "2026-12-01T02:59:33.656Z",
+  "mode": "PUBLIC_ONLY_NO_ACCOUNT_NO_WALLET_NO_EXCHANGE",
+  "infoReads": 16,
+  "syntheticProbe": {
+    "size": "0.001",
+    "reservedNotional": "100",
+    "note": "Independent public-capacity check, not an order draft or account acceptance"
+  },
+  "markets": [
+    {
+      "coin": "xyz:NVDA",
+      "assetId": 750002,
+      "marginConstraint": "unspecified",
+      "mark": "213.5",
+      "oracle": "212.87",
+      "isDelisted": false,
+      "deployerFeeScale": "1.0",
+      "syntheticBaseFeeUpper": "0.0009",
+      "bookSourceMs": 1796093972432,
+      "bookReceivedMs": 1796093973048,
+      "bid": "200.0",
+      "ask": "372.62",
+      "checksAgeMs": 395,
+      "limitCheck": "PASS",
+      "context": {
+        "reference": {
+          "key": {
+            "network": "testnet",
+            "dex": "xyz",
+            "coin": "xyz:NVDA"
+          },
+          "assetId": 750002,
+          "revision": "8e091131ab4cb766df6e0323e78984770b150060af5ce2fa0fb9733b77c96560"
+        },
+        "checkedAt": 1796093972668,
+        "mark": "213.5",
+        "oracle": "212.87",
+        "openInterest": "80.798",
+        "coinCap": "400000000.0",
+        "sizeCap": "10000000000.0",
+        "dexOpenInterest": "176984.348708",
+        "dexCap": "50000000.0",
+        "atCap": false
+      }
+    },
+    {
+      "coin": "xyz:TSLA",
+      "assetId": 750001,
+      "marginConstraint": "unspecified",
+      "mark": "210.63",
+      "oracle": "380.96",
+      "isDelisted": false,
+      "deployerFeeScale": "1.0",
+      "syntheticBaseFeeUpper": "0.0009",
+      "bookSourceMs": 1796093972945,
+      "bookReceivedMs": 1796093973425,
+      "bid": "166.35",
+      "ask": null,
+      "checksAgeMs": 362,
+      "limitCheck": "XYZ_PRICE_DIVERGENCE",
+      "context": {
+        "reference": {
+          "key": {
+            "network": "testnet",
+            "dex": "xyz",
+            "coin": "xyz:TSLA"
+          },
+          "assetId": 750001,
+          "revision": "8e091131ab4cb766df6e0323e78984770b150060af5ce2fa0fb9733b77c96560"
+        },
+        "checkedAt": 1796093973063,
+        "mark": "210.63",
+        "oracle": "380.96",
+        "openInterest": "44.116",
+        "coinCap": "100000000.0",
+        "sizeCap": "10000000000.0",
+        "dexOpenInterest": "176984.348708",
+        "dexCap": "50000000.0",
+        "atCap": false
+      }
+    },
+    {
+      "coin": "xyz:AMD",
+      "assetId": 750014,
+      "marginConstraint": "isolated_only",
+      "mark": "429.77",
+      "oracle": "521.5",
+      "isDelisted": false,
+      "deployerFeeScale": "1.0",
+      "syntheticBaseFeeUpper": "0.0009",
+      "bookSourceMs": 1796093972945,
+      "bookReceivedMs": 1796093973570,
+      "bid": null,
+      "ask": null,
+      "checksAgeMs": 230,
+      "limitCheck": "PASS",
+      "context": {
+        "reference": {
+          "key": {
+            "network": "testnet",
+            "dex": "xyz",
+            "coin": "xyz:AMD"
+          },
+          "assetId": 750014,
+          "revision": "8e091131ab4cb766df6e0323e78984770b150060af5ce2fa0fb9733b77c96560"
+        },
+        "checkedAt": 1796093973426,
+        "mark": "429.77",
+        "oracle": "521.5",
+        "openInterest": "0.148",
+        "coinCap": "50000000.0",
+        "sizeCap": "10000000000.0",
+        "dexOpenInterest": "176984.348708",
+        "dexCap": "50000000.0",
+        "atCap": false
+      }
+    }
+  ]
+}

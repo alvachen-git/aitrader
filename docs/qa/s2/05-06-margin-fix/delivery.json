@@ -1,0 +1,116 @@
+{
+  "kind": "S2-05-06-isolated-margin-and-funding-fix",
+  "recordedAtUtc": "2026-11-30T14:09:25.221734+00:00",
+  "buildId": "OUHobwtzwDL6nFxxwqsfa",
+  "parentEvidence": {
+    "path": "docs/qa/s2/05-06/delivery.json",
+    "sha256": "5515d1b9acd482ce10ee9ef1df2d4079d00b716a8df679f0fb2d7867097137d9"
+  },
+  "checks": {
+    "unitContract": 634,
+    "unitFiles": 33,
+    "targetedBrowser": 18,
+    "newBrowserRegressions": 8,
+    "browserSeconds": 25.7,
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "sourceBoundaries": "PASS 77 production files",
+    "build": "PASS",
+    "localhostHttp": 200
+  },
+  "integrity": {
+    "changedPriorFiles": [
+      "apps/testnet-web/app/trade/page.tsx",
+      "docs/S2_TRADING.md",
+      "packages/hyperliquid-testnet/src/trading-risk.ts",
+      "packages/hyperliquid-testnet/src/trading.ts",
+      "tests/e2e-testnet/trading.spec.ts",
+      "tests/helpers/trading.ts"
+    ],
+    "unchangedPriorFiles": 170,
+    "otherPriorArtifacts": "unchanged",
+    "s1Sources": "unchanged"
+  },
+  "networkEvidence": {
+    "officialDocsRead": 2,
+    "realUserAccountQueries": 0,
+    "liveExchangeRequests": 0,
+    "userWalletSignatures": "NOT_RUN",
+    "browserTrading": "synthetic wallets and intercepted network only"
+  },
+  "notRun": ["Real user isolated order execution", "Unrelated 31 existing browser tests"],
+  "files": [
+    {
+      "path": "apps/testnet-web/app/trade/page.tsx",
+      "sha256": "924283a2c281c5f209548634bb6acd6ac57cab4f906500cd15ea213383fca768"
+    },
+    {
+      "path": "docs/S2_TRADING.md",
+      "sha256": "9091d6255c44ab1eb6a73687d572c556b25766de2e958aa99248b4d6e2308fba"
+    },
+    {
+      "path": "docs/qa/s2/05-06-margin-fix/REPORT.md",
+      "sha256": "0ae14ddf3c1a6360103d2b06ae33ea091055880d37d30f90dbae3230ad159d29"
+    },
+    {
+      "path": "docs/qa/s2/05-06-margin-fix/boundaries.log",
+      "sha256": "5ab256c2c804e4e5c908b42db39e8ed6d065bce00aba0e0a70df44e5ad68420c"
+    },
+    {
+      "path": "docs/qa/s2/05-06-margin-fix/browser.log",
+      "sha256": "ff31e05f5f58c8285c7a30cb32a7a2486479081eb928634944b8b9dd6ad391eb"
+    },
+    {
+      "path": "docs/qa/s2/05-06-margin-fix/build.log",
+      "sha256": "569018ca00c27ad6f97fb6d6a3bf8d552109c094e72359e78b411bcee423e055"
+    },
+    {
+      "path": "docs/qa/s2/05-06-margin-fix/lint.log",
+      "sha256": "960f1eb37ac4d28430af9bef2c98f32333254854ffde619330f53d373ce0f632"
+    },
+    {
+      "path": "docs/qa/s2/05-06-margin-fix/typecheck.log",
+      "sha256": "6dbf4f2e988167ab6b801bfd6b94a829e8c7276e7504821cc0790a0c1ec993e6"
+    },
+    {
+      "path": "docs/qa/s2/05-06-margin-fix/unit.log",
+      "sha256": "f620720dd403ec89e115e4a82cbd56fef9ad01e062411f7aaa1d8e052d805263"
+    },
+    {
+      "path": "output/playwright/s2-margin-fix-isolated.png",
+      "sha256": "df243c80e5be51d5f3beb11778bea0f2f1884f9180b820241167a0390a0d485e"
+    },
+    {
+      "path": "output/playwright/s2-margin-fix-trade-1440.png",
+      "sha256": "63eb5a128fc496e76d1d80a904ffcd259778665eb8bdeb09f3e8c00faf64901e"
+    },
+    {
+      "path": "output/playwright/s2-margin-fix-trade-390.png",
+      "sha256": "c85218ce806de9645779a15c0159bec05da91038139dc497ba0adbcfb9a60bd2"
+    },
+    {
+      "path": "output/playwright/s2-margin-fix-zero-mobile.png",
+      "sha256": "e0415dbd7e82c06119103fce47bf20ae6ead58d70f4c98c70f8b95e6cf08daa9"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading-risk.ts",
+      "sha256": "d40f881ac629843c4fa41b80ec62ba1681510f3874b89048ccdd7e278c0404a4"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading.ts",
+      "sha256": "720906fd96e778b5d49c016df93b9b4071821b964a189700f4c0a48bfaf3151e"
+    },
+    {
+      "path": "tests/e2e-testnet/trading-margin.spec.ts",
+      "sha256": "2639a9afcfa66afce02e81468af62fb2273cb07ad6aa8fce82486515e28bb63a"
+    },
+    {
+      "path": "tests/e2e-testnet/trading.spec.ts",
+      "sha256": "71001472da9cf07baeea79fc31e8a1597fd1a2c4f7ec722fb0b276c86274b76d"
+    },
+    {
+      "path": "tests/helpers/trading.ts",
+      "sha256": "5936ce6b7cbb5c695fc2523f3c7579c3c7c65eb87f4e1ac17d8911531ac5ed4f"
+    }
+  ]
+}

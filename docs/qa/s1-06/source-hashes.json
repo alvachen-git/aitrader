@@ -1,0 +1,712 @@
+{
+  "kind": "local-delivery-snapshot",
+  "recordedAtUtc": "2026-11-30T06:19:26.110821+00:00",
+  "scope": "S1-06",
+  "note": "Local uncommitted delivery. 308 unit/contract and 24 Chromium tests passed. Short live public UI checks are separate from user-reported Binance connection and NOT_RUN Standard/Unified account acceptance. Excludes ignored build/test output and this manifest. Previous delivery snapshots remain unchanged.",
+  "files": [
+    {
+      "path": ".env.example",
+      "sha256": "fa29b651d0cf6a5cbe8ced447428c9a1cb9cfbc5dce40ba140e6b8adef284d7a"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "699d55660bcaa97cf3b3c31e8487d137bbcdee817b3f29fdf54013d0e478a752"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "674dc305863dcd6311c55cdde7e2ed6e1be050014aad860b801a51310e4e7064"
+    },
+    {
+      "path": ".node-version",
+      "sha256": "584f19ccde29925286e32f566a2aa06c89efb4e2eb2bb2fc9ea5d56e2d190ac4"
+    },
+    {
+      "path": ".npmrc",
+      "sha256": "a64a343e123b43fd8c1eec3899961db69b57e62c54cd676766949f183144ad2c"
+    },
+    {
+      "path": ".nvmrc",
+      "sha256": "584f19ccde29925286e32f566a2aa06c89efb4e2eb2bb2fc9ea5d56e2d190ac4"
+    },
+    {
+      "path": ".prettierignore",
+      "sha256": "430a3fba70265d60706963bde94c6b965b92d83f0893229b0102627986b39970"
+    },
+    {
+      "path": ".prettierrc.json",
+      "sha256": "f583ff6d8ba542b76af46c4c024a0941b77aee51133bb0f69ec6eb1fa613de7e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "8c0559058e58fbac392d92ba767ed952f6c86926a692c1e20d1b3678b54eca90"
+    },
+    {
+      "path": "StockPerp_V0.3_PRD_Tech_Spec.md",
+      "sha256": "1fc83749786519b3633d461d6799d114a4b968de90f3a832b721a87491dff308"
+    },
+    {
+      "path": "apps/web/AGENTS.md",
+      "sha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0"
+    },
+    {
+      "path": "apps/web/app/(terminal)/layout.tsx",
+      "sha256": "73b63e0cba445e03dcb4aee83507d9bb402b4d10df5aee5132073c905f50ada5"
+    },
+    {
+      "path": "apps/web/app/(terminal)/page.tsx",
+      "sha256": "325d25fce6ad0d989235bbd2d491c877643771ad06d7666b83d369ea3ee554a6"
+    },
+    {
+      "path": "apps/web/app/(terminal)/trade/[dex]/[symbol]/page.tsx",
+      "sha256": "c15fd4cc2d8afd933c5ea5b3ec49fe96964feb3fb077b45957006d4dd0e498f9"
+    },
+    {
+      "path": "apps/web/app/account/page.tsx",
+      "sha256": "9fa97099b4c2c200e65805d1c8542e92938bec0a6ac244aa8bed3e27534e4ffc"
+    },
+    {
+      "path": "apps/web/app/globals.css",
+      "sha256": "20bf6c395456d1cf805fbad9a84d590315f947f43ba32fa5845833eb311188ec"
+    },
+    {
+      "path": "apps/web/app/icon.svg",
+      "sha256": "917a26fe87a025c6d7af47eec708608799a41e53dcd1d0a080af334e3adf224b"
+    },
+    {
+      "path": "apps/web/app/layout.tsx",
+      "sha256": "a59f30804e6b1630ff87fe213a4ba9f811271814083e361f4a00a2616abcdaba"
+    },
+    {
+      "path": "apps/web/app/wallet/binance/page.tsx",
+      "sha256": "3687d5158baf261d8da84103f71adec055e7263822ef53e4b3a03a00447cf740"
+    },
+    {
+      "path": "apps/web/components/terminal/account.tsx",
+      "sha256": "742312a7b6c9e90b69e05431d2ddd47ab7f3d9aee6749f7d7476f8472dfa82fd"
+    },
+    {
+      "path": "apps/web/components/terminal/chart.tsx",
+      "sha256": "0cd1d1529388672259dff47a9cff27d486cfbd62dea9af4f066c8c16d67eb106"
+    },
+    {
+      "path": "apps/web/components/terminal/copy.ts",
+      "sha256": "6f4b4f8c89ca06b8f031c7841b35fbca30f93518eea806c318c827bba709c8c4"
+    },
+    {
+      "path": "apps/web/components/terminal/observations.tsx",
+      "sha256": "ae09aadcf14b7960f461e839655efd9e6234a64a0c7d448c51f54b416501bb7c"
+    },
+    {
+      "path": "apps/web/components/terminal/terminal.css",
+      "sha256": "dbdcb48e4aaa1d9ded7b49fcf8a074a777355332115d884cc8ce8e93bd1052b6"
+    },
+    {
+      "path": "apps/web/components/terminal/wallet.tsx",
+      "sha256": "ebc91bea2bc6132a41919dea9f04c3fb10bd325838c5a7d12cea12b245040ab0"
+    },
+    {
+      "path": "apps/web/components/terminal/workspace.tsx",
+      "sha256": "ae26db8c45fbdfba01d88499857ec589ea4428dbeb5dc481d9fa199df499236f"
+    },
+    {
+      "path": "apps/web/components/ui/dialog.tsx",
+      "sha256": "1720c6249b873441825836ce4c5223926914ee5eb217c6cfa8d833994cbf3df3"
+    },
+    {
+      "path": "apps/web/next.config.ts",
+      "sha256": "45a34fa648d88383d47ee6d1232c047ae94ce2031b0f676f235968677998ad74"
+    },
+    {
+      "path": "apps/web/package.json",
+      "sha256": "59529f1a7e4c93cc5bd9dbe0ca0872ec2fce7459e318d7a6dfcf47aa6efaf2a1"
+    },
+    {
+      "path": "apps/web/postcss.config.mjs",
+      "sha256": "f50058e0d309cdb3e7c25a1123337338641fb71e988572607d57f47209db1fd1"
+    },
+    {
+      "path": "apps/web/tsconfig.json",
+      "sha256": "9bf639d7e6f060dfcb3f5aeeb18ee9a4a2ae870b11cbf32540832fab7f138a86"
+    },
+    {
+      "path": "docs/API_CONTRACTS.md",
+      "sha256": "8e4f8b4833fa2fe9623c3a9a5b857cd905fe8eab170afed86da8c682862ff7b5"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "sha256": "a83052ca3c4f146f6749ca6c558d71815a358bfbda136f27d57a397e0782d03b"
+    },
+    {
+      "path": "docs/THIRD_PARTY_NOTICES.md",
+      "sha256": "04c08ba0912f5f4d9276834a90e0074080c3bb636a8b98ffd64ada3d0cff6cc2"
+    },
+    {
+      "path": "docs/qa/binance-wallet/REPORT.md",
+      "sha256": "f43240768e1d090203fffc58c4afa55f632a4c72996a44bee3336c5028b6583f"
+    },
+    {
+      "path": "docs/qa/binance-wallet/live-relay-smoke.json",
+      "sha256": "7f7ebabf3d8bc43f1dac6ec6a1fac86c2954b08143fa22aebc9468ebc45a946e"
+    },
+    {
+      "path": "docs/qa/binance-wallet/source-hashes.json",
+      "sha256": "3f87eec6883259bb2ae369443c5313d783eb420a93fd7c1172d59fce3554d46d"
+    },
+    {
+      "path": "docs/qa/s1-02/REPORT.md",
+      "sha256": "f782751dfe978558407c165e0ff61d7eaff1117013719853b405819a31a7ec15"
+    },
+    {
+      "path": "docs/qa/s1-02/source-hashes.json",
+      "sha256": "d89462fec9f00f235490836d2448d7a44c725519a151e7553ff57d2db81a2c41"
+    },
+    {
+      "path": "docs/qa/s1-03/REPORT.md",
+      "sha256": "637db6de8033036f839674931bc58ffbaedfd50f781b1eb6bd02036338da58a2"
+    },
+    {
+      "path": "docs/qa/s1-03/observations/2026-11-29T11-52-25-027Z-98a02548/events.ndjson",
+      "sha256": "b7f810a3dcb52a837d21ea6c02956bd438f6171779f824337693a71abc8a35fa"
+    },
+    {
+      "path": "docs/qa/s1-03/observations/2026-11-29T11-52-25-027Z-98a02548/manifest.json",
+      "sha256": "d984c0fc347035ae59b144e972843ce46d25f28dde36c8373c37496df89f818e"
+    },
+    {
+      "path": "docs/qa/s1-03/observations/2026-11-29T11-56-53-597Z-9ff89118/events.ndjson",
+      "sha256": "c01c0b027a9f03799ab8bc8263ec02cef88d94b20308c855ca7b25d61b3d42f2"
+    },
+    {
+      "path": "docs/qa/s1-03/observations/2026-11-29T11-56-53-597Z-9ff89118/manifest.json",
+      "sha256": "3dbe915b59b7e7b546af22e14c38327616be02be3374ed2cc8ae4c8c765cefa1"
+    },
+    {
+      "path": "docs/qa/s1-03/observations/2026-11-29T12-07-38-950Z-37ef5961/events.ndjson",
+      "sha256": "bbed5126ee37c2e6a0ffcc8104fd4af9d236afb7884f10763d91d3996e6ccfd8"
+    },
+    {
+      "path": "docs/qa/s1-03/observations/2026-11-29T12-07-38-950Z-37ef5961/manifest.json",
+      "sha256": "0d58f5581d9915e24910d0f887790aa87645d33a8c54a0d45017353361b58144"
+    },
+    {
+      "path": "docs/qa/s1-03/observations/2026-11-29T12-29-33-131Z-91a95672/events.ndjson",
+      "sha256": "c52f82dd4c94edf6f4ddbe5c1dbb9d80775c60b27c0532623b5fdd52e014ed6e"
+    },
+    {
+      "path": "docs/qa/s1-03/observations/2026-11-29T12-29-33-131Z-91a95672/manifest.json",
+      "sha256": "a1da76eedac50bcaa68230ee6e5c3550aadc6bded3c5eff07f2ea01a615c5fa0"
+    },
+    {
+      "path": "docs/qa/s1-03/source-hashes.json",
+      "sha256": "78f9d6c625791d98b4e58b7426d1f2df7cc2d17bdbc26a44e0d24e7cb54a190e"
+    },
+    {
+      "path": "docs/qa/s1-04/REPORT.md",
+      "sha256": "0e618fba69c2b77b57e63e018e284ae2a6e60c53fbe6466b5f8e83b961b38ca8"
+    },
+    {
+      "path": "docs/qa/s1-04/source-hashes.json",
+      "sha256": "d54cfd71680bde923f72c9e5e4de0940fb7056ff437ab8efa546eae5351fa960"
+    },
+    {
+      "path": "docs/qa/s1-04/zero-address/2026-11-29T12-41-38-581Z-8f1b4f1f/events.ndjson",
+      "sha256": "e6941bcd01945edcdce9a6c176013417e4e7f6ea5ccd9a21677e0a48577aa279"
+    },
+    {
+      "path": "docs/qa/s1-04/zero-address/2026-11-29T12-41-38-581Z-8f1b4f1f/manifest.json",
+      "sha256": "e62af5622edc45409ae4f1a24023ac5fedf3fba6e2256426f2f7fa23b16b847d"
+    },
+    {
+      "path": "docs/qa/s1-04/zero-address/2026-11-29T12-48-49-466Z-87f6aae5/events.ndjson",
+      "sha256": "4cd0c2b53a4f2d3e76c8ae982569b4118a87e2d89b94f48dc56c6a9672d9f56d"
+    },
+    {
+      "path": "docs/qa/s1-04/zero-address/2026-11-29T12-48-49-466Z-87f6aae5/manifest.json",
+      "sha256": "d1d744fa9c6f71bf69e525d05f9ad5b85c8bca5e2142364c74586d57b9c943e1"
+    },
+    {
+      "path": "docs/qa/s1-05/REPORT.md",
+      "sha256": "1e410cdca32b767e8b5f23a34a180e1fdde4e56647bcf032650f42500391968f"
+    },
+    {
+      "path": "docs/qa/s1-05/source-hashes.json",
+      "sha256": "217bd5956077327b96f93c92a7f8cbf875a142e20beda18f12751544d7f07773"
+    },
+    {
+      "path": "docs/qa/s1-06/REPORT.md",
+      "sha256": "4328434525e623581f41b56b927b49913b95ac426601a30591dfec12c6aa8536"
+    },
+    {
+      "path": "docs/qa/s1-06/funding-contract.md",
+      "sha256": "0a7ec2cffdf43de68de6ff0ece8c21d4f61c29db38920a6e22b674d0ebfe2f9b"
+    },
+    {
+      "path": "docs/qa/s1/REPORT.md",
+      "sha256": "62cbbdd7a563514af8fc519a8e16bd0ed3c87f752f37b977b58cb1c3c315751f"
+    },
+    {
+      "path": "docs/qa/s1/acceptance-matrix.md",
+      "sha256": "5a0925df6e001b7fc2a855664ac4ac879374704977357410076920b9606e8db2"
+    },
+    {
+      "path": "docs/qa/s1/source-hashes.json",
+      "sha256": "0df2a6ec1013cb8fbcd993aef7b4d5dae235849e11703bbe1ca4d5a39f68d08e"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha256": "27db6b745081bb698e0f555134fa24597d9fe5448020ba3362d16c6d9a0921d6"
+    },
+    {
+      "path": "package.json",
+      "sha256": "1ba2b7bc0d47f249eba52331ac170fb84829b0478e14c282afe534166c54a168"
+    },
+    {
+      "path": "packages/domain/package.json",
+      "sha256": "790f8aaf1c86d852a65438b89a2497dde69ba433971108ffa12a1d0ed9e1a180"
+    },
+    {
+      "path": "packages/domain/src/estimates.ts",
+      "sha256": "d86cc38991e7165262112de35274b6bc29bc95b2e9776a1f98daea57b6da2dc3"
+    },
+    {
+      "path": "packages/domain/src/index.ts",
+      "sha256": "279bcbb01fbc7dd95a69b36d4f960c7d3559302777329d9ea7fa21caa294e9c4"
+    },
+    {
+      "path": "packages/domain/src/markets.ts",
+      "sha256": "1bc08ab471bf2a564a21d908796c9f850243eb4b712e347d10fe51cb8a55ee32"
+    },
+    {
+      "path": "packages/domain/src/quotes.ts",
+      "sha256": "371b6d2636d513ce0bd697b2e8c3e42b8aab5b7c5b99dd19d9a9dab2a3417edf"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/package.json",
+      "sha256": "23e40c38e59953e52b2ce75d048389bde4460c6f368c5c5ae0412a971f781434"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/protocol.ts",
+      "sha256": "8be5423c039ff7ffcc0daccd7187f324c17ee0df1ec7babbc435114a5446a405"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/reader.ts",
+      "sha256": "3d963b7eb47d4fcef2d133117c43214ab93e122136216f46f1aec4f5b26429e6"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/schema.ts",
+      "sha256": "204c910c63e3fdce1cfbf9acbd227c1441339912a82ef7da402a59b4c75c3f1e"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/session.ts",
+      "sha256": "d71df18e815b5e9457db82b14618cdd42f18858c5353cc6c2610efc1103314dc"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/funding.ts",
+      "sha256": "85f5c9e0d0a0e6c1af9d906014c4b2dd5a840f065722f9c392339e153c14983a"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/http.ts",
+      "sha256": "63b20203669ad54d6e307f852cc9840982a9235cf0de95f4fe72a72b243c9a96"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/index.ts",
+      "sha256": "e30b87e4ad713d964b7430d0f53464d37e7c439a91cad29bbffa223f6dbd8e05"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/markets/registry.ts",
+      "sha256": "979d5608bf9cb9113e05fee084623b7ae97551e202ae9ac7be914fc11b9bbdc4"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/policy.ts",
+      "sha256": "aa9d989fd28ea4642596f7e72fa955d5a8deb934c90ec0c1a23eebe8f3433066"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/public-reader.ts",
+      "sha256": "39f778f54f5090ceb6d3746779816721de37f7c418caf3a40fff6b0afb6f0e87"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/backoff.ts",
+      "sha256": "0b1fe5dd46a406738ecd42608142f59206012a2e360c3c1fa838bc1890de31e7"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/protocol.ts",
+      "sha256": "c373654e975a5cda33f8a981011911b543a1359bb706a48ae34316d256459d52"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/scheduler.ts",
+      "sha256": "1d70bb2955d6d618d91879d43cea687a4e440990b6bf0988e0e2e534759fd185"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/session.ts",
+      "sha256": "d62c11f63027d87c540d5ddb70767aec81f9b2f4a78eefb673684b2d9c9165b8"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/socket.ts",
+      "sha256": "10291b94aaf2b39f75ac491c68fadd8e4d7b6427ad0548bcd7d35f99e64476d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/state.ts",
+      "sha256": "efc4d7bbb1173f284e88dcec15f3fdd98c0be9320b589c9fe13727f7069bb6fd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/read-scheduler.ts",
+      "sha256": "5e1ab9c688f1b37c2ad611f676d3d9a85e2cca93d5f9caaf5a1dd4a80032660d"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/s1-reader.ts",
+      "sha256": "b9baed56394aae6d45dce851dd572c6414357355e8ce67e2b308d6b32f2fadec"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/schemas/public.ts",
+      "sha256": "e3ffa04bb4df7e33b6c1c004692bc5ef36847a1f2a7eb268aabc4f6af29346d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/terminal.ts",
+      "sha256": "e8ccda1e490e3fd35439a04a1b29c882d3134b333af18da87cdd64c703103192"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/binance-frame.ts",
+      "sha256": "31cb0e042c58bb24a4b1e2a052fa0b615749ae1885953f4c1032161c3331d9bd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/binance-qr.ts",
+      "sha256": "58c96ca4ac483a53de66193d02e582adcca2f64113e561104ddca26618a91475"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/controller.ts",
+      "sha256": "50cb65a15943152fd81baa9fbb6dc4d7a2a1259e6b97fc8e322552bb3d3c9e16"
+    },
+    {
+      "path": "patches/@binance__w3w-utils@1.1.8.patch",
+      "sha256": "b91ba7621edeb59d7c40a3d16a2345d14c18fb3ca58a5006698f10165a6804ce"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "3a61a3a46842bc27bcf8b71f93be8763a15f921b95c5ff5eadfceb98c83a49a7"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "5dc809acc3f6ecbe5884eb8196eb197722bc113b2739e49b674dbc37892e19bf"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "e8b05c2e430e52a8f1674346b00962f2d628226de15442af792a0ddce005b480"
+    },
+    {
+      "path": "pnpmw",
+      "sha256": "aac1900a1436051191b057fc9aeebe98ed58d93fdfea9ee0834c80a7e02f7ce8"
+    },
+    {
+      "path": "scripts/account-evidence.ts",
+      "sha256": "4e2443dd55807e580f8535e86da4c8fc22032e98de8cfff9a88e51aaa6bc3829"
+    },
+    {
+      "path": "scripts/capture-public.ts",
+      "sha256": "38eb8013eb12ab3ef2178c5853a312e0469e9b0b304dde0acb8613896c1e1445"
+    },
+    {
+      "path": "scripts/check-boundaries.ts",
+      "sha256": "5887859491191760ccd575aaa701996e099f37ecbb91c4e8641768c9c295788b"
+    },
+    {
+      "path": "scripts/fixture-integrity.ts",
+      "sha256": "02064bde962906c803ebbd1d565efac32ac78870df54215feced1268ca689681"
+    },
+    {
+      "path": "scripts/inspect-markets.ts",
+      "sha256": "7df3262331a869cef38b9f8d7e7f07853bddc2ea81bf8b717e398d481b8be8e2"
+    },
+    {
+      "path": "scripts/observation-integrity.ts",
+      "sha256": "443a2b5ae0a2188fb3e10059fef1f7022e4e537c628aa6a6e5e5b5e14b687013"
+    },
+    {
+      "path": "scripts/observe-markets.ts",
+      "sha256": "c455059aa63f4a7d89bc4b931278252bbd3cc67b153f2eaa5814ec478b5d79d8"
+    },
+    {
+      "path": "scripts/probe-zero-account.ts",
+      "sha256": "863e4aba3c295170c5f8f0863e302396377f1182dcc9df100ea63f66e0abad8e"
+    },
+    {
+      "path": "scripts/verify-accounts.ts",
+      "sha256": "1b9934eb8c57274dc4d1302f2c62dc927bfe660fc51e89455220019e4d418593"
+    },
+    {
+      "path": "scripts/verify-fixtures.ts",
+      "sha256": "806ae049f49757ca66c497960ca502f89114055e9a3a3d5d6152827db18fa804"
+    },
+    {
+      "path": "scripts/verify-observations.ts",
+      "sha256": "499dbae58f80182f8060eea9853897b277cac185b387ffaaa932984b9b990586"
+    },
+    {
+      "path": "tests/contract/accounts.test.ts",
+      "sha256": "addc4870f797a8d61e21033d1c962b0fee817741eb1d7fab0f7b42dcc0e069b5"
+    },
+    {
+      "path": "tests/contract/fixture-integrity.test.ts",
+      "sha256": "51f218da16fee30fac462977a35b39a3889fe27ee94a9171a0c5dc8604a60b1b"
+    },
+    {
+      "path": "tests/contract/public-markets.test.ts",
+      "sha256": "14a5b125a2fcd5ee1f37138df6c5fad6c2f7fc145278d5342ce860b99bc58167"
+    },
+    {
+      "path": "tests/contract/ws-observations.test.ts",
+      "sha256": "427559a4aca62a6ebea6381177e29c0a9299d16c2b7fcb23e0bde0ad0f9f235b"
+    },
+    {
+      "path": "tests/e2e/account.spec.ts",
+      "sha256": "3435e7cd21ac0ff111f21f9d909fca4f9ccfa5d91540d8f3b786efb457085f21"
+    },
+    {
+      "path": "tests/e2e/binance-wallet.spec.ts",
+      "sha256": "7ce7878dcb9fdbdd447ba4a9dced0a1688397952780b23898ca6d779de47c2e3"
+    },
+    {
+      "path": "tests/e2e/foundation.spec.ts",
+      "sha256": "80edb02bb9f74bb5deba49f671c7eed1723eacfdd752cb166afad5d5f121abf0"
+    },
+    {
+      "path": "tests/e2e/observations.spec.ts",
+      "sha256": "7c5f14461200a8e816d6c7190005399e757b1bbeba623801cbd0de37bb71118f"
+    },
+    {
+      "path": "tests/e2e/terminal.spec.ts",
+      "sha256": "44c4aac636f30328a6c8543ba39115183cc50ff4e34b2de3c858639371fccece"
+    },
+    {
+      "path": "tests/fixtures/account-redacted/README.md",
+      "sha256": "cb91ad438fd8218204ff62bb2e278395806b4c46bd8746e3e0f12885a24868ea"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/01-perpDexs.json",
+      "sha256": "c9d52aaa788e1f2710c0609597794d8750584264da5028b4f58f0bd3ab38773d"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/02-meta.json",
+      "sha256": "9f0fa7a902a02f49ab36c7d12226b120b721e8bdd1de2499872ca3ee0157f991"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/03-metaAndAssetCtxs.json",
+      "sha256": "f6c9adf3dfe636a70457dc9385f09e1ba63ed0cb1ef7b8dcb5ab9d083ba370b5"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/04-spotMeta.json",
+      "sha256": "03637d9015575bd1bfdc498b5693ad5a1dd7423e8610bea8823ba7f80ac657ab"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/05-perpsAtOpenInterestCap.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/06-perpDexStatus.json",
+      "sha256": "5999c214a46040f5455b8d9f309c08f7b68d6d603f20fdceb7ea9bc50ae0cbab"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/07-l2Book.json",
+      "sha256": "f22c653a66e009c39069517d6583049d2fcd7397cd4adb5174219a27a4e28c62"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/08-recentTrades.json",
+      "sha256": "e373ef7e6b86d53e91ef1f3de911f77e370a7200c95359c8091a5f97e425731f"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/09-candleSnapshot.json",
+      "sha256": "e4af9a29da57ba594b4320f46019ae973bf305b7c2af4fd4badfd87bbb905927"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/10-l2Book.json",
+      "sha256": "e737a9272976d147c4a34cbacb14ec0fb9e0c1e2cd9b01022bc52f2e5895e089"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/11-recentTrades.json",
+      "sha256": "83d2bec8ddd3b5f64f143f9aabafd86e430e36039e28e3a3cc9c1e1498ac6db4"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/12-candleSnapshot.json",
+      "sha256": "16bbe9a5e0651c23df2c8c01a79a21594a6051e1c9d18728bc96338949e9b09f"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/13-l2Book.json",
+      "sha256": "5fb1c7025d0a992ebd0c981542c2bb61d3f440ed16376edb977647afc44c498a"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/14-recentTrades.json",
+      "sha256": "bf621637b08d867e4603bbdec5fef2d7bb92fd726d39ba4ebaab4f0e096f45b8"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/15-candleSnapshot.json",
+      "sha256": "7d314ffff7c14d89f9771cb781916a431730d32e3eb32b67d517ddd2e5f6efb1"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T10-41-25-070Z-e5328df2/manifest.json",
+      "sha256": "508b6213ba3462f332ee495d9268d37b7ced01b167415190a21af7851cb50d6e"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/01-perpDexs.json",
+      "sha256": "c57d576a6ccbee7dde7b848551c5b3edbebb5a7bde78a56ce94eabc877c60d47"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/02-meta.json",
+      "sha256": "9f0fa7a902a02f49ab36c7d12226b120b721e8bdd1de2499872ca3ee0157f991"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/03-metaAndAssetCtxs.json",
+      "sha256": "7954b6dfc1b7f314b0a462f0ea2d81e4374b472ddc1908d67b37c5de57fac1fe"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/04-spotMeta.json",
+      "sha256": "03637d9015575bd1bfdc498b5693ad5a1dd7423e8610bea8823ba7f80ac657ab"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/05-perpsAtOpenInterestCap.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/06-perpDexStatus.json",
+      "sha256": "4d568b1f82125f1400822af83e10c376bf2e524b4b8ba14a3a7f2467dcf017c0"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/07-l2Book.json",
+      "sha256": "932773817aa8fabc1ebd3a8272b04f72228634ce6aa88e14df962ae57e312d8a"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/08-recentTrades.json",
+      "sha256": "c4951fef7f572eef09c748b9dc9f283db7c88eee60adce4e5f642d61f2cde178"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/09-candleSnapshot.json",
+      "sha256": "46aca5e8e12b901a7a8f04aadeafb076eb4c9a505653f26fdaa0ddd901676aa6"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/10-l2Book.json",
+      "sha256": "5852142d627c29934c0711b2706cae3176dbb494e0735f58fad27b1250aaabbe"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/11-recentTrades.json",
+      "sha256": "731fdb0f4075cd87e0b4d5b3ff414fa0f5f421b623a3d81722787604a15fa8ee"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/12-candleSnapshot.json",
+      "sha256": "c2579da39e8cb9b53925527c69b9ad45213d222710fcfea5791780bdfff35c84"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/13-l2Book.json",
+      "sha256": "cbe1866e392be37a5eb5c7de3270138b2e596e5545b6e0f62ce7c67d17a34ab7"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/14-recentTrades.json",
+      "sha256": "3285338e5849e0d9f4b64fe4977100576a32a427baaf7d45bb4e0d403c61f786"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/15-candleSnapshot.json",
+      "sha256": "fae748b4efda576d07d7239282ee2a03c60e84fe603cff13fac65a658bfd15a8"
+    },
+    {
+      "path": "tests/fixtures/public/2026-11-29T11-24-06-729Z-f1aeca08/manifest.json",
+      "sha256": "d4f7ae375254c4ac837820b423991332d238f367e1b4970c09d860b86db83dc9"
+    },
+    {
+      "path": "tests/fixtures/synthetic/account-modes.json",
+      "sha256": "bef6fc3e9e687b60661a752f0a11b6b6bfd0615c7642cd2a0d10001bdd8fe3df"
+    },
+    {
+      "path": "tests/fixtures/synthetic/accounts.json",
+      "sha256": "df12def9a20a9026724c87af03324f04c11b4f375f71449764bdc76a2da3f552"
+    },
+    {
+      "path": "tests/fixtures/synthetic/market-registry.json",
+      "sha256": "d39e982610d161464e5943e97c844e716a24fb01836599c1ef5d431d47e4d828"
+    },
+    {
+      "path": "tests/helpers/account-data.ts",
+      "sha256": "636f691107a4d57c6ab6b00e09f8c4f225146d6c0b4bb46fa54d804629b9827a"
+    },
+    {
+      "path": "tests/helpers/accounts.ts",
+      "sha256": "72956e182a302eac63f78eef231de15bf2e7dfc75512572262cd0be3ce1f0132"
+    },
+    {
+      "path": "tests/helpers/binance-relay.ts",
+      "sha256": "677501bb33b423e0aed6ba46d33ef9c795ae0beaa5f2f657e9ed559721ff5a9e"
+    },
+    {
+      "path": "tests/helpers/browser-account.ts",
+      "sha256": "13a60e2f19db5269d87eb22183d9bda07629d4abcdf610d4b09692e82854fba3"
+    },
+    {
+      "path": "tests/helpers/browser-market.ts",
+      "sha256": "563944fae927bb59b7326e107f67075d863077d9808b7f2fd7a21ff7715c60d5"
+    },
+    {
+      "path": "tests/helpers/quotes.ts",
+      "sha256": "9f6d02fbf2eb1017fe1db4f02d27fe62ba67b0a1d4a3152876cba9f48d7aa5d2"
+    },
+    {
+      "path": "tests/unit/account-mode.test.ts",
+      "sha256": "0ad535d7de46e801d692f91ae4441cc4f1b5d39cb3348981992fba5fa37fdda0"
+    },
+    {
+      "path": "tests/unit/account-reader.test.ts",
+      "sha256": "3a76df29699c41d64baea9aad03239624a65e031667a82a65b8bc2f0404ec5aa"
+    },
+    {
+      "path": "tests/unit/account-session.test.ts",
+      "sha256": "ddfede6db4146a5465872d1af80becb80f3e13bb0e5a521a817b46d7de43411b"
+    },
+    {
+      "path": "tests/unit/binance-wallet.test.ts",
+      "sha256": "00611357e9f29a30f6382093d6747de210984c61781b3daa0d8b1656491dd099"
+    },
+    {
+      "path": "tests/unit/estimates.test.ts",
+      "sha256": "72fb138463e8db13b45025d0a2608f510ce830c430b3b5b9fb86f3cee734fdde"
+    },
+    {
+      "path": "tests/unit/market-registry.test.ts",
+      "sha256": "f267370e7e567842992e3cbf0afd0ea789ab99eb54df08919280627e801b7467"
+    },
+    {
+      "path": "tests/unit/public-responses.test.ts",
+      "sha256": "593d6112262b72d8152553cce5d882a62bd2e38fba96cee0b2e91f8d642cdf4c"
+    },
+    {
+      "path": "tests/unit/quote-protocol.test.ts",
+      "sha256": "03eb8c69ac4ad561443954e3327a9b236ef0b27aff30419d5094bd76e30fa4c8"
+    },
+    {
+      "path": "tests/unit/quote-scheduler.test.ts",
+      "sha256": "cb316d99d0bb2d2eacd0ffeaac1c3564b1288ff1758c03de22eb1eb40e236c3d"
+    },
+    {
+      "path": "tests/unit/quote-session.test.ts",
+      "sha256": "be9a1c18ff561942dd798d99346b6d3e603511f862fc00e6a6c22c76867765aa"
+    },
+    {
+      "path": "tests/unit/quote-state.test.ts",
+      "sha256": "be84e1b2aafa1741cde53e1d3c40eb04e4e40738003e22c5f48fecc94a671b6a"
+    },
+    {
+      "path": "tests/unit/read-only.test.ts",
+      "sha256": "b3cc81bfe663849c415ff879578839b13b21a6e3324ce9afdadd58721ed244ba"
+    },
+    {
+      "path": "tests/unit/terminal-session.test.ts",
+      "sha256": "b55f89c85ecd3e5fd3cc7a978e7bb43afdb94cc2493aae3335300a3a1c0c6f99"
+    },
+    {
+      "path": "tests/unit/wallet-controller.test.ts",
+      "sha256": "1586665c0fc913554f9a293cfdca6bcd50099ff1670ff31c76cc684fd9cd62c1"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "ade8119a11aa7f3724933078a420c4b1bfe39c3cb76225dc0afcddba0014be36"
+    },
+    {
+      "path": "vitest.config.ts",
+      "sha256": "4cff253d0eaad0589202eadca9e6d9a117ae32dbc0244f0125375fb5b811e629"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "network": "testnet",
+  "endpoint": "https://api.hyperliquid-testnet.xyz/info",
+  "request": {
+    "type": "l2Book",
+    "coin": "xyz:AMD"
+  },
+  "startedAtMs": 1796035441662,
+  "receivedAtMs": 1796035442169,
+  "data": {
+    "coin": "xyz:AMD",
+    "time": 1796035441198,
+    "levels": [
+      [],
+      [
+        {
+          "px": "430.0",
+          "sz": "0.015",
+          "n": 1
+        }
+      ]
+    ]
+  }
+}

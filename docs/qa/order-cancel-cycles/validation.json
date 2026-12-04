@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02T11:33:58.572792+00:00",
+  "buildId": "ca40HY17XJ_HiYTcQ1ht4",
+  "checks": {
+    "unit": {
+      "passed": 789,
+      "files": 54
+    },
+    "browser": {
+      "passed": 124,
+      "failed": 0,
+      "oneCompleteRun": true
+    },
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "changedSourceFormat": "PASS",
+    "sourceBoundaries": "PASS",
+    "testnetProductionBuild": "PASS",
+    "localServing": "PASS"
+  },
+  "continuousCycleTest": {
+    "network": "synthetic info/exchange delay 250ms",
+    "clockAccelerated": false,
+    "budgetReset": false,
+    "idleBeforeCyclesMs": 32000,
+    "betweenCyclesMs": 6500,
+    "firstPreviewMs": 842,
+    "subsequentPreviewMs": {
+      "min": 54,
+      "max": 73
+    },
+    "confirmToOpenMs": {
+      "min": 816,
+      "max": 1368
+    },
+    "cancelToVerifiedMs": {
+      "min": 846,
+      "max": 1343
+    },
+    "completedCycles": 6,
+    "archivedCanceled": 6,
+    "frontendOpenOrdersReads": 2
+  },
+  "additionalCases": [
+    "five orders with reload after second order retaining real IndexedDB budget",
+    "hidden second tab",
+    "funds/mode/leverage change at confirmation",
+    "revoked authorization",
+    "partial/full fill versus cancellation race",
+    "external orders and missing push recovery",
+    "unknown transport result never resent"
+  ],
+  "realUserWalletTest": "NOT_RUN",
+  "mainnetTrading": "NOT_ENABLED",
+  "bulkOrMultiUserCapacity": "NOT_CERTIFIED",
+  "changedSourceSha256": {
+    "packages/hyperliquid-testnet/src/trading.ts": "4493ccf77cbf108440c412b2fb1605d9371d7eb3e0acdc04a7ca1bffe39635e6",
+    "packages/hyperliquid-testnet/src/trading-risk.ts": "a88243f5510a23274e5ba60d5e10445fa32bfb5241e611bfbd074e1cce733fd1",
+    "packages/hyperliquid-testnet/src/recovery-reader.ts": "40f2e9a0a92d7b6904fe9bbba60cbaa486a8fe5b6ec22cc6f0856e61ead79983",
+    "packages/hyperliquid-testnet/src/execution-stream.ts": "46fe0fce0b195f8eea4a7845de1ad79e775f49bd1aeef449e377ff5d9c3c3561",
+    "packages/hyperliquid-testnet/src/http.ts": "215cc21e1e01093cc2f2018080bf4ea07b1d9c7866eb6092fd1207dca9049e43",
+    "packages/hyperliquid-testnet/src/rate-budget.ts": "ce2a31f9026e68557341d1ce3dac7ecd73f2e3d68c17acab3fb3a805b24696f8",
+    "apps/testnet-web/app/trade/page.tsx": "5af95c94b1f19cdaf509a3357c824f68d279aee91b3c61ec83d88c35c63ab65e",
+    "tests/e2e-testnet/order-cancel-cycles.spec.ts": "bfea993c6a429421ea78b4920ae7a77d26cb2f0bd78b92c1c6eb221cb350ee91",
+    "tests/e2e-testnet/sustained-orders.spec.ts": "56c9ae3e9b038659a3e67acc33a0b0d4e25fa9018b3a45d5bf16f24e8f479666"
+  }
+}

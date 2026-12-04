@@ -1,0 +1,16 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/draft.spec.ts tests/e2e-testnet/responsiveness.spec.ts tests/e2e-testnet/trading.spec.ts --grep 'canonical exact draft|sound preference|signed session, order'
+[WebServer] (node:97260) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:97264) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:97270) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:52:1 › canonical exact draft preview is local and explicitly cannot submit (519ms)
+  ✓  2 [testnet-chromium] › tests/e2e-testnet/responsiveness.spec.ts:155:1 › sound preference persists without wallet state, blocked audio and reduced motion do not affect execution (1.2s)
+  ✓  3 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:37:3 › signed session, order, cancel, filled reduction and persistence 1440px (3.2s)
+  ✓  4 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:37:3 › signed session, order, cancel, filled reduction and persistence 390px (3.0s)
+
+  4 passed (12.9s)

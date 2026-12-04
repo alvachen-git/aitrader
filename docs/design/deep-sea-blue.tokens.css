@@ -1,0 +1,79 @@
+/* StockPerp Deep Sea Blue v1 — approved visual direction, 2026-12-01.
+ * Shared by the offline style guide and the testnet /trade product surface.
+ * Scope tokens to the themed shell; never overwrite generic --text / --accent.
+ */
+[data-sp-theme='deep-sea-blue'] {
+  color-scheme: dark;
+
+  --sp-bg-canvas: #0b1320;
+  --sp-bg-panel: #111e30;
+  --sp-bg-input: #16263a;
+  --sp-bg-hover: #1b2e46;
+  --sp-bg-selected: #1e3458;
+  --sp-line-subtle: #2b3c52;
+  --sp-line-control: #647b98;
+  --sp-text-primary: #e8eef7;
+  --sp-text-secondary: #9aabc0;
+  --sp-text-disabled: #718198;
+  --sp-brand: #85aaff;
+  --sp-brand-hover: #9ab9ff;
+  --sp-brand-pressed: #6f98ec;
+  --sp-on-brand: #0b1320;
+  --sp-focus: #b7ccff;
+
+  --sp-positive: #57c69a;
+  --sp-negative: #ee8791;
+  --sp-success: #57c69a;
+  --sp-warning: #e8bc74;
+  --sp-danger: #ee8791;
+  --sp-info: #85aaff;
+  --sp-status-neutral: #9aabc0;
+  --sp-warning-surface: #312b20;
+  --sp-danger-surface: #35222e;
+
+  --sp-chart-background: #0b1320;
+  --sp-chart-grid: #1b2a3e;
+  --sp-chart-axis: #9aabc0;
+  --sp-chart-crosshair: #b7ccff;
+  --sp-chart-current-price: #9cddf5;
+  --sp-chart-current-price-text: #0b1320;
+  --sp-chart-order: #85aaff;
+  --sp-chart-volume-opacity: 0.45;
+
+  --sp-font-ui: Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
+  --sp-font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --sp-text-xs: 0.75rem;
+  --sp-text-sm: 0.8125rem;
+  --sp-text-md: 0.875rem;
+  --sp-text-body: 1rem;
+  --sp-text-heading: 1.25rem;
+  --sp-text-instrument: 1.5rem;
+  --sp-text-price: 2rem;
+  --sp-line-body: 1.5;
+
+  --sp-space-1: 4px;
+  --sp-space-2: 8px;
+  --sp-space-3: 12px;
+  --sp-space-4: 16px;
+  --sp-space-5: 20px;
+  --sp-space-6: 24px;
+  --sp-space-8: 32px;
+  --sp-space-10: 40px;
+  --sp-radius-control: 4px;
+  --sp-radius-panel: 6px;
+  --sp-radius-dialog: 8px;
+  --sp-control-height: 44px;
+  --sp-primary-height: 48px;
+  --sp-table-row-height: 48px;
+  --sp-shell-header-height: 64px;
+  --sp-shell-rail-width: 64px;
+  --sp-shell-ticket-width: 336px;
+  --sp-shell-status-height: 32px;
+  --sp-motion-fast: 120ms;
+  --sp-motion-normal: 180ms;
+  --sp-z-base: 0;
+  --sp-z-sticky: 10;
+  --sp-z-menu: 20;
+  --sp-z-dialog: 40;
+  --sp-z-toast: 50;
+}

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 4,
+  "buildId": "X24SZTzxW6tWAxcFtScg0",
+  "sourceHash": "f16a3efcefcc84d713503804853ed2492b1fcd55f3b6489624f27055db802ccf",
+  "network": "mainnet",
+  "scenario": "recovery",
+  "startedAt": "2026-12-03T08:02:11.477Z",
+  "requestedSeconds": 7200,
+  "observedSeconds": 123.515,
+  "runStatus": "COMPLETE",
+  "qualityStatus": "PASS",
+  "qualityFailures": [],
+  "scope": "Public mainnet/testnet market only; no wallet, account, order, physical phone or operating-system sleep acceptance",
+  "marketQuality": [
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 109687,
+      "initialLiveMs": 654,
+      "eligibleMs": 109033,
+      "hiddenMs": 0,
+      "liveMs": 77317,
+      "liveRatio": 0.709115588858419,
+      "longestGapMs": 28069,
+      "gapCount": 3,
+      "pass": false
+    },
+    {
+      "page": 1,
+      "coin": "xyz:NVDA",
+      "durationMs": 3108,
+      "initialLiveMs": 932,
+      "eligibleMs": 2176,
+      "hiddenMs": 0,
+      "liveMs": 2176,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:TSLA",
+      "durationMs": 2844,
+      "initialLiveMs": 800,
+      "eligibleMs": 2044,
+      "hiddenMs": 0,
+      "liveMs": 2044,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "xyz:AMD",
+      "durationMs": 5377,
+      "initialLiveMs": 439,
+      "eligibleMs": 4938,
+      "hiddenMs": 0,
+      "liveMs": 4938,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 3588,
+      "initialLiveMs": 1498,
+      "eligibleMs": 2090,
+      "hiddenMs": 0,
+      "liveMs": 2090,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    }
+  ],
+  "coverage": [
+    {
+      "page": 1,
+      "samples": 101,
+      "maxGapMs": 65022,
+      "pass": false
+    }
+  ],
+  "memory": [],
+  "requests": {
+    "started": 56,
+    "outcomes": {
+      "completed": 48,
+      "failed": 8
+    },
+    "overdue": 0,
+    "statuses": {
+      "200": 48
+    }
+  },
+  "unexpectedReads": [],
+  "maxTotalSockets": 1,
+  "pages": [
+    {
+      "id": 1,
+      "maxSockets": 1,
+      "maxReadsPerDocumentMinute": 22,
+      "maxReadsPerMinuteAcrossReload": 37,
+      "documents": 2,
+      "closed": false
+    }
+  ],
+  "channels": {
+    "subscriptionResponse": 24,
+    "activeAssetCtx": 122,
+    "l2Book": 15,
+    "trades": 376,
+    "candle": 213,
+    "pong": 16
+  },
+  "render": {
+    "count": 401,
+    "p50Ms": 69.2000002861023,
+    "p95Ms": 89.09999990463257,
+    "maxMs": 94.59999990463257
+  },
+  "recoveries": [
+    {
+      "kind": "offline-30s",
+      "resumedAt": 1796284968071,
+      "freshBookAt": 1796284971849,
+      "recoveredAt": 1796284972134,
+      "pass": true
+    },
+    {
+      "kind": "page-freeze-60s",
+      "resumedAt": 1796285037153,
+      "freshBookAt": 1796285037616,
+      "recoveredAt": 1796285038169,
+      "pass": true
+    },
+    {
+      "kind": "reload",
+      "resumedAt": 1796285038169,
+      "freshBookAt": 1796285040849,
+      "recoveredAt": 1796285041548,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:NVDA",
+      "resumedAt": 1796285041549,
+      "freshBookAt": 1796285041943,
+      "recoveredAt": 1796285042657,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:TSLA",
+      "resumedAt": 1796285044657,
+      "freshBookAt": 1796285044710,
+      "recoveredAt": 1796285045499,
+      "pass": true
+    },
+    {
+      "kind": "switch:xyz:AMD",
+      "resumedAt": 1796285047501,
+      "freshBookAt": 1796285050656,
+      "recoveredAt": 1796285050877,
+      "pass": true
+    },
+    {
+      "kind": "switch:BTC",
+      "resumedAt": 1796285052878,
+      "freshBookAt": 1796285053900,
+      "recoveredAt": 1796285054465,
+      "pass": true
+    }
+  ],
+  "totalSamples": 101
+}

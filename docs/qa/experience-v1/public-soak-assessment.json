@@ -1,0 +1,215 @@
+{
+  "buildId": "_Mw-UNko9FeheDJtaXbxK",
+  "sourceHash": "c9ad14ab7028b83f161913fc5dc0dd623a4c44b7c54bb791a9856a937787cad0",
+  "startedAt": "2026-12-01T10:43:19.118Z",
+  "requestedSeconds": 7200,
+  "elapsedSeconds": 7200,
+  "status": "COMPLETE",
+  "errors": [],
+  "channels": {
+    "subscriptionResponse": 48,
+    "activeAssetCtx": 6924,
+    "l2Book": 1371,
+    "trades": 203,
+    "candle": 187
+  },
+  "httpStatuses": {
+    "200": 1914
+  },
+  "httpCount": 1914,
+  "maxReadsPerMinute": 24,
+  "maxSockets": 2,
+  "render": {
+    "samples": 8714,
+    "p50Ms": 70.7000002861023,
+    "p95Ms": 87.09999990463257,
+    "maxMs": 96.2999997138977
+  },
+  "liveSamples": 688,
+  "totalSamples": 720,
+  "sourceFilesChanged": [],
+  "markets": [
+    {
+      "coin": "BTC",
+      "samples": 180,
+      "states": {
+        "行情：LIVE": 172,
+        "行情：降級更新": 8
+      },
+      "maxConsecutiveNonLiveSamples": 1,
+      "lastState": "行情：LIVE",
+      "gc": [
+        {
+          "atSeconds": 0,
+          "heapMiB": 7.33,
+          "domNodes": 473
+        },
+        {
+          "atSeconds": 300,
+          "heapMiB": 8.276,
+          "domNodes": 473
+        },
+        {
+          "atSeconds": 600,
+          "heapMiB": 8.434,
+          "domNodes": 473
+        },
+        {
+          "atSeconds": 900,
+          "heapMiB": 8.52,
+          "domNodes": 473
+        },
+        {
+          "atSeconds": 1201,
+          "heapMiB": 8.606,
+          "domNodes": 473
+        },
+        {
+          "atSeconds": 1501,
+          "heapMiB": 8.676,
+          "domNodes": 473
+        }
+      ]
+    },
+    {
+      "coin": "xyz:NVDA",
+      "samples": 180,
+      "states": {
+        "行情：連接中": 1,
+        "行情：LIVE": 171,
+        "行情：降級更新": 8
+      },
+      "maxConsecutiveNonLiveSamples": 1,
+      "lastState": "行情：LIVE",
+      "gc": [
+        {
+          "atSeconds": 1801,
+          "heapMiB": 8.26,
+          "domNodes": 417
+        },
+        {
+          "atSeconds": 2101,
+          "heapMiB": 9.038,
+          "domNodes": 459
+        },
+        {
+          "atSeconds": 2401,
+          "heapMiB": 9.048,
+          "domNodes": 457
+        },
+        {
+          "atSeconds": 2701,
+          "heapMiB": 9.101,
+          "domNodes": 457
+        },
+        {
+          "atSeconds": 3002,
+          "heapMiB": 9.112,
+          "domNodes": 457
+        },
+        {
+          "atSeconds": 3302,
+          "heapMiB": 9.154,
+          "domNodes": 457
+        }
+      ]
+    },
+    {
+      "coin": "xyz:TSLA",
+      "samples": 180,
+      "states": {
+        "行情：連接中": 1,
+        "行情：LIVE": 172,
+        "行情：降級更新": 6,
+        "行情：重連中": 1
+      },
+      "maxConsecutiveNonLiveSamples": 1,
+      "lastState": "行情：LIVE",
+      "gc": [
+        {
+          "atSeconds": 3602,
+          "heapMiB": 8.941,
+          "domNodes": 417
+        },
+        {
+          "atSeconds": 3902,
+          "heapMiB": 9.291,
+          "domNodes": 445
+        },
+        {
+          "atSeconds": 4202,
+          "heapMiB": 9.191,
+          "domNodes": 445
+        },
+        {
+          "atSeconds": 4503,
+          "heapMiB": 9.228,
+          "domNodes": 445
+        },
+        {
+          "atSeconds": 4803,
+          "heapMiB": 9.253,
+          "domNodes": 445
+        },
+        {
+          "atSeconds": 5103,
+          "heapMiB": 9.27,
+          "domNodes": 445
+        }
+      ]
+    },
+    {
+      "coin": "xyz:AMD",
+      "samples": 180,
+      "states": {
+        "行情：連接中": 1,
+        "行情：LIVE": 173,
+        "行情：降級更新": 6
+      },
+      "maxConsecutiveNonLiveSamples": 1,
+      "lastState": "行情：LIVE",
+      "gc": [
+        {
+          "atSeconds": 5403,
+          "heapMiB": 9.069,
+          "domNodes": 417
+        },
+        {
+          "atSeconds": 5703,
+          "heapMiB": 9.243,
+          "domNodes": 426
+        },
+        {
+          "atSeconds": 6003,
+          "heapMiB": 9.25,
+          "domNodes": 426
+        },
+        {
+          "atSeconds": 6304,
+          "heapMiB": 9.28,
+          "domNodes": 426
+        },
+        {
+          "atSeconds": 6604,
+          "heapMiB": 9.29,
+          "domNodes": 426
+        },
+        {
+          "atSeconds": 6904,
+          "heapMiB": 9.331,
+          "domNodes": 426
+        }
+      ]
+    }
+  ],
+  "scope": "Public market observation only; samples every 10 seconds are not exact uptime or latency of trading.",
+  "review": {
+    "publicObservation": "PASS_WITH_RECOVERED_DEGRADATIONS",
+    "sourceUnchanged": true,
+    "renderTargetP95Ms": 250,
+    "renderTargetMet": true,
+    "resourceAssessment": "No continuing DOM/socket accumulation in this 2-hour public scenario; warmed post-GC heap near 9.3 MiB. Not proof of absence of all leaks.",
+    "realTradeLatency": "NOT_MEASURED",
+    "observerScriptSha256AtReview": "22921af955186137bc1d71020cbda02ed157cb7cd8433873f52815a76a03f920"
+  }
+}

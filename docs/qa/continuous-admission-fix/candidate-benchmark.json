@@ -1,0 +1,72 @@
+{
+  "synthetic": true,
+  "perRequestDelayMs": 200,
+  "samples": [
+    {
+      "coin": "BTC",
+      "iteration": 0,
+      "reviewMs": 312,
+      "submitPreflightMs": 287,
+      "submitReceiptMs": 498,
+      "orderVisibleMs": 864,
+      "cancelPreflightMs": 254,
+      "cancelReceiptMs": 466,
+      "cancelVisibleMs": 822
+    },
+    {
+      "coin": "BTC",
+      "iteration": 1,
+      "reviewMs": 325,
+      "submitPreflightMs": 258,
+      "submitReceiptMs": 466,
+      "orderVisibleMs": 817,
+      "cancelPreflightMs": 261,
+      "cancelReceiptMs": 469,
+      "cancelVisibleMs": 823
+    },
+    {
+      "coin": "BTC",
+      "iteration": 2,
+      "reviewMs": 316,
+      "submitPreflightMs": 259,
+      "submitReceiptMs": 469,
+      "orderVisibleMs": 818,
+      "cancelPreflightMs": 286,
+      "cancelReceiptMs": 495,
+      "cancelVisibleMs": 837
+    },
+    {
+      "coin": "xyz:NVDA",
+      "iteration": 0,
+      "reviewMs": 824,
+      "submitPreflightMs": 500,
+      "submitReceiptMs": 711,
+      "orderVisibleMs": 840,
+      "cancelPreflightMs": 260,
+      "cancelReceiptMs": 469,
+      "cancelVisibleMs": 819
+    },
+    {
+      "coin": "xyz:NVDA",
+      "iteration": 1,
+      "reviewMs": 841,
+      "submitPreflightMs": 474,
+      "submitReceiptMs": 684,
+      "orderVisibleMs": 823,
+      "cancelPreflightMs": 304,
+      "cancelReceiptMs": 512,
+      "cancelVisibleMs": 825
+    },
+    {
+      "coin": "xyz:NVDA",
+      "iteration": 2,
+      "reviewMs": 833,
+      "submitPreflightMs": 489,
+      "submitReceiptMs": 695,
+      "orderVisibleMs": 832,
+      "cancelPreflightMs": 259,
+      "cancelReceiptMs": 464,
+      "cancelVisibleMs": 817
+    }
+  ]
+}

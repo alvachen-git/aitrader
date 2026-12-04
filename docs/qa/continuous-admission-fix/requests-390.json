@@ -1,0 +1,199 @@
+{
+  "synthetic": true,
+  "width": 390,
+  "delayPerRequestMs": 250,
+  "gapBetweenOrdersMs": 3500,
+  "budgetReset": false,
+  "samples": [
+    {
+      "stage": "58000:before",
+      "budget": {
+        "background": 65,
+        "normal": 167
+      },
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 2,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 1,
+        "clearinghouseState": 1,
+        "userAbstraction": 1,
+        "spotClearinghouseState": 1,
+        "userRateLimit": 1,
+        "extraAgents": 1
+      }
+    },
+    {
+      "stage": "58000:review",
+      "budget": {
+        "background": 65,
+        "normal": 233
+      },
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 3,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 1,
+        "clearinghouseState": 2,
+        "userAbstraction": 2,
+        "spotClearinghouseState": 2,
+        "userRateLimit": 1,
+        "extraAgents": 1,
+        "activeAssetData": 1,
+        "userFees": 1
+      }
+    },
+    {
+      "price": "58000",
+      "reviewMs": 337,
+      "orderReportedMs": 835
+    },
+    {
+      "stage": "58000:before",
+      "budget": {
+        "background": 85,
+        "normal": 322
+      },
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 4,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 2,
+        "clearinghouseState": 3,
+        "userAbstraction": 3,
+        "spotClearinghouseState": 3,
+        "userRateLimit": 1,
+        "extraAgents": 2,
+        "activeAssetData": 2,
+        "userFees": 2,
+        "orderStatus": 1
+      }
+    },
+    {
+      "stage": "58000:review",
+      "budget": {
+        "background": 85,
+        "normal": 322
+      },
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 4,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 2,
+        "clearinghouseState": 3,
+        "userAbstraction": 3,
+        "spotClearinghouseState": 3,
+        "userRateLimit": 1,
+        "extraAgents": 2,
+        "activeAssetData": 2,
+        "userFees": 2,
+        "orderStatus": 1
+      }
+    },
+    {
+      "price": "58000",
+      "reviewMs": 70,
+      "orderReportedMs": 830
+    },
+    {
+      "stage": "58000:before",
+      "budget": {
+        "background": 85,
+        "normal": 429
+      },
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 5,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 3,
+        "clearinghouseState": 4,
+        "userAbstraction": 4,
+        "spotClearinghouseState": 4,
+        "userRateLimit": 1,
+        "extraAgents": 3,
+        "activeAssetData": 3,
+        "userFees": 3,
+        "orderStatus": 1
+      }
+    },
+    {
+      "stage": "58000:review",
+      "budget": {
+        "background": 85,
+        "normal": 429
+      },
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 5,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 3,
+        "clearinghouseState": 4,
+        "userAbstraction": 4,
+        "spotClearinghouseState": 4,
+        "userRateLimit": 1,
+        "extraAgents": 3,
+        "activeAssetData": 3,
+        "userFees": 3,
+        "orderStatus": 1
+      }
+    },
+    {
+      "price": "58000",
+      "reviewMs": 60,
+      "orderReportedMs": 831
+    },
+    {
+      "cancelReportedMs": 1314
+    },
+    {
+      "stage": "end",
+      "budget": {
+        "background": 85,
+        "normal": 536,
+        "cancel": 27
+      },
+      "reads": {
+        "metaAndAssetCtxs": 1,
+        "l2Book": 6,
+        "candleSnapshot": 1,
+        "recentTrades": 1,
+        "perpDexs": 1,
+        "meta": 2,
+        "spotMeta": 1,
+        "frontendOpenOrders": 4,
+        "clearinghouseState": 5,
+        "userAbstraction": 5,
+        "spotClearinghouseState": 5,
+        "userRateLimit": 1,
+        "extraAgents": 5,
+        "activeAssetData": 4,
+        "userFees": 4,
+        "orderStatus": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "kind": "manual-account-screenshot-followup",
+  "receivedDate": "2026-11-30",
+  "clientTimeZone": "Asia/Shanghai",
+  "captureTimeFromFilename": "2026-11-30 17:19:41 (filename label, not independently verified)",
+  "observation": {
+    "evidenceType": "USER_SUPPLIED_SCREENSHOT",
+    "sourceFileName": "截屏2026-11-30 下午5.19.41.png",
+    "sourceSha256": "c92e9a34e56a390967cc10a79e5bf7e6eec0e6594c308ef32ad44337de7086a0",
+    "rawImageCopiedToRepository": false,
+    "accountLabel": null,
+    "wallet": null,
+    "rawMode": null,
+    "nonEmptyPositionOrOrderRows": "OBSERVED_IN_USER_SCREENSHOT",
+    "spotCoinVisible": "USDC",
+    "visibleItems": [
+      {
+        "dex": "",
+        "coin": "BTC",
+        "kind": "position"
+      },
+      {
+        "dex": "",
+        "coin": "BTC",
+        "kind": "open_orders",
+        "count": 2,
+        "displayedTypes": ["Limit", "Stop Market"]
+      },
+      {
+        "dex": "xyz",
+        "coin": "xyz:NVDA",
+        "kind": "position"
+      }
+    ],
+    "xyzOrdersCoverage": "NOT_VISIBLE",
+    "uiReceiptTimeLabel": "17:19:40",
+    "uiNativeAndXyzPositionSourceTimeLabel": "17:19:39",
+    "uiTimeZone": "NOT_SHOWN",
+    "comparisonWithOfficialSource": "USER_REPORTED_MATCH_PREVIOUSLY; official comparison not visible in this image",
+    "privacy": "Only market codes, item types and display status recorded. No balances, position sizes, prices, PnL, order IDs or account identifiers copied.",
+    "limitation": "Wallet, raw mode and account identity header are outside the crop. Do not assign this evidence to either account or treat native DEX / XYZ sections as Standard / Unified modes."
+  },
+  "acceptanceDecision": {
+    "nonEmptyRowsVisible": true,
+    "accountModeAttribution": "PENDING_HEADER",
+    "perModeCoverage": "UNCONFIRMED",
+    "ac30Overall": "NOT_RUN"
+  },
+  "previousEvidence": {
+    "path": "docs/qa/s1-07/account-followup-2026-11-30-confirmations.json",
+    "sha256": "ecbf44fb3fbaedd41f1ef8900a6b25370794a1294dcaab171c5d510adc69fb1b",
+    "preserved": true
+  },
+  "baseDeliverySnapshot": {
+    "path": "docs/qa/s1-07/source-hashes.json",
+    "sha256": "36fc502a03985a8b6359f037ed05327dbcb169b488ac6350ac5a60c8caa284d5",
+    "preserved": true
+  },
+  "productionAndAutomatedEvidenceUnchanged": true,
+  "documentationFiles": [
+    {
+      "path": "README.md",
+      "sha256": "b4fa8235e0d197b63097e61f6105f78544052bf577f41c14ca0bdac1b358913e"
+    },
+    {
+      "path": "docs/API_CONTRACTS.md",
+      "sha256": "11a46dda793a337cbb139991e298cb1a52c48ecb9bf73fe1ef6234aa0918997f"
+    },
+    {
+      "path": "docs/qa/s1/acceptance-matrix.md",
+      "sha256": "41c21fc204a7eaf138c7b0e81266bf0b178236a3a5413f31d0d638d7d4ed5f70"
+    },
+    {
+      "path": "docs/qa/s1-07/REPORT.md",
+      "sha256": "e7e8080abdbf4ec56c396b6a27595bff54c7b3cfdb400887d419d1de99b2eb40"
+    },
+    {
+      "path": "docs/qa/s1-07/real-accounts.json",
+      "sha256": "6121b316a53de413a62a145e1a053c39be8933bc01b1b87ab80803858fb5e1bf"
+    },
+    {
+      "path": "docs/qa/s1-07/account-checklist.md",
+      "sha256": "26f1bb4c42b4a5b16d37f2eda50c56f6de044a342c8ff4f10ad861fbab4a1e5a"
+    }
+  ]
+}

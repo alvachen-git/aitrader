@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+project_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+cd "$project_dir"
+
+required_node="$(tr -d '[:space:]' < .node-version)"
+runtime_dir="${HOME}/.cache/codex-runtimes/codex-primary-runtime/dependencies"
+
+if ! command -v node >/dev/null 2>&1 || [[ "$(node --version 2>/dev/null)" != "v$required_node" ]]; then
+  if [[ -x "$runtime_dir/node/bin/node" ]] && [[ "$("$runtime_dir/node/bin/node" --version)" == "v$required_node" ]]; then
+    export PATH="$runtime_dir/node/bin:$PATH"
+  else
+    printf 'StockPerp requires Node %s. Install/switch to that version, then run ./pnpmw again.\n' "$required_node" >&2
+    exit 1
+  fi
+fi
+
+required_pnpm="$(node -p "require('./package.json').packageManager.replace(/^pnpm@/, '')")"
+
+if ! command -v pnpm >/dev/null 2>&1 || [[ "$(pnpm --version 2>/dev/null)" != "$required_pnpm" ]]; then
+  if [[ -x "$runtime_dir/bin/fallback/pnpm" ]] && [[ -x "$runtime_dir/node/bin/node" ]] &&
+     [[ "$("$runtime_dir/node/bin/node" --version)" == "v$required_node" ]] &&
+     [[ "$("$runtime_dir/bin/fallback/pnpm" --version)" == "$required_pnpm" ]]; then
+    export PATH="$runtime_dir/bin/fallback:$runtime_dir/node/bin:$PATH"
+  else
+    printf 'StockPerp requires pnpm %s. Install it with npm install -g pnpm@%s, then retry.\n' "$required_pnpm" "$required_pnpm" >&2
+    exit 1
+  fi
+fi
+
+# Keep the selected binaries on PATH for nested pnpm/Node commands.
+# No shell profile changes, downloads or global installs are performed.
+exec pnpm "$@"

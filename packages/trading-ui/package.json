@@ -1,0 +1,21 @@
+{
+  "name": "@stockperp/trading-ui",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./trade": "./src/trade-page.tsx",
+    "./terminal/*": "./src/terminal/*"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "1.3.1",
+    "@radix-ui/react-icons": "1.3.2",
+    "@stockperp/execution-domain": "workspace:*",
+    "@stockperp/execution-client": "workspace:*",
+    "lightweight-charts": "5.3.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@stockperp/execution-profile": "workspace:*"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "kind": "S2-Unified-Spot-funding-fix",
+  "recordedAtUtc": "2026-11-30T14:22:02.604555+00:00",
+  "buildId": "fJsCfWIiGXQqufrtbHEsF",
+  "parentEvidence": {
+    "path": "docs/qa/s2/05-06-margin-fix/delivery.json",
+    "sha256": "050222b46d0294ee144c0bee9e8655383d9f86aa0679bf261c4d42d1b000e1de"
+  },
+  "checks": {
+    "unitContract": 649,
+    "unitFiles": 34,
+    "targetedBrowser": 21,
+    "newBrowser": 3,
+    "newUnit": 15,
+    "browserSeconds": 30.0,
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "sourceBoundaries": "PASS 78 production files",
+    "build": "PASS",
+    "localhostHttp": 200,
+    "liveReadonlyUserPreview": "PASS"
+  },
+  "liveActivity": {
+    "userInfoRequests": 11,
+    "publicInfoRequests": 5,
+    "walletRequests": 0,
+    "exchangeWrites": 0
+  },
+  "integrity": {
+    "s1Sources": "UNCHANGED",
+    "priorReportsAndScreenshots": "UNCHANGED",
+    "changedParentFiles": [
+      "apps/testnet-web/app/trade/page.tsx",
+      "docs/S2_TRADING.md",
+      "packages/hyperliquid-testnet/src/trading-risk.ts",
+      "packages/hyperliquid-testnet/src/trading.ts",
+      "tests/e2e-testnet/trading-margin.spec.ts",
+      "tests/helpers/trading.ts"
+    ]
+  },
+  "limitations": [
+    "Unheld Spot USDC is a conservative bound, not maximum leveraged buying power",
+    "Real order execution awaits user confirmation",
+    "31 unrelated browser cases not rerun"
+  ],
+  "files": [
+    {
+      "path": "apps/testnet-web/app/trade/page.tsx",
+      "sha256": "e8dccfbc879e39c80b87851d6e06546937cde160ee06e495e36f6efc5c625e20"
+    },
+    {
+      "path": "docs/S2_TRADING.md",
+      "sha256": "3112ed4b44e8db40963e17657867f2fe1cf73a9312c835c978e39ecacd13bb60"
+    },
+    {
+      "path": "docs/qa/s2/05-06-unified-funds-fix/REPORT.md",
+      "sha256": "5f73b8c7c4a7ffeb6f17ae58977b014c57fee23715ef5278cb11aadaae7023ff"
+    },
+    {
+      "path": "docs/qa/s2/05-06-unified-funds-fix/boundaries.log",
+      "sha256": "d6ff40e608bb9e3e8123c7d6f8a9dcfba71a09b7287f061a186a585be2cbd74f"
+    },
+    {
+      "path": "docs/qa/s2/05-06-unified-funds-fix/browser.log",
+      "sha256": "74b6e70adc3c9cd09c16a52ad5368aac86151299cc91ed4a5d3c6569e8da1755"
+    },
+    {
+      "path": "docs/qa/s2/05-06-unified-funds-fix/build.log",
+      "sha256": "2203ccbe68fe7e9704f92f6ae42ef59b5168444295ab9dfe486c3d806cce595c"
+    },
+    {
+      "path": "docs/qa/s2/05-06-unified-funds-fix/lint.log",
+      "sha256": "960f1eb37ac4d28430af9bef2c98f32333254854ffde619330f53d373ce0f632"
+    },
+    {
+      "path": "docs/qa/s2/05-06-unified-funds-fix/live-readonly-preview.json",
+      "sha256": "0a42a9e33405b67f5f38d444908fd462dd39138a53420d5f1af0213d9db9f157"
+    },
+    {
+      "path": "docs/qa/s2/05-06-unified-funds-fix/typecheck.log",
+      "sha256": "6dbf4f2e988167ab6b801bfd6b94a829e8c7276e7504821cc0790a0c1ec993e6"
+    },
+    {
+      "path": "docs/qa/s2/05-06-unified-funds-fix/unit.log",
+      "sha256": "9e6b4e71cbe5fe98bcc4ae7a23d3d836038fc8424387dd7d238207d781f4d0b6"
+    },
+    {
+      "path": "output/playwright/s2-unified-funds-margin-isolated.png",
+      "sha256": "89f95c19d8b48e2f1b73a982fcd1b7a48ff98ea772e5ba71c6c82d12c0fc65a3"
+    },
+    {
+      "path": "output/playwright/s2-unified-funds-margin-zero-mobile.png",
+      "sha256": "8bb0ddd3c9fff7437c20b124bed24caf854f3a12aea05edfdfb9415179e3589a"
+    },
+    {
+      "path": "output/playwright/s2-unified-funds-preview-mobile.png",
+      "sha256": "af3cf5b2a3f36ff1fc7cca45606b8b91bb818a2b3cf0e1e3f12e66a2b4a9bcff"
+    },
+    {
+      "path": "output/playwright/s2-unified-funds-trade-1440.png",
+      "sha256": "c49226b6111405aa5254289ca920e3cd6aeab110e8498c6b4a3ed7b17feafb46"
+    },
+    {
+      "path": "output/playwright/s2-unified-funds-trade-390.png",
+      "sha256": "52945ac47f19dfc04bb1c0b4f2f33dd808d85deb441ce175945f24cbcaaac880"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/index.ts",
+      "sha256": "9b9e250e0023e0fe2a438ec04dd9cdbf2be467e655921b3a7f1f1a19f61359de"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading-funds.ts",
+      "sha256": "93fb6ed4a85bc31f63d599826ae0ea172aed706eda1d1a765457f28af181bc46"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading-risk.ts",
+      "sha256": "30b2cba08061c027019d4a2642d716880b45771bf17ff94c8b4932c9e3076ca4"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading.ts",
+      "sha256": "3e282fafc5c1d25772c3a790e9a59281337bb51d75ba1a57ecb9a3aa390a941f"
+    },
+    {
+      "path": "tests/e2e-testnet/trading-funds.spec.ts",
+      "sha256": "1d34905e7ececb2059a96240b7d171a7a852573cfe661a72a4d5934cefef0e5d"
+    },
+    {
+      "path": "tests/e2e-testnet/trading-margin.spec.ts",
+      "sha256": "08774b4a319c99d787daab4f7e9181f19d7010edb28abe15504c77829f8edd58"
+    },
+    {
+      "path": "tests/helpers/trading.ts",
+      "sha256": "1e2477cea219f81b7f7d9c5fc39824dd8b459971c912e959701ff249516051c6"
+    },
+    {
+      "path": "tests/unit/s2-trading-funds.test.ts",
+      "sha256": "313c20f6b3633425119a8dcec83308ef271cee3ced503531b0189f41d99d6169"
+    }
+  ]
+}

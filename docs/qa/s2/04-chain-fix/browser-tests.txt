@@ -1,0 +1,43 @@
+$ playwright test --config playwright.testnet.config.ts
+[WebServer] (node:47536) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:47540) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 31 tests using 1 worker
+
+(node:47561) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:51:1 › canonical exact draft preview is local and explicitly cannot submit (568ms)
+  ✓   2 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:76:1 › invalid exponent, zero, minimum notional, significant figures and precision are visible (379ms)
+  ✓   3 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:94:1 › refresh revokes preview, market change clears inputs, and reload clears in-memory drafts (532ms)
+  ✓   4 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:120:1 › preview expires and refreshed data cannot silently restore it (418ms)
+  ✓   5 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:141:1 › one-sided opens fail while reduce-only math retains explicit position and mode prerequisites (367ms)
+  ✓   6 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:161:3 › draft and preview fit 1440px without horizontal overflow (371ms)
+  ✓   7 [testnet-chromium] › tests/e2e-testnet/draft.spec.ts:161:3 › draft and preview fit 390px without horizontal overflow (328ms)
+  ✓   8 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:44:1 › separate testnet market IDs, one-sided books and isolated restrictions (259ms)
+  ✓   9 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:72:1 › metadata and book failures can be retried without keeping old market data (449ms)
+  ✓  10 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:100:1 › late book replies cannot replace the newly selected market; narrow view fits (269ms)
+  ✓  11 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:128:1 › CSP refuses mainnet and testnet exchange calls before they reach the network (208ms)
+  ✓  12 [testnet-chromium] › tests/e2e-testnet/public.spec.ts:154:1 › a newly received old source snapshot is stale immediately, without waiting for the clock tick (327ms)
+  ✓  13 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:19:1 › real IndexedDB survives reload; unknownOid/failure never resends or clears; partial replay dedupes (611ms)
+  ✓  14 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:58:1 › two tabs serialize reservations; a consumed nonce is never reused in the same millisecond (560ms)
+  ✓  15 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:90:1 › switching synthetic accounts hides old intents without deleting them (274ms)
+  ✓  16 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:102:1 › transaction failure is visible and cannot return a usable intent or consume a nonce (303ms)
+  ✓  17 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:119:1 › unsupported locking and corrupt storage fail closed (94ms)
+  ✓  18 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:127:1 › corrupt version and disallowed persisted fields are not reset to a fresh nonce (268ms)
+  ✓  19 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:157:3 › recovery lab visible without overflow at 1440px (366ms)
+  ✓  20 [testnet-chromium] › tests/e2e-testnet/recovery.spec.ts:157:3 › recovery lab visible without overflow at 390px (354ms)
+  ✓  21 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:41:3 › extension compatibility check verifies and does not persist, 1440px (368ms)
+  ✓  22 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:41:3 › extension compatibility check verifies and does not persist, 390px (368ms)
+  ✓  23 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:81:3 › extension reject has explicit feedback and no fallback (233ms)
+  ✓  24 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:81:3 › extension unsupported has explicit feedback and no fallback (196ms)
+  ✓  25 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:95:3 › extension cancel discards a late valid signature (231ms)
+  ✓  26 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:95:3 › extension accountsChanged discards a late valid signature (228ms)
+  ✓  27 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:95:3 › extension chainChanged discards a late valid signature (261ms)
+  ✓  28 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:95:3 › extension disconnect discards a late valid signature (241ms)
+  ✓  29 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:122:3 › Binance real SDK QR encrypted relay approve signing (synthetic phone) (5.7s)
+  ✓  30 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:122:3 › Binance real SDK QR encrypted relay reject signing (synthetic phone) (5.6s)
+  ✓  31 [testnet-chromium] › tests/e2e-testnet/signing.spec.ts:139:1 › QR frame denies forged source, mainnet signing and transfers; narrow QR cancel tears down relay (5.7s)
+
+  31 passed (30.8s)

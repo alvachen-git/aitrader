@@ -1,0 +1,360 @@
+{
+  "kind": "S2-XYZ-conditional-opening",
+  "recordedAtUtc": "2026-12-01T03:03:35.520615+00:00",
+  "buildId": "9qqiQm6OUtgu5eDPai9Nf",
+  "parentEvidence": {
+    "path": "docs/qa/s2/05-06-user-acceptance/delivery.json",
+    "sha256": "e29c7a81f2984692533d62b89e4017ecf12ce16bcaa406c3e1f2b74118f10421"
+  },
+  "checks": {
+    "unitContract": 676,
+    "unitFiles": 35,
+    "fullBrowser": 63,
+    "fullBrowserBuildId": "GekQXFy63LxufLdbEqlEJ",
+    "finalBuildTargetedBrowser": 9,
+    "finalBuildChange": "Only removes styling on empty live feedback region; no execution logic changes",
+    "format": "PASS",
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "sourceBoundaries": "PASS 79 production files",
+    "build": "PASS",
+    "localTradeHTTP": 200,
+    "mobile390": "PASS; empty sticky feedback overlay fixed"
+  },
+  "liveEvidence": {
+    "publicRawRequests": 8,
+    "newReaderPublicRequests": 16,
+    "accountPreviewInfoRequests": 14,
+    "NVDAAccountPreview": "PASS read-only Unified/cross",
+    "actualXYZOrder": "NOT_RUN",
+    "walletRequests": 0,
+    "exchangeWrites": 0
+  },
+  "priorReportsAndScreenshots": "43 manifest entries verified unchanged",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "fc0d4766bfa463951d5f9921e3978f320b96b0c110f1da1bd10e2a5031bd9be8"
+    },
+    {
+      "path": "StockPerp_S2_Testnet_Development_Plan.md",
+      "sha256": "956a8bc9ce00a441429f4a98b58daa1cc8d84d6cf9ca13c75c22f5313252ce5b"
+    },
+    {
+      "path": "apps/testnet-web/app/trade/page.tsx",
+      "sha256": "879d758e3a5fa165738b1c461e243bd0ab5e5c089a79a1fad9c88f599f4851f3"
+    },
+    {
+      "path": "docs/S2_TRADING.md",
+      "sha256": "4512ac430f44df77b4ef7ba71cdc7d6650759132baf8b467270b8e36bdf586ea"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/REPORT.md",
+      "sha256": "e0979f05562c07cb3863910221fb01938c93bab19ac43f495f614c3795949939"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/live-preview-redacted.json",
+      "sha256": "18a27dd2a5e1cdb9e44ae7fa8858fa4a30998eb41f41fccb99983efd170cc07e"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/live-public-check.json",
+      "sha256": "69961e17057209422c46fa24ee40a423e1aab47c0d134b65715f67363159de1a"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/boundaries.log",
+      "sha256": "29057b50daf99c744b2267e9712ed07de539d7ba33455f0fcbcdd66993c7eabd"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/browser-final.log",
+      "sha256": "03543b2dfd67005e1cb031db11972ce46859a3cd048a25725328881ba74cb570"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/browser-full.log",
+      "sha256": "fb1ec9bce1f8a7d50abaffa37e0841efa9debaacb2e7f53a1abb6236f4d28085"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/build.log",
+      "sha256": "48d3eb621c9c3ecc0f61f8312f88249ea95da31ca98a91cf90423a14e647e173"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/lint.log",
+      "sha256": "960f1eb37ac4d28430af9bef2c98f32333254854ffde619330f53d373ce0f632"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/typecheck.log",
+      "sha256": "6dbf4f2e988167ab6b801bfd6b94a829e8c7276e7504821cc0790a0c1ec993e6"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/unit.log",
+      "sha256": "250175309015c6f60e9e2e60a5a566090f1f2a77756d8d70f6fd9c9c6cc823d0"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/00-perpDexs.json",
+      "sha256": "70c5be62ad3d78e5f78d6d791ec46c645070f9e310ff38d64498f7239ddf358a"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/01-meta.json",
+      "sha256": "ad47fc5a2a31bb8cf6cca01a30e712ac7f381458d03b9228ee4b21964acd97c9"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/02-metaAndAssetCtxs.json",
+      "sha256": "b4007abce2b1f8485862ca49d3ac68b76f8f38301888dd686b3ab5c61639288d"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/03-perpDexLimits.json",
+      "sha256": "15d176edb70ff614c2ee71e083082943de8f50253331306cf5b320033ecac307"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/04-perpsAtOpenInterestCap.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/05-l2Book.json",
+      "sha256": "51e201a222177ce6883807cf16e3a67a0c9fa9d433e9b5ae3a6b27f71ab5bfee"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/06-l2Book.json",
+      "sha256": "55a48a3653eb8e6be98d35fdc27fbf9eb02f614a361e23234ce9bec80acc352d"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/07-l2Book.json",
+      "sha256": "7177f6860c522d89b9ff19361c86de968a7c15fc748e337c6b440e40256179fc"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/public/20261201T024618Z/manifest.json",
+      "sha256": "96315de6ee7565ddcc56f39124e969bacdc77bd2b70ab34069ffedd53dc79ef8"
+    },
+    {
+      "path": "output/playwright/s2-xyz-AMD-390.png",
+      "sha256": "10ec34736b4332a6ab8bf73ff086180c0956768481ddc9f8720d7c6a7ee9103a"
+    },
+    {
+      "path": "output/playwright/s2-xyz-NVDA-1440.png",
+      "sha256": "c5b51d0abb79d4eb4841bf757d5ce2ad64cd70554b2c2ea6f2fb7509c80cb776"
+    },
+    {
+      "path": "output/playwright/s2-xyz-TSLA-390.png",
+      "sha256": "4f3267a6a0c62561d8c19f293a9f03863bd4108e2f6d985434687571467834b2"
+    },
+    {
+      "path": "output/playwright/s2-xyz-funds-preview-mobile.png",
+      "sha256": "27cedf5cc8cf6d548c1e71dfe0ff86a266e5eded22626ac5b215808f574cbd23"
+    },
+    {
+      "path": "output/playwright/s2-xyz-margin-isolated.png",
+      "sha256": "77c288a5114cb8fb7e271428f0f39c090eb107c1e503b7ca7c387f3b3f0d4749"
+    },
+    {
+      "path": "output/playwright/s2-xyz-margin-zero-mobile.png",
+      "sha256": "509a415c2a7d8933640c4ce351a76c1c810b2db2ff3f46c168b1afe85e50dfd7"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-baseline-desktop.png",
+      "sha256": "1dd31c82450394150fb15662804aa26ffdb3f10d966a90f9b9d2100f6abdd3e3"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-baseline-mobile.png",
+      "sha256": "dbdb39c80636e64ec28ef42a08c3eab2213e8a2ccf920c29faf24fca393b9360"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-draft-1440.png",
+      "sha256": "105561cf8f7ce14f86f7904c3bf584037ec93abb7c5a431729f441dd486f0d1e"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-draft-390.png",
+      "sha256": "4cb9bca3a45350ef7a3da98ed7b8317aee7a678a97016ee1c382daabee78dbd5"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-recovery-1440.png",
+      "sha256": "dd7233c5e59e5ac7e92afe01e3fe813b23732acb6c4e850cb4cfefeac9d39563"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-recovery-390.png",
+      "sha256": "4781c5241701983de8528b64174b1dfda7c961e2355fa183eab9038322b32704"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-signing-1440.png",
+      "sha256": "af7173e2293b19c9d135ab273ebb4974dcc872df576cff73721b419906c1d68d"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-signing-390.png",
+      "sha256": "47b040a8eee39c8c6bab5cf43584b9fc0d2d003f739c569f6ff5af7cb7edb9df"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-signing-qr-390.png",
+      "sha256": "b3add12635ac5b3e1a1bbdbcc8c3f17650a5d0039c09e26d59246e53e47084dc"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-trade-1440.png",
+      "sha256": "5e454055a3d34b56d16b0cff28bac472e2d6ae5499a1e02dc6426d330bc4ccee"
+    },
+    {
+      "path": "output/playwright/s2-xyz-regression-trade-390.png",
+      "sha256": "9cfca5fd3c0e29c65a2f5ed7ec192615f85f31e5c1c0ba7e44be909ae31a5d35"
+    },
+    {
+      "path": "output/xyz-opening/check-public.ts",
+      "sha256": "c11c3b175d983f0e4720576c58c15909afe2958dd81655e5f536c1d55404795b"
+    },
+    {
+      "path": "packages/execution-domain/src/contracts.ts",
+      "sha256": "42abc3192865b06b5a9abb4205dbc81132e8aee32744868d97da8f2853e89af4"
+    },
+    {
+      "path": "packages/execution-domain/src/decimal.ts",
+      "sha256": "26a0b518f41b760137922ee9afd1806b0eb7fb5fc82e99bc74691e407ddac53a"
+    },
+    {
+      "path": "packages/execution-domain/src/draft.ts",
+      "sha256": "1a72693b3977d68b58246071010bcca791dda7ec2ca635655900b3159da33202"
+    },
+    {
+      "path": "packages/execution-domain/src/environment.ts",
+      "sha256": "8306df76b20964bc6a9b4e46a411e76b1497a89783d5d46d7cec7b37fed7532d"
+    },
+    {
+      "path": "packages/execution-domain/src/index.ts",
+      "sha256": "77555e288dbfeace2dced1822dd20164fb46127ae6319b9bcf39ecc584bed3e3"
+    },
+    {
+      "path": "packages/execution-domain/src/intent.ts",
+      "sha256": "54519b1062076682dbe4dfd109d637032d8b0631c7b5b982a0cb2345a842849e"
+    },
+    {
+      "path": "packages/execution-domain/src/preview-machine.ts",
+      "sha256": "ac266a018ac780cd154c3631bde6259561333e14d97fded8797d8b6ae048f6b5"
+    },
+    {
+      "path": "packages/execution-domain/src/recovery.ts",
+      "sha256": "27f37052e67df1d1e4a3853521d74fa701949168aaf2cfe48dc9f994cdd6005f"
+    },
+    {
+      "path": "packages/execution-domain/src/session.ts",
+      "sha256": "bf34be5679dd7900ac2378b0b5a1ea7e18f3dc6ed6fef11e69bdb80d7a3ae64b"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/http.ts",
+      "sha256": "97298846d88740d75463e91453cba72d260c86926243f98a3d279049e21467a4"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/index.ts",
+      "sha256": "9b9e250e0023e0fe2a438ec04dd9cdbf2be467e655921b3a7f1f1a19f61359de"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/journal.ts",
+      "sha256": "d14e7576f81b1dd80f4e7ecdaf968196d526892b89a89c3088f60b7ce9f4e65f"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/public.ts",
+      "sha256": "60803447a321050a8844dfa1eb740218466305421ac0fd3acbcebfb96954eb76"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/reader.ts",
+      "sha256": "43bd3d5a62b84e1144bc065b4385c9b41cd82c88626988866c3eb9eb0ce9f9e4"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/recovery-reader.ts",
+      "sha256": "c8f35e2ed7184590f49ce328d6a4602f5a3e48ee7f91eda4db94e0252bee2124"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/registry.ts",
+      "sha256": "27af8bdf3a21ad6f307c1edafe048b7c0727b74794f37fbb77137b4ebc68a417"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading-funds.ts",
+      "sha256": "93fb6ed4a85bc31f63d599826ae0ea172aed706eda1d1a765457f28af181bc46"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading-risk.ts",
+      "sha256": "1f471c9f3c93c24b420f04159fdcdb6d79e545ac6391dbefa6b1795c14dddf4a"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading.ts",
+      "sha256": "3e282fafc5c1d25772c3a790e9a59281337bb51d75ba1a57ecb9a3aa390a941f"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/binance-frame.ts",
+      "sha256": "de970ad3120acf5172f444d0083e04baf0d7927a4251992cc580cb8e61eab6df"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/binance-qr.ts",
+      "sha256": "8e11b1c10a13bc2e9926d72d498704470a82ee1d098b4d095a23ad043097cfc2"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/controller.ts",
+      "sha256": "dde8b6a2b67934c78c401a4320c75fdf40dd3f368b0426b4121d51e54bf62fdc"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/l1.ts",
+      "sha256": "1fd18d9702e6c0c4c563ccfaeb7e04ab9ad1ffeb2aad542b59247a1f0811484a"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/policy.ts",
+      "sha256": "e01d1141e20234e15cb2c63c45f44caa71d34c208b51b82fed8ec90c989cc013"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/session-agent.ts",
+      "sha256": "82162d8e016d1493171e55e2cc4473bca74db518ef16e606e8aad032eb2af439"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/signer.ts",
+      "sha256": "c6db2aea47fd939dc35c8fee7452a5cefbe2c8c01485c5a317a7b3f0fedbb6cd"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/typed-data.ts",
+      "sha256": "6bb6ce551571dda9bb8c6e27419482921a57a306b2ac58b752c41bfd085e38de"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/types.ts",
+      "sha256": "e53543c9f6acd6250fd8c568b59bd34cd699fd9c3a33d81e4e1026aba9952e2f"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/xyz-opening.ts",
+      "sha256": "6ccf722f101a411b96f719e86043303446d5e1006f4c19bd1a5cdec1ea4dde24"
+    },
+    {
+      "path": "tests/e2e-testnet/draft.spec.ts",
+      "sha256": "c6e04fdafb084f3dbe32faf797f4a178a250f43dba4b792dc2cd05c2df48a2bd"
+    },
+    {
+      "path": "tests/e2e-testnet/public.spec.ts",
+      "sha256": "e02135bc957f799a3eee2cf631056eccdd02158dd6e7ab99fd90510cd06e7afe"
+    },
+    {
+      "path": "tests/e2e-testnet/recovery.spec.ts",
+      "sha256": "38cc8341f69056e3756474fa4727e3807aea4e7ac75d904e14802d84b1c9776c"
+    },
+    {
+      "path": "tests/e2e-testnet/signing.spec.ts",
+      "sha256": "cb2dee1f118e63f6e5a9f83d678ade640033d94796159218caeb86244e8ac09a"
+    },
+    {
+      "path": "tests/e2e-testnet/trading-funds.spec.ts",
+      "sha256": "195061a509f68964346fb5d6dfb910506b8b55bf1dda85ca30ba758e94ee1184"
+    },
+    {
+      "path": "tests/e2e-testnet/trading-margin.spec.ts",
+      "sha256": "08774b4a319c99d787daab4f7e9181f19d7010edb28abe15504c77829f8edd58"
+    },
+    {
+      "path": "tests/e2e-testnet/trading-xyz.spec.ts",
+      "sha256": "62abb377f1d12123c55afb9887e83aef409f6eaa3d184379d595e315a2d4b2e7"
+    },
+    {
+      "path": "tests/e2e-testnet/trading.spec.ts",
+      "sha256": "5eda1e4ff6a14bf1078d86690a5bf1d62bead1e48bf31226a7f1fdb72aa1f068"
+    },
+    {
+      "path": "tests/helpers/trading.ts",
+      "sha256": "aba34021d9897fc60573f13bbfab0340f63bf75ad33efb3ab48b75a9f2e922dc"
+    },
+    {
+      "path": "tests/unit/s2-xyz-opening.test.ts",
+      "sha256": "7aa51ab9aafb5a2cf115caafb693b2e625ae9782e2cff429edbd6c2d4eebc35c"
+    },
+    {
+      "path": "docs/qa/s2/xyz-opening/logs/format.log",
+      "sha256": "1d66faad74f5e8709353f7288592866bd3a9095da1174a916e7aa632949971e2"
+    }
+  ]
+}

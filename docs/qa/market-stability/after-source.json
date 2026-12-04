@@ -1,0 +1,454 @@
+{
+  "buildId": "8SdvjMwyjAQE0uxh2p03T",
+  "sourceHash": "e2068cbe2add587f373e5535514ff140c2c9200e75370f20b8351aa72a626802",
+  "files": [
+    {
+      "path": "apps/mainnet-web/app/icon.svg",
+      "sha256": "5cda66f6cf50d357c256f99523a3f2650cc25c7b62036600b8f7cbe3de7d1b16"
+    },
+    {
+      "path": "apps/mainnet-web/app/layout.tsx",
+      "sha256": "4f2b950db630daa373c740888b57341a20bb18e11e773c09192989f46976c515"
+    },
+    {
+      "path": "apps/mainnet-web/app/page.tsx",
+      "sha256": "59e4951784f407f090aa2065f5f8aaa04cd032f8f6e583ff36e44bdea92c0032"
+    },
+    {
+      "path": "apps/mainnet-web/app/style.css",
+      "sha256": "926461308fcfe5c0191d942bbe8ab8fee78ea5a7850aca14709cec7531024640"
+    },
+    {
+      "path": "apps/mainnet-web/app/trade/page.tsx",
+      "sha256": "8df59f22ee5d3ac317585570203d9e3320d23eba2758d3cb49254b5103f5734b"
+    },
+    {
+      "path": "apps/mainnet-web/app/wallet/binance/page.tsx",
+      "sha256": "16d8d1d22b1aa42d569987535267e7020a79627659f76749ddf6f78edb303e14"
+    },
+    {
+      "path": "apps/mainnet-web/next.config.ts",
+      "sha256": "f372886fc293179b49a37d26cfb167d1fe3fffa4588daec820e33c0fd3b02366"
+    },
+    {
+      "path": "apps/mainnet-web/package.json",
+      "sha256": "a6ef8cefb473dc9e255d25f902065d9be133019bc9fcf56f0482c334040857a0"
+    },
+    {
+      "path": "apps/mainnet-web/public/wallets/binance.svg",
+      "sha256": "22c2ad7d990bfd8a978a08c71fa0bc8bc354535d722890baf5d094fa8a9d7c66"
+    },
+    {
+      "path": "apps/mainnet-web/public/wallets/metamask.svg",
+      "sha256": "1489898add91119438809430cb5e39293e6a9bd2b273f7f24563de1f2f33918b"
+    },
+    {
+      "path": "apps/mainnet-web/tsconfig.json",
+      "sha256": "3c9f7b0a85dddc0adcb7635d133ffb4a48aed960fd3625bb5b959f1c6d916755"
+    },
+    {
+      "path": "package.json",
+      "sha256": "97fb8ceeb791f6e3a2c365459fb646c5608cef66def45db4bf8ad7c8d3f3ea37"
+    },
+    {
+      "path": "packages/domain/package.json",
+      "sha256": "790f8aaf1c86d852a65438b89a2497dde69ba433971108ffa12a1d0ed9e1a180"
+    },
+    {
+      "path": "packages/domain/src/estimates.ts",
+      "sha256": "d86cc38991e7165262112de35274b6bc29bc95b2e9776a1f98daea57b6da2dc3"
+    },
+    {
+      "path": "packages/domain/src/index.ts",
+      "sha256": "279bcbb01fbc7dd95a69b36d4f960c7d3559302777329d9ea7fa21caa294e9c4"
+    },
+    {
+      "path": "packages/domain/src/markets.ts",
+      "sha256": "1bc08ab471bf2a564a21d908796c9f850243eb4b712e347d10fe51cb8a55ee32"
+    },
+    {
+      "path": "packages/domain/src/quotes.ts",
+      "sha256": "371b6d2636d513ce0bd697b2e8c3e42b8aab5b7c5b99dd19d9a9dab2a3417edf"
+    },
+    {
+      "path": "packages/execution-client/package.json",
+      "sha256": "99b302f9728f31d0afe44e924db66f8493e3a7d27684fac6966adde6146b1faa"
+    },
+    {
+      "path": "packages/execution-client/src/display-budget.ts",
+      "sha256": "573e39d7c9523985d99ab8b6d9db6fc50467ebb789ff0f6186452eb47a617085"
+    },
+    {
+      "path": "packages/execution-client/src/exchange-socket.ts",
+      "sha256": "2cd782ad14e877fb4e1187bafe326d184d9becd72d283bc43d636a8a688ef50a"
+    },
+    {
+      "path": "packages/execution-client/src/execution-queue.ts",
+      "sha256": "275c6e7ab5d593c93311993019fac923ed732d11dde76ebf3387c3669bbaf02f"
+    },
+    {
+      "path": "packages/execution-client/src/execution-stream.ts",
+      "sha256": "35cdd1962c0d155f9a3abcde8f88131464e8b299f2b14d0390c3d25f9464550d"
+    },
+    {
+      "path": "packages/execution-client/src/execution-work.ts",
+      "sha256": "cd867c363c38d3d9e24328fab25864f1184149638b488c13f8522cde727b3054"
+    },
+    {
+      "path": "packages/execution-client/src/http.ts",
+      "sha256": "6e89a7f63dd409d67922b6704c42ea10a03e9b11dc1f0357b8daa11be570aca3"
+    },
+    {
+      "path": "packages/execution-client/src/index.ts",
+      "sha256": "832247d3635a3de2d0d2ef1139dfcd3fbfc906f76593ecbad9bf6a40f0ac3ac0"
+    },
+    {
+      "path": "packages/execution-client/src/indexed-journal.ts",
+      "sha256": "01ecd16ebfa063a2ca23b17af3de3fda927849b6e303eb8a1b22637de544a076"
+    },
+    {
+      "path": "packages/execution-client/src/journal.ts",
+      "sha256": "f5f6afecaf8476064d75fccd0dbf1372f278b16a8031e0d91ce6c48252b2b388"
+    },
+    {
+      "path": "packages/execution-client/src/market-display.ts",
+      "sha256": "602f96195e16dea9b8e55b441a662a97c138a81385da0644670f129292cf0429"
+    },
+    {
+      "path": "packages/execution-client/src/market-stream.ts",
+      "sha256": "acbbcd8bb7432622d6916e83d2b75e186bce2b93c81d279a836b57b2e2c3f329"
+    },
+    {
+      "path": "packages/execution-client/src/order-history.ts",
+      "sha256": "5ce7123410b474b8e6b84f214350b9f09bb2cbf5928fa78f9567a71bcea56657"
+    },
+    {
+      "path": "packages/execution-client/src/public.ts",
+      "sha256": "60803447a321050a8844dfa1eb740218466305421ac0fd3acbcebfb96954eb76"
+    },
+    {
+      "path": "packages/execution-client/src/rate-budget.ts",
+      "sha256": "b6e5166c1436cf94f7ec6badb4aa44fe9d55dbd4cad921eb898839bd008386f7"
+    },
+    {
+      "path": "packages/execution-client/src/read-batch.ts",
+      "sha256": "4b63c37b2898c099b718b923a2dd3bfa590492863d764e081831780f6bc01ab9"
+    },
+    {
+      "path": "packages/execution-client/src/reader.ts",
+      "sha256": "fc50dd9d972e2bb0f177d8292fceabc8f2e355389a9eeeda62628ab335f8c77c"
+    },
+    {
+      "path": "packages/execution-client/src/recent-fills.ts",
+      "sha256": "893d142fb50506c6029bbeefe6b1ffbc23eb2c63a2b7dc12c0c897e704c62197"
+    },
+    {
+      "path": "packages/execution-client/src/recovery-reader.ts",
+      "sha256": "38c836240582610c88af7f366f78fa96997d7ea0e4b0f6093f361ab52a8b9786"
+    },
+    {
+      "path": "packages/execution-client/src/registry.ts",
+      "sha256": "ff5ca4c6bb1a378424c96d31eb4d06c1f14b3c96b9b2526ff0ac0d9d27851594"
+    },
+    {
+      "path": "packages/execution-client/src/socket-budget.ts",
+      "sha256": "23f04dc7c2388ce7938a1d5becfbad6f058cac304858722aefba44a8cf3ad4fc"
+    },
+    {
+      "path": "packages/execution-client/src/trading-funds.ts",
+      "sha256": "93fb6ed4a85bc31f63d599826ae0ea172aed706eda1d1a765457f28af181bc46"
+    },
+    {
+      "path": "packages/execution-client/src/trading-risk.ts",
+      "sha256": "ac3e9358b160122b4a4ff871ff4170cd7eaaf1705c5b5eafa1dbd9260fef2b6f"
+    },
+    {
+      "path": "packages/execution-client/src/trading.ts",
+      "sha256": "8776381120d191241483e07c499e7a572cc63b296e7f448e1dae413282e9fc3f"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/binance-frame.ts",
+      "sha256": "de970ad3120acf5172f444d0083e04baf0d7927a4251992cc580cb8e61eab6df"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/binance-qr.ts",
+      "sha256": "fed29188c5f6de0e283f02d08e424f5f81f7ec9433b7deed960d11f15aee38f9"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/controller.ts",
+      "sha256": "1399d7f8cad6a2c9d0577660378b58de42090c01cf9bb1194b60500add68e07c"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/l1.ts",
+      "sha256": "7ca6e46ccbdd483ae237e6be54af71c8dac806efbd50c390e3c835eb907118c2"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/policy.ts",
+      "sha256": "6af4564367ad28a3bc9a67a1e07d41a9879542f4eef7200b138e7d36071e34cd"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/session-agent.ts",
+      "sha256": "88d10a38b2f6d6bccd5d45b599557d1d3122e0df856c357ae8acd7e77e20aa5a"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/signer.ts",
+      "sha256": "523446a74dc4ede8787f5dfa3cccc782f01134279c61c16ea510dc872821ac76"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/typed-data.ts",
+      "sha256": "2ad8bb78b50aa0cd50cd6f022c0a26436c4b7b8bbbea810d574468fc72a11b4e"
+    },
+    {
+      "path": "packages/execution-client/src/wallet/types.ts",
+      "sha256": "e53543c9f6acd6250fd8c568b59bd34cd699fd9c3a33d81e4e1026aba9952e2f"
+    },
+    {
+      "path": "packages/execution-client/src/xyz-opening.ts",
+      "sha256": "980ffea0adf93aa2b0136681da7b3ffc80d71c43bf0e305e6d8994b97d0c187e"
+    },
+    {
+      "path": "packages/execution-domain/package.json",
+      "sha256": "405fbe0cf0a26bf181d9344c71c970a43e4c7b00154d51d6abd04a304534b7cf"
+    },
+    {
+      "path": "packages/execution-domain/src/access.ts",
+      "sha256": "fd07c196a6fe2a94da6217a38c88247418f4d4269dd1eb9697c4d4a523e77f9b"
+    },
+    {
+      "path": "packages/execution-domain/src/contracts.ts",
+      "sha256": "644f31fd1e515531bb3667f9568419ec3218d4a822d5d38667dcc08ce91445f3"
+    },
+    {
+      "path": "packages/execution-domain/src/decimal.ts",
+      "sha256": "510173b475c509446bd81bff798fd4223a1fc72efafbb369475dd98d614b9cfc"
+    },
+    {
+      "path": "packages/execution-domain/src/draft.ts",
+      "sha256": "ca7cc62fc15b8b355099bb58bca475d5641b2a8f1bba0478aced4d72799c3fbd"
+    },
+    {
+      "path": "packages/execution-domain/src/environment.ts",
+      "sha256": "800eb1ea4967ebe0a43ce2a3cd9f40b3c282dbdd0b5f5061e26332726a4b18c7"
+    },
+    {
+      "path": "packages/execution-domain/src/index.ts",
+      "sha256": "e003545f54d22fe12d6241bf5cc174a8df701f38832283d0c3c056f92b788c45"
+    },
+    {
+      "path": "packages/execution-domain/src/intent.ts",
+      "sha256": "a61c1f359e65e58c22ac1478195cbb8dc6ecac0b9935f74750e84b2af3741e17"
+    },
+    {
+      "path": "packages/execution-domain/src/preview-machine.ts",
+      "sha256": "ac266a018ac780cd154c3631bde6259561333e14d97fded8797d8b6ae048f6b5"
+    },
+    {
+      "path": "packages/execution-domain/src/recovery.ts",
+      "sha256": "27f37052e67df1d1e4a3853521d74fa701949168aaf2cfe48dc9f994cdd6005f"
+    },
+    {
+      "path": "packages/execution-domain/src/reduction.ts",
+      "sha256": "9dde0245376f45fac4f8e096be5d21c23a0b4f00cfdf3b49a5a4e6edbc1505a0"
+    },
+    {
+      "path": "packages/execution-domain/src/session.ts",
+      "sha256": "25ba7263d8925cf805006b185ebf50af39c7b69509756abfb43961d4df35f75f"
+    },
+    {
+      "path": "packages/execution-profile/package.json",
+      "sha256": "bca1327cfba3117a6ddad707a84234e13d15abe8cd48121ae243557e775397d3"
+    },
+    {
+      "path": "packages/execution-profile/src/mainnet-release.ts",
+      "sha256": "49b4d8e059f52ba72ecef35e12592092b5d1041b5a23a130a3bf51c3191294a1"
+    },
+    {
+      "path": "packages/execution-profile/src/mainnet.ts",
+      "sha256": "ad51d1998d00756d4f8fb216ec4c0c0af17fbc8818135693a739dc87ffed1ccf"
+    },
+    {
+      "path": "packages/execution-profile/src/testnet.ts",
+      "sha256": "2ca439853b1760ba2349ad208f0513d2c17b701e88c0d7ec9794ae2cd2250842"
+    },
+    {
+      "path": "packages/execution-profile/src/types.ts",
+      "sha256": "9da7794689b613c481562eb818d378552bb4a6fc57d5af8753e93817e5a5957a"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/package.json",
+      "sha256": "23e40c38e59953e52b2ce75d048389bde4460c6f368c5c5ae0412a971f781434"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/protocol.ts",
+      "sha256": "d9d12093ae6a9928bbe5d36759bc1c3685e72cb5ec7127d7aa34cfd3746ee663"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/reader.ts",
+      "sha256": "3d963b7eb47d4fcef2d133117c43214ab93e122136216f46f1aec4f5b26429e6"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/schema.ts",
+      "sha256": "204c910c63e3fdce1cfbf9acbd227c1441339912a82ef7da402a59b4c75c3f1e"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/session.ts",
+      "sha256": "fe240b5a3ba18ed4135367403d12ba3a84fe77fcb0632d330868d866e34d4ec8"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/funding.ts",
+      "sha256": "85f5c9e0d0a0e6c1af9d906014c4b2dd5a840f065722f9c392339e153c14983a"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/http.ts",
+      "sha256": "63b20203669ad54d6e307f852cc9840982a9235cf0de95f4fe72a72b243c9a96"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/index.ts",
+      "sha256": "e30b87e4ad713d964b7430d0f53464d37e7c439a91cad29bbffa223f6dbd8e05"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/markets/registry.ts",
+      "sha256": "979d5608bf9cb9113e05fee084623b7ae97551e202ae9ac7be914fc11b9bbdc4"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/policy.ts",
+      "sha256": "aa9d989fd28ea4642596f7e72fa955d5a8deb934c90ec0c1a23eebe8f3433066"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/public-reader.ts",
+      "sha256": "39f778f54f5090ceb6d3746779816721de37f7c418caf3a40fff6b0afb6f0e87"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/backoff.ts",
+      "sha256": "0b1fe5dd46a406738ecd42608142f59206012a2e360c3c1fa838bc1890de31e7"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/protocol.ts",
+      "sha256": "c373654e975a5cda33f8a981011911b543a1359bb706a48ae34316d256459d52"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/scheduler.ts",
+      "sha256": "1d70bb2955d6d618d91879d43cea687a4e440990b6bf0988e0e2e534759fd185"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/session.ts",
+      "sha256": "d62c11f63027d87c540d5ddb70767aec81f9b2f4a78eefb673684b2d9c9165b8"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/socket.ts",
+      "sha256": "10291b94aaf2b39f75ac491c68fadd8e4d7b6427ad0548bcd7d35f99e64476d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/state.ts",
+      "sha256": "efc4d7bbb1173f284e88dcec15f3fdd98c0be9320b589c9fe13727f7069bb6fd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/read-scheduler.ts",
+      "sha256": "5e1ab9c688f1b37c2ad611f676d3d9a85e2cca93d5f9caaf5a1dd4a80032660d"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/s1-reader.ts",
+      "sha256": "b9baed56394aae6d45dce851dd572c6414357355e8ce67e2b308d6b32f2fadec"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/schemas/public.ts",
+      "sha256": "e3ffa04bb4df7e33b6c1c004692bc5ef36847a1f2a7eb268aabc4f6af29346d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/terminal.ts",
+      "sha256": "e8ccda1e490e3fd35439a04a1b29c882d3134b333af18da87cdd64c703103192"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/binance-frame.ts",
+      "sha256": "31cb0e042c58bb24a4b1e2a052fa0b615749ae1885953f4c1032161c3331d9bd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/binance-qr.ts",
+      "sha256": "58c96ca4ac483a53de66193d02e582adcca2f64113e561104ddca26618a91475"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/controller.ts",
+      "sha256": "50cb65a15943152fd81baa9fbb6dc4d7a2a1259e6b97fc8e322552bb3d3c9e16"
+    },
+    {
+      "path": "packages/trading-ui/package.json",
+      "sha256": "26ded5e85ff1cb5d1504588db71160d2490e9adc54da18642df4e2f5e010a3ef"
+    },
+    {
+      "path": "packages/trading-ui/src/copy.ts",
+      "sha256": "efe1fba2b046e548003d440502ae222363531928b5367d412380c1a55259e1b4"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal.css",
+      "sha256": "2e8945c1fb645b5242d5f924c6ae51fca4c8185aac1c41058b4e5bbafe87b247"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/batch-ticket.tsx",
+      "sha256": "57a3fc941913cedfae2f26b76b420dba2fc3cecb7fb41a8838d9e70b5de56358"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/chart.tsx",
+      "sha256": "a07d218826d218eeeeb9e00de5ca245515f1ac415fc93f38896eb49b3b3094b0"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/depth-panel.tsx",
+      "sha256": "3309364cf7f77fa1000d510a50bb609c8d8dbcab40df43855be814c6c1c86968"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/diagnostics.ts",
+      "sha256": "dfd338849711b74d7841585a80e9acb099db9c8e879bb6328c63565d9417ba2e"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/local-archive.tsx",
+      "sha256": "ea7f80d21165b415b1cdb8c7261b8b2f48416de83efc35a899c157bb94f91c3a"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/market-selector.tsx",
+      "sha256": "182413059196d37bb91c65e1639e8ecbae056ec5e7582479dcd50063caf0ca5c"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/operation-feedback.ts",
+      "sha256": "761c36c39741025a3f384cdb376d9be490b764ecd1d47297bcefe12a0fed8ca6"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/order-history.tsx",
+      "sha256": "95030153d048f2016b4ae67cd64a514fd53776d7cd289846e3d96dc5f094f25e"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/position-panel.tsx",
+      "sha256": "7015ebcad50612e0e33f19b5f928b5a7eedcff73c76970c8101831cf8a487286"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/sound.ts",
+      "sha256": "8e9277752beb0981bff69e5e6004a46f158bbe141cd239661e6f817341f04b28"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/timing.ts",
+      "sha256": "fdf07006829c2c007c808c1da429da21bad3b14ac8538c0fe270a1b1ed379933"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/trade-history.tsx",
+      "sha256": "616e77a46d00a4b77b23ab9bac869640cfb799b87f4f3adf84e675da352f6da0"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/use-market.ts",
+      "sha256": "e790388b55016623e7e7b8abf9d835eb267b77721ef0fdff6428e4d990452533"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/wallet-panel.css",
+      "sha256": "57ba8af886d836c733dc416d23f26b7ae81bc602fbfc8c0043383885309e244b"
+    },
+    {
+      "path": "packages/trading-ui/src/terminal/wallet-panel.tsx",
+      "sha256": "98924b01c982f00c3d95d3aabc621175c52f9c3436ee7f3030d7add6333deddc"
+    },
+    {
+      "path": "packages/trading-ui/src/trade-page.tsx",
+      "sha256": "55d0e5feb2150fdb14fe6c861a816ab77a23206f7d095ca0ab3b27c97f026e4c"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "a1f7b007c9cedad29cbabec5b2a1e5c14887182f631424182ebe4387698c1e5a"
+    }
+  ]
+}

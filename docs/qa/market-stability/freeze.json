@@ -1,0 +1,11 @@
+{
+  "started": 1796272282460,
+  "before": "行情：LIVE",
+  "resumedAt": 1796272302463,
+  "freshBook": {
+    "receivedAt": 1796272307408,
+    "sourceTime": 1796272307223
+  },
+  "verifiedAt": 1796272307412,
+  "after": "行情：LIVE"
+}

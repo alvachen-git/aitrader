@@ -1,0 +1,12 @@
+{
+  "kind": "synthetic",
+  "purpose": "Mode mapping examples only; no real account acceptance evidence.",
+  "cases": [
+    { "raw": "disabled", "expected": "standard" },
+    { "raw": "unifiedAccount", "expected": "unified" },
+    { "raw": "portfolioMargin", "expected": "portfolio_margin" },
+    { "raw": "dexAbstraction", "expected": "legacy" },
+    { "raw": "default", "expected": "unknown" },
+    { "raw": "future_mode", "expected": "unknown" }
+  ]
+}

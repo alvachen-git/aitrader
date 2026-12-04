@@ -1,0 +1,56 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/sustained-orders.spec.ts
+[WebServer] (node:79943) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:79947) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 1 worker
+
+(node:80003) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:13:1 › continuous orders after reconnect retain real budgets and existing order history (31.4s)
+(node:80330) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  2 [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:87:1 › rapid reviews reuse facts but confirmation rereads changed funds before sending (997ms)
+  ✓  3 [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:112:1 › two tabs share real limits while the hidden account stops duplicate polling (33.6s)
+
+
+  1) [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:13:1 › continuous orders after reconnect retain real budgets and existing order history 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('execution-order').filter({ hasText: '掛單中' })
+    Expected: 5
+    Received: 4
+    Timeout:  4000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('execution-order').filter({ hasText: '掛單中' }) with timeout 4000ms
+      - waiting for getByTestId('execution-order').filter({ hasText: '掛單中' })
+        12 × locator resolved to 4 elements
+           - unexpected value "4"
+
+
+      39 |       const submitAt = Date.now();
+      40 |       await page.getByRole('button', { name: '確認送出測試網訂單', exact: true }).click();
+    > 41 |       await expect(page.getByTestId('execution-order').filter({ hasText: '掛單中' })).toHaveCount(
+         |                                                                                    ^
+      42 |         i + 1,
+      43 |         { timeout: 4000 },
+      44 |       );
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/sustained-orders.spec.ts:41:84
+
+    Error Context: test-results/testnet/sustained-orders-continuou-21aa1--and-existing-order-history-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/sustained-orders-continuou-21aa1--and-existing-order-history-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/sustained-orders-continuou-21aa1--and-existing-order-history-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:13:1 › continuous orders after reconnect retain real budgets and existing order history 
+  2 passed (1.2m)
+[ELIFECYCLE] Command failed with exit code 1.

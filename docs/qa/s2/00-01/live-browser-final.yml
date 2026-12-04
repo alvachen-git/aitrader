@@ -1,0 +1,25 @@
+- generic [active] [ref=f1e1]:
+  - main [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - strong [ref=f1e4]: StockPerp.
+      - generic [ref=f1e5]: Testnet · 只讀
+    - generic [ref=f1e6]:
+      - paragraph [ref=f1e7]: S2 / 測試網環境核對
+      - heading "交易測試，從資料開始。" [level=1] [ref=f1e8]
+      - paragraph [ref=f1e9]: 獨立測試網的公開市場與委託簿快照。簽名、下單、撤單和減倉將在後續工作包開放。
+      - paragraph [ref=f1e10]: 資料來源：api.hyperliquid-testnet.xyz · 本頁不連接錢包
+    - generic [ref=f1e11]:
+      - generic [ref=f1e12]
+      - button "重新核對市場" [ref=f1e14] [cursor=pointer]
+    - generic [ref=f1e18]:
+      - generic [ref=f1e19]
+      - generic [ref=f1e22]
+      - paragraph [ref=f1e35]
+      - group [ref=f1e37]
+    - generic [ref=f1e39]:
+      - generic [ref=f1e40]
+      - paragraph [ref=f1e43]: 手動更新；30 秒後標示陳舊。單邊或空盤不補造價格。
+      - paragraph [ref=f1e44]: 已取得快照 · 接收 下午6:52:52 · 來源 下午6:52:51
+      - generic [ref=f1e45]
+    - generic [ref=f1e16]: 測試網市場存在或有報價，不代表已完成交易驗證。原有主網只讀入口仍獨立運行於 3000 端口。
+  - alert [ref=f1e17]

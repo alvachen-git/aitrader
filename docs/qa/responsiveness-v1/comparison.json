@@ -1,0 +1,61 @@
+{
+  "synthetic": true,
+  "per_request_delay_ms": 200,
+  "samples_per_market": 3,
+  "metrics": {
+    "BTC": {
+      "submitPreflightMs": {
+        "before_median_ms": 695,
+        "after_median_ms": 463,
+        "improvement_percent": 33.4
+      },
+      "submitReceiptMs": {
+        "before_median_ms": 901,
+        "after_median_ms": 673,
+        "improvement_percent": 25.3
+      },
+      "cancelPreflightMs": {
+        "before_median_ms": 676,
+        "after_median_ms": 296,
+        "improvement_percent": 56.2
+      },
+      "cancelReceiptMs": {
+        "before_median_ms": 887,
+        "after_median_ms": 508,
+        "improvement_percent": 42.7
+      },
+      "cancelVisibleMs": {
+        "before_median_ms": 2833,
+        "after_median_ms": 825,
+        "improvement_percent": 70.9
+      }
+    },
+    "xyz:NVDA": {
+      "submitPreflightMs": {
+        "before_median_ms": 913,
+        "after_median_ms": 474,
+        "improvement_percent": 48.1
+      },
+      "submitReceiptMs": {
+        "before_median_ms": 1122,
+        "after_median_ms": 687,
+        "improvement_percent": 38.8
+      },
+      "cancelPreflightMs": {
+        "before_median_ms": 690,
+        "after_median_ms": 291,
+        "improvement_percent": 57.8
+      },
+      "cancelReceiptMs": {
+        "before_median_ms": 901,
+        "after_median_ms": 495,
+        "improvement_percent": 45.1
+      },
+      "cancelVisibleMs": {
+        "before_median_ms": 4864,
+        "after_median_ms": 824,
+        "improvement_percent": 83.1
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "documented-zero-address-probe",
+  "network": "mainnet",
+  "startedAtUtc": "2026-11-29T12:41:38.586Z",
+  "completedAtUtc": "2026-11-29T12:41:58.607Z",
+  "address": "0x0000000000000000000000000000000000000000",
+  "endpoints": [
+    "https://api.hyperliquid.xyz/info",
+    "wss://api.hyperliquid.xyz/ws"
+  ],
+  "file": "events.ndjson",
+  "bytes": 73875,
+  "sha256": "e6941bcd01945edcdce9a6c176013417e4e7f6ea5ccd9a21677e0a48577aa279",
+  "scope": "Empty-address shape probe only; not a real wallet, Standard or Unified account acceptance.",
+  "result": "OBSERVED"
+}

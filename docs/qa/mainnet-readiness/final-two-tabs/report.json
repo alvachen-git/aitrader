@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 4,
+  "buildId": "cwK5vNjGOqrM2VaG68Vc5",
+  "sourceHash": "2f08c1226cf97a81a3947919791401e137c2b51df9e2bcfa9a7ae0a3cef40fd2",
+  "network": "mainnet",
+  "scenario": "two-tabs",
+  "startedAt": "2026-12-03T12:54:05.399Z",
+  "requestedSeconds": 1800,
+  "observedSeconds": 1803.011,
+  "runStatus": "COMPLETE",
+  "qualityStatus": "PASS",
+  "qualityFailures": [],
+  "scope": "Public mainnet/testnet market only; no wallet, account, order, physical phone or operating-system sleep acceptance",
+  "marketQuality": [
+    {
+      "page": 1,
+      "coin": "BTC",
+      "durationMs": 1804120,
+      "initialLiveMs": 857,
+      "eligibleMs": 1803263,
+      "hiddenMs": 0,
+      "liveMs": 1803263,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 2,
+      "coin": "BTC",
+      "durationMs": 900256,
+      "initialLiveMs": 619,
+      "eligibleMs": 899637,
+      "hiddenMs": 0,
+      "liveMs": 899637,
+      "liveRatio": 1,
+      "longestGapMs": 0,
+      "gapCount": 0,
+      "pass": true
+    },
+    {
+      "page": 2,
+      "coin": "xyz:NVDA",
+      "durationMs": 900165,
+      "initialLiveMs": 1196,
+      "eligibleMs": 898969,
+      "hiddenMs": 0,
+      "liveMs": 898008,
+      "liveRatio": 0.9989309976206076,
+      "longestGapMs": 961,
+      "gapCount": 1,
+      "pass": true
+    }
+  ],
+  "coverage": [
+    {
+      "page": 1,
+      "samples": 1801,
+      "maxGapMs": 1113,
+      "pass": true
+    },
+    {
+      "page": 2,
+      "samples": 1790,
+      "maxGapMs": 1113,
+      "pass": true
+    }
+  ],
+  "memory": [
+    {
+      "page": 1,
+      "coin": "BTC",
+      "first": 8276768,
+      "last": 10168672,
+      "allowance": 33554432,
+      "checkpoints": 2,
+      "pass": true
+    },
+    {
+      "page": 2,
+      "coin": "BTC",
+      "first": 8094208,
+      "last": 10036160,
+      "allowance": 33554432,
+      "checkpoints": 2,
+      "pass": true
+    },
+    {
+      "page": 2,
+      "coin": "xyz:NVDA",
+      "first": 9995292,
+      "last": 10506392,
+      "allowance": 33554432,
+      "checkpoints": 2,
+      "pass": true
+    }
+  ],
+  "requests": {
+    "started": 1167,
+    "outcomes": {
+      "completed": 1166,
+      "cancelled": 1
+    },
+    "overdue": 0,
+    "statuses": {
+      "200": 1166
+    }
+  },
+  "unexpectedReads": [],
+  "maxTotalSockets": 2,
+  "closedTabProof": {
+    "pageClosed": true,
+    "targetDestroyed": true,
+    "at": 1796304247383
+  },
+  "pages": [
+    {
+      "id": 1,
+      "maxSockets": 1,
+      "maxReadsPerDocumentMinute": 22,
+      "maxReadsPerMinuteAcrossReload": 22,
+      "documents": 1,
+      "closed": false
+    },
+    {
+      "id": 2,
+      "maxSockets": 1,
+      "maxReadsPerDocumentMinute": 23,
+      "maxReadsPerMinuteAcrossReload": 23,
+      "documents": 1,
+      "closed": true
+    }
+  ],
+  "channels": {
+    "subscriptionResponse": 12,
+    "activeAssetCtx": 3503,
+    "l2Book": 295,
+    "trades": 19253,
+    "candle": 6675
+  },
+  "render": {
+    "acceptanceScope": "visible steady run; P95 <= 150 ms",
+    "count": 19883,
+    "p50Ms": 67.19999980926514,
+    "p95Ms": 85.59999990463257,
+    "maxMs": 128.2000002861023
+  },
+  "recoveries": [
+    {
+      "kind": "after-second-tab-close",
+      "resumedAt": 1796304247384,
+      "freshBookAt": 1796304249810,
+      "recoveredAt": 1796304249922,
+      "pass": true
+    }
+  ],
+  "totalSamples": 3591
+}

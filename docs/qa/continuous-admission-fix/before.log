@@ -1,0 +1,49 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/continuous-admission.spec.ts
+[WebServer] (node:9071) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:9075) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:9081) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:6:1 › three paced orders and a cancellation stay usable with real read budgets (20.9s)
+
+
+  1) [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:6:1 › three paced orders and a cancellation stay usable with real read budgets 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('trade-preview')
+    Expected: visible
+    Timeout: 4000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('trade-preview') with timeout 4000ms
+      - waiting for getByTestId('trade-preview')
+
+
+      22 |     await page.getByLabel('Size', { exact: true }).fill('0.0002');
+      23 |     await page.getByRole('button', { name: '核對並預覽', exact: true }).click();
+    > 24 |     await expect(page.getByTestId('trade-preview')).toBeVisible({ timeout: 4000 });
+         |                                                     ^
+      25 |     await page.getByRole('button', { name: '確認送出測試網訂單', exact: true }).click();
+      26 |     await expect(page.getByTestId('execution-order').filter({ hasText: price })).toContainText('掛單中', { timeout: 4000 });
+      27 |   }
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/continuous-admission.spec.ts:24:53
+
+    Error Context: test-results/testnet/continuous-admission-three-7ca6f-able-with-real-read-budgets-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/continuous-admission-three-7ca6f-able-with-real-read-budgets-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/continuous-admission-three-7ca6f-able-with-real-read-budgets-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [testnet-chromium] › tests/e2e-testnet/continuous-admission.spec.ts:6:1 › three paced orders and a cancellation stay usable with real read budgets 
+[ELIFECYCLE] Command failed with exit code 1.

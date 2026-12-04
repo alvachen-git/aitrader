@@ -1,0 +1,15 @@
+{
+  "name": "@stockperp/hyperliquid-adapter",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@binance/w3w-ethereum-provider": "1.1.13",
+    "@nktkas/hyperliquid": "0.33.3",
+    "@stockperp/domain": "workspace:*",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "XYZ-user-resting-order-acceptance",
+  "recordedAtUtc": "2026-12-01T03:14:12.102390+00:00",
+  "parentEvidence": {
+    "path": "docs/qa/s2/xyz-opening/delivery.json",
+    "sha256": "4d74ad1d5ba3e2977825095b447f2750176c4e5ced4e471157dc25ef27ff2b4e"
+  },
+  "observed": "NVDA orderStatus open; all six screenshot identity/parameter checks match",
+  "realXYZFilled": "NOT_VERIFIED",
+  "realXYZCanceled": "NOT_VERIFIED",
+  "realXYZReduced": "NOT_VERIFIED",
+  "assistantInfoReads": 1,
+  "assistantWalletRequests": 0,
+  "assistantExchangeWrites": 0,
+  "productionTests": "Not rerun: documentation and acceptance evidence only",
+  "priorCodeTestsAndEvidence": {
+    "checked": 77,
+    "mismatches": []
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "703d05b9be201df2f477140d6788c5dd446e8343b1762e192c2de73795b5828d"
+    },
+    {
+      "path": "StockPerp_S2_Testnet_Development_Plan.md",
+      "sha256": "8d577be2b2d4a5df61b109eb90534e47b3a21168764508414aa88f4fa6f57b1b"
+    },
+    {
+      "path": "docs/S2_TRADING.md",
+      "sha256": "bb5d9819d0cdafc90b8ba97ff91cf92ce5cc0377b58b8a7f26e14f94736fcf9c"
+    },
+    {
+      "path": "docs/qa/s2/xyz-user-acceptance/USER_ACCEPTANCE.md",
+      "sha256": "f6ea7689736510b667356454f9f462ed90259a098a04c1acd7ffcae095b6a653"
+    },
+    {
+      "path": "docs/qa/s2/xyz-user-acceptance/order-status-redacted.json",
+      "sha256": "00b0d1d2faf6d2a015c7b167044dfe636c4eaa647b4c274bf0ca375eec364c08"
+    }
+  ]
+}

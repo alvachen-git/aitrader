@@ -1,0 +1,55 @@
+[WebServer] (node:10284) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:10288) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:10320) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:10324) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:10357) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:4:1 › reopening the picker and rotating four markets preserves baseline request capacity (5.7s)
+
+
+  1) [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:4:1 › reopening the picker and rotating four markets preserves baseline request capacity 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('market-live')
+    Expected: "live"
+    Received: "connecting"
+    Timeout:  3000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('market-live') with timeout 3000ms
+      - waiting for getByTestId('market-live')
+        2 × locator resolved to <span data-phase="connecting" data-testid="market-live" data-reason="subscriptions">…</span>
+          - unexpected value "connecting"
+        8 × locator resolved to <span data-reason="baseline" data-phase="connecting" data-testid="market-live">…</span>
+          - unexpected value "connecting"
+
+
+      17 |     await page.getByTestId('market-selector').click();
+      18 |     await page.waitForTimeout(250);
+    > 19 |     await page.getByRole('dialog').locator(`[data-market="${coin}"]`).click();
+         |                                                   ^
+      20 |     await expect(page.getByTestId('market-selector')).toContainText(coin.replace('xyz:', ''));
+      21 |     await expect(page.getByTestId('market-live')).toHaveAttribute('data-phase', 'live', {
+      22 |       timeout: 3000,
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-mainnet/preview.spec.ts:19:51
+
+    Error Context: test-results/mainnet/preview-reopening-the-pick-80b7b-s-baseline-request-capacity-mainnet-preview/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/mainnet/preview-reopening-the-pick-80b7b-s-baseline-request-capacity-mainnet-preview/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/mainnet/preview-reopening-the-pick-80b7b-s-baseline-request-capacity-mainnet-preview/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:4:1 › reopening the picker and rotating four markets preserves baseline request capacity 

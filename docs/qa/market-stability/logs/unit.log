@@ -1,0 +1,12 @@
+
+ RUN  v5.1.2 /Users/alvachen/Documents/ChatGPT/hyperliqued
+
+
+ Test Files  57 passed (57)
+      Tests  809 passed (809)
+   Start at  12:25:18
+   Duration  2.34s (tests 50%, import 43%, transform 6%, worker 2%)
+
+    Isolate  57 workers spawned · ~89ms startup each (spawn + environment, per file)
+             at least ~474ms faster with isolate: false — reuses workers across files instead of one per file
+

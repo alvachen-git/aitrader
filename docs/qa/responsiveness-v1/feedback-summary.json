@@ -1,0 +1,56 @@
+{
+  "1440": {
+    "review.visible": {
+      "n": 5,
+      "p95_ms": 31.1
+    },
+    "submit.feedback": {
+      "n": 5,
+      "p95_ms": 31.9
+    },
+    "cancel.feedback": {
+      "n": 5,
+      "p95_ms": 31.1
+    },
+    "receipt.visible": {
+      "n": 15,
+      "p95_ms": 29.5
+    }
+  },
+  "390": {
+    "review.visible": {
+      "n": 5,
+      "p95_ms": 29.7
+    },
+    "submit.feedback": {
+      "n": 5,
+      "p95_ms": 27.2
+    },
+    "cancel.feedback": {
+      "n": 5,
+      "p95_ms": 25.9
+    },
+    "receipt.visible": {
+      "n": 15,
+      "p95_ms": 33.4
+    }
+  },
+  "320": {
+    "review.visible": {
+      "n": 5,
+      "p95_ms": 27.3
+    },
+    "submit.feedback": {
+      "n": 5,
+      "p95_ms": 29.1
+    },
+    "cancel.feedback": {
+      "n": 5,
+      "p95_ms": 25.5
+    },
+    "receipt.visible": {
+      "n": 15,
+      "p95_ms": 30.7
+    }
+  }
+}

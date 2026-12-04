@@ -1,0 +1,18 @@
+{
+  "name": "@stockperp/execution-client",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./wallet/*": "./src/wallet/*.ts"
+  },
+  "dependencies": {
+    "@binance/w3w-ethereum-provider": "1.1.13",
+    "@nktkas/hyperliquid": "0.33.3",
+    "@stockperp/execution-domain": "workspace:*",
+    "viem": "2.58.8",
+    "zod": "4.6.7",
+    "@stockperp/execution-profile": "workspace:*"
+  }
+}

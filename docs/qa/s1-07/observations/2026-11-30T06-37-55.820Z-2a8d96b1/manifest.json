@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "kind": "live-public-terminal-browser",
+  "network": "mainnet",
+  "url": "http://127.0.0.1:3102",
+  "buildId": "0-qy1C_Jog5eT2dEIDpbk",
+  "sourceFiles": [
+    {
+      "path": "apps/web/AGENTS.md",
+      "sha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0"
+    },
+    {
+      "path": "apps/web/app/(terminal)/layout.tsx",
+      "sha256": "73b63e0cba445e03dcb4aee83507d9bb402b4d10df5aee5132073c905f50ada5"
+    },
+    {
+      "path": "apps/web/app/(terminal)/page.tsx",
+      "sha256": "325d25fce6ad0d989235bbd2d491c877643771ad06d7666b83d369ea3ee554a6"
+    },
+    {
+      "path": "apps/web/app/(terminal)/trade/[dex]/[symbol]/page.tsx",
+      "sha256": "c15fd4cc2d8afd933c5ea5b3ec49fe96964feb3fb077b45957006d4dd0e498f9"
+    },
+    {
+      "path": "apps/web/app/account/page.tsx",
+      "sha256": "9fa97099b4c2c200e65805d1c8542e92938bec0a6ac244aa8bed3e27534e4ffc"
+    },
+    {
+      "path": "apps/web/app/globals.css",
+      "sha256": "20bf6c395456d1cf805fbad9a84d590315f947f43ba32fa5845833eb311188ec"
+    },
+    {
+      "path": "apps/web/app/icon.svg",
+      "sha256": "917a26fe87a025c6d7af47eec708608799a41e53dcd1d0a080af334e3adf224b"
+    },
+    {
+      "path": "apps/web/app/layout.tsx",
+      "sha256": "a59f30804e6b1630ff87fe213a4ba9f811271814083e361f4a00a2616abcdaba"
+    },
+    {
+      "path": "apps/web/app/wallet/binance/page.tsx",
+      "sha256": "3687d5158baf261d8da84103f71adec055e7263822ef53e4b3a03a00447cf740"
+    },
+    {
+      "path": "apps/web/components/terminal/account.tsx",
+      "sha256": "742312a7b6c9e90b69e05431d2ddd47ab7f3d9aee6749f7d7476f8472dfa82fd"
+    },
+    {
+      "path": "apps/web/components/terminal/chart.tsx",
+      "sha256": "0cd1d1529388672259dff47a9cff27d486cfbd62dea9af4f066c8c16d67eb106"
+    },
+    {
+      "path": "apps/web/components/terminal/copy.ts",
+      "sha256": "6f4b4f8c89ca06b8f031c7841b35fbca30f93518eea806c318c827bba709c8c4"
+    },
+    {
+      "path": "apps/web/components/terminal/observations.tsx",
+      "sha256": "ae09aadcf14b7960f461e839655efd9e6234a64a0c7d448c51f54b416501bb7c"
+    },
+    {
+      "path": "apps/web/components/terminal/terminal.css",
+      "sha256": "dbdcb48e4aaa1d9ded7b49fcf8a074a777355332115d884cc8ce8e93bd1052b6"
+    },
+    {
+      "path": "apps/web/components/terminal/wallet.tsx",
+      "sha256": "ebc91bea2bc6132a41919dea9f04c3fb10bd325838c5a7d12cea12b245040ab0"
+    },
+    {
+      "path": "apps/web/components/terminal/workspace.tsx",
+      "sha256": "ce5676755f48b86519ca14ed678ae0264051925f9bf888349dd1d48dc453a470"
+    },
+    {
+      "path": "apps/web/components/ui/dialog.tsx",
+      "sha256": "1720c6249b873441825836ce4c5223926914ee5eb217c6cfa8d833994cbf3df3"
+    },
+    {
+      "path": "apps/web/next.config.ts",
+      "sha256": "45a34fa648d88383d47ee6d1232c047ae94ce2031b0f676f235968677998ad74"
+    },
+    {
+      "path": "apps/web/package.json",
+      "sha256": "59529f1a7e4c93cc5bd9dbe0ca0872ec2fce7459e318d7a6dfcf47aa6efaf2a1"
+    },
+    {
+      "path": "apps/web/postcss.config.mjs",
+      "sha256": "f50058e0d309cdb3e7c25a1123337338641fb71e988572607d57f47209db1fd1"
+    },
+    {
+      "path": "apps/web/tsconfig.json",
+      "sha256": "9bf639d7e6f060dfcb3f5aeeb18ee9a4a2ae870b11cbf32540832fab7f138a86"
+    },
+    {
+      "path": "package.json",
+      "sha256": "1ba2b7bc0d47f249eba52331ac170fb84829b0478e14c282afe534166c54a168"
+    },
+    {
+      "path": "packages/domain/package.json",
+      "sha256": "790f8aaf1c86d852a65438b89a2497dde69ba433971108ffa12a1d0ed9e1a180"
+    },
+    {
+      "path": "packages/domain/src/estimates.ts",
+      "sha256": "d86cc38991e7165262112de35274b6bc29bc95b2e9776a1f98daea57b6da2dc3"
+    },
+    {
+      "path": "packages/domain/src/index.ts",
+      "sha256": "279bcbb01fbc7dd95a69b36d4f960c7d3559302777329d9ea7fa21caa294e9c4"
+    },
+    {
+      "path": "packages/domain/src/markets.ts",
+      "sha256": "1bc08ab471bf2a564a21d908796c9f850243eb4b712e347d10fe51cb8a55ee32"
+    },
+    {
+      "path": "packages/domain/src/quotes.ts",
+      "sha256": "371b6d2636d513ce0bd697b2e8c3e42b8aab5b7c5b99dd19d9a9dab2a3417edf"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/package.json",
+      "sha256": "23e40c38e59953e52b2ce75d048389bde4460c6f368c5c5ae0412a971f781434"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/protocol.ts",
+      "sha256": "8be5423c039ff7ffcc0daccd7187f324c17ee0df1ec7babbc435114a5446a405"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/reader.ts",
+      "sha256": "3d963b7eb47d4fcef2d133117c43214ab93e122136216f46f1aec4f5b26429e6"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/schema.ts",
+      "sha256": "204c910c63e3fdce1cfbf9acbd227c1441339912a82ef7da402a59b4c75c3f1e"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/session.ts",
+      "sha256": "d71df18e815b5e9457db82b14618cdd42f18858c5353cc6c2610efc1103314dc"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/funding.ts",
+      "sha256": "85f5c9e0d0a0e6c1af9d906014c4b2dd5a840f065722f9c392339e153c14983a"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/http.ts",
+      "sha256": "63b20203669ad54d6e307f852cc9840982a9235cf0de95f4fe72a72b243c9a96"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/index.ts",
+      "sha256": "e30b87e4ad713d964b7430d0f53464d37e7c439a91cad29bbffa223f6dbd8e05"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/markets/registry.ts",
+      "sha256": "979d5608bf9cb9113e05fee084623b7ae97551e202ae9ac7be914fc11b9bbdc4"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/policy.ts",
+      "sha256": "aa9d989fd28ea4642596f7e72fa955d5a8deb934c90ec0c1a23eebe8f3433066"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/public-reader.ts",
+      "sha256": "39f778f54f5090ceb6d3746779816721de37f7c418caf3a40fff6b0afb6f0e87"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/backoff.ts",
+      "sha256": "0b1fe5dd46a406738ecd42608142f59206012a2e360c3c1fa838bc1890de31e7"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/protocol.ts",
+      "sha256": "c373654e975a5cda33f8a981011911b543a1359bb706a48ae34316d256459d52"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/scheduler.ts",
+      "sha256": "1d70bb2955d6d618d91879d43cea687a4e440990b6bf0988e0e2e534759fd185"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/session.ts",
+      "sha256": "d62c11f63027d87c540d5ddb70767aec81f9b2f4a78eefb673684b2d9c9165b8"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/socket.ts",
+      "sha256": "10291b94aaf2b39f75ac491c68fadd8e4d7b6427ad0548bcd7d35f99e64476d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/state.ts",
+      "sha256": "efc4d7bbb1173f284e88dcec15f3fdd98c0be9320b589c9fe13727f7069bb6fd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/read-scheduler.ts",
+      "sha256": "5e1ab9c688f1b37c2ad611f676d3d9a85e2cca93d5f9caaf5a1dd4a80032660d"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/s1-reader.ts",
+      "sha256": "b9baed56394aae6d45dce851dd572c6414357355e8ce67e2b308d6b32f2fadec"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/schemas/public.ts",
+      "sha256": "e3ffa04bb4df7e33b6c1c004692bc5ef36847a1f2a7eb268aabc4f6af29346d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/terminal.ts",
+      "sha256": "e8ccda1e490e3fd35439a04a1b29c882d3134b333af18da87cdd64c703103192"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/binance-frame.ts",
+      "sha256": "31cb0e042c58bb24a4b1e2a052fa0b615749ae1885953f4c1032161c3331d9bd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/binance-qr.ts",
+      "sha256": "58c96ca4ac483a53de66193d02e582adcca2f64113e561104ddca26618a91475"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/controller.ts",
+      "sha256": "50cb65a15943152fd81baa9fbb6dc4d7a2a1259e6b97fc8e322552bb3d3c9e16"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "5dc809acc3f6ecbe5884eb8196eb197722bc113b2739e49b674dbc37892e19bf"
+    },
+    {
+      "path": "scripts/observe-terminal.ts",
+      "sha256": "254852d34dc0f1299560f8f4fd3eb23930e1e0a66c7e87494f57d93a4ae75de6"
+    },
+    {
+      "path": "scripts/terminal-evidence.ts",
+      "sha256": "69e128c59a9f1437c971412d27f9c13476f14409d7f4374f003772d85f83d735"
+    }
+  ],
+  "requestedSeconds": 20,
+  "startedAtUtc": "2026-11-30T06:37:55.820Z",
+  "completedAtUtc": "2026-11-30T06:37:57.835Z",
+  "window": {
+    "label": "off-hours",
+    "basis": "Nasdaq official 2026 calendar; 2026-11-30 before 09:30 America/New_York. https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+    "verified": false
+  },
+  "resourceLimits": {
+    "heapRatio": 1.5,
+    "heapAllowanceBytes": 10485760,
+    "nodeAllowance": 300,
+    "listenerAllowance": 200,
+    "maxSampleGapMs": 15000
+  },
+  "file": "events.ndjson",
+  "bytes": 265499,
+  "sha256": "46a35ea5e02ca2747397c5342f80b1f19c55c89e0e908385f307892830b4876a",
+  "result": "FAIL",
+  "assessment": {
+    "issues": [
+      "DURATION_SHORT",
+      "NO_LIVE_DATA"
+    ],
+    "samples": 0,
+    "durationMs": 0,
+    "liveSamples": 0,
+    "staleBookSamples": 0,
+    "states": {},
+    "coins": [],
+    "maxWeight": 0,
+    "maxSockets": 0,
+    "maxSubscriptions": 0,
+    "maxTimers": 0,
+    "reconnects": 0,
+    "requests": 0,
+    "retries": 0,
+    "memory": null
+  },
+  "errors": [
+    "OBSERVATION_ABORTED"
+  ],
+  "wsFrames": 15,
+  "httpCount": 6,
+  "redaction": "No wallet or account queries. Public trade users removed. HTTP bodies retained; WS input sampled at most once per channel/coin/minute. Events are reserialized, not original wire bytes.",
+  "limits": "One real Chromium public page, wall-clock sampling. GC each five minutes for comparable retained heap. Resource thresholds are regression gates, not proof of absence of all leaks. Wallet/real-account and other market windows require separate evidence."
+}

@@ -1,0 +1,93 @@
+{
+  "kind": "testnet-public-candidate-book-probe",
+  "endpoint": "https://api.hyperliquid-testnet.xyz/info",
+  "startedAtUtc": "2026-11-30T10:05:56.469Z",
+  "completedAtUtc": "2026-11-30T10:05:57.912Z",
+  "status": "PUBLIC_SHAPES_CAPTURED",
+  "requests": [
+    {
+      "request": {
+        "type": "spotMeta"
+      },
+      "httpStatus": 200,
+      "receivedAtUtc": "2026-11-30T10:05:57.476Z",
+      "file": "spot-meta.json",
+      "bytes": 441057,
+      "sha256": "7fb18a2321829f822189c32e46151f990451eab0c999f941d92c888609dfaae8"
+    },
+    {
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:NVDA"
+      },
+      "httpStatus": 200,
+      "receivedAtUtc": "2026-11-30T10:05:57.622Z",
+      "file": "xyz-NVDA-book.json",
+      "bytes": 255,
+      "sha256": "0b36ffa891d6295b1184b7e5e5108c0828c1e315e7bc65c171577aa9b66aa10c"
+    },
+    {
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:TSLA"
+      },
+      "httpStatus": 200,
+      "receivedAtUtc": "2026-11-30T10:05:57.765Z",
+      "file": "xyz-TSLA-book.json",
+      "bytes": 190,
+      "sha256": "9df584b1c4d863b8f6815c7ac1612e8ce321a47e83e4f1afb8aeacc349bb24c0"
+    },
+    {
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:AMD"
+      },
+      "httpStatus": 200,
+      "receivedAtUtc": "2026-11-30T10:05:57.912Z",
+      "file": "xyz-AMD-book.json",
+      "bytes": 89,
+      "sha256": "4c375ce620f492ed31e94b9095553738ebd0006270f1fb6b2326a7b5b835b3f9"
+    }
+  ],
+  "summary": {
+    "books": [
+      {
+        "coin": "xyz:NVDA",
+        "time": 1796033157157,
+        "levelsPerSide": [
+          4,
+          2
+        ]
+      },
+      {
+        "coin": "xyz:TSLA",
+        "time": 1796033157157,
+        "levelsPerSide": [
+          4,
+          0
+        ]
+      },
+      {
+        "coin": "xyz:AMD",
+        "time": 1796033157157,
+        "levelsPerSide": [
+          0,
+          1
+        ]
+      }
+    ],
+    "collateralTokens": [
+      {
+        "index": 0,
+        "name": "USDC",
+        "szDecimals": 8,
+        "weiDecimals": 8
+      }
+    ]
+  },
+  "error": null,
+  "accountQueries": 0,
+  "exchangeRequests": 0,
+  "walletCalls": 0,
+  "limitations": "Single public snapshot, no execution or account-mode verification."
+}

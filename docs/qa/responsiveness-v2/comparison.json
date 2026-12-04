@@ -1,0 +1,107 @@
+{
+  "synthetic": true,
+  "perRequestDelayMs": 200,
+  "samplesPerCoin": 3,
+  "baseline": "prior-turn v1 candidate build",
+  "candidate": "v2 before final display-only polish",
+  "metrics": [
+    {
+      "coin": "BTC",
+      "metric": "reviewMs",
+      "beforeMedianMs": 815,
+      "afterMedianMs": 320,
+      "reductionPercent": 60.7
+    },
+    {
+      "coin": "BTC",
+      "metric": "submitPreflightMs",
+      "beforeMedianMs": 463,
+      "afterMedianMs": 254,
+      "reductionPercent": 45.1
+    },
+    {
+      "coin": "BTC",
+      "metric": "submitReceiptMs",
+      "beforeMedianMs": 673,
+      "afterMedianMs": 459,
+      "reductionPercent": 31.8
+    },
+    {
+      "coin": "BTC",
+      "metric": "orderVisibleMs",
+      "beforeMedianMs": 815,
+      "afterMedianMs": 824,
+      "reductionPercent": -1.1
+    },
+    {
+      "coin": "BTC",
+      "metric": "cancelPreflightMs",
+      "beforeMedianMs": 296,
+      "afterMedianMs": 255,
+      "reductionPercent": 13.9
+    },
+    {
+      "coin": "BTC",
+      "metric": "cancelReceiptMs",
+      "beforeMedianMs": 508,
+      "afterMedianMs": 467,
+      "reductionPercent": 8.1
+    },
+    {
+      "coin": "BTC",
+      "metric": "cancelVisibleMs",
+      "beforeMedianMs": 825,
+      "afterMedianMs": 824,
+      "reductionPercent": 0.1
+    },
+    {
+      "coin": "xyz:NVDA",
+      "metric": "reviewMs",
+      "beforeMedianMs": 811,
+      "afterMedianMs": 819,
+      "reductionPercent": -1.0
+    },
+    {
+      "coin": "xyz:NVDA",
+      "metric": "submitPreflightMs",
+      "beforeMedianMs": 474,
+      "afterMedianMs": 462,
+      "reductionPercent": 2.5
+    },
+    {
+      "coin": "xyz:NVDA",
+      "metric": "submitReceiptMs",
+      "beforeMedianMs": 687,
+      "afterMedianMs": 680,
+      "reductionPercent": 1.0
+    },
+    {
+      "coin": "xyz:NVDA",
+      "metric": "orderVisibleMs",
+      "beforeMedianMs": 812,
+      "afterMedianMs": 818,
+      "reductionPercent": -0.7
+    },
+    {
+      "coin": "xyz:NVDA",
+      "metric": "cancelPreflightMs",
+      "beforeMedianMs": 291,
+      "afterMedianMs": 293,
+      "reductionPercent": -0.7
+    },
+    {
+      "coin": "xyz:NVDA",
+      "metric": "cancelReceiptMs",
+      "beforeMedianMs": 495,
+      "afterMedianMs": 500,
+      "reductionPercent": -1.0
+    },
+    {
+      "coin": "xyz:NVDA",
+      "metric": "cancelVisibleMs",
+      "beforeMedianMs": 824,
+      "afterMedianMs": 820,
+      "reductionPercent": 0.5
+    }
+  ]
+}

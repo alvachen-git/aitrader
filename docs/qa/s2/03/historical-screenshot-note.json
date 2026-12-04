@@ -1,0 +1,25 @@
+{
+  "note": "The first S2-03 E2E run reused four generated S2-02 screenshot paths. The historical delivery manifest remains unchanged; original bytes for these four generated images are no longer available at those paths. Live-browser screenshots and raw public fixtures were not overwritten. Subsequent S2-03 test screenshots use a distinct prefix. Do not treat the re-created files as S2-02 evidence.",
+  "recreatedPaths": [
+    {
+      "path": "output/playwright/s2-02-baseline-desktop.png",
+      "historicalSha256": "511be26f26e32b3dec1750247d977d837d6f1b8f7de201a66095223d38066ddc",
+      "currentSha256": "15ef8b37009c39ce363df3d1be04a3142f5a6d23ecffe45158e6684bd93313d4"
+    },
+    {
+      "path": "output/playwright/s2-02-baseline-mobile.png",
+      "historicalSha256": "be9250c390dc84e3c7bce162a300ad2b2e3b7e5787dd5694c6ddf305298e3b8b",
+      "currentSha256": "22b925f07beafed22c19086a1451945e13c93494018e05ca03b818118e4d9d14"
+    },
+    {
+      "path": "output/playwright/s2-02-preview-1440.png",
+      "historicalSha256": "69d5f1ced02d285b4cda02a0063865ba4753402b15376778c4112105068e677b",
+      "currentSha256": "f7c73e1243d53bf760f97b4565e78bf66ec0a991843fd4ce682f12fdc4dec48b"
+    },
+    {
+      "path": "output/playwright/s2-02-preview-390.png",
+      "historicalSha256": "e0f088d8db98ce1499803f30afe36cccedaaa61b90139ba8ec71cff12893a36b",
+      "currentSha256": "44c4c586557575afa6cb39980fa8ff21ab9a91e06526bcaac0337c7f950a55cc"
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "buildId": "_Mw-UNko9FeheDJtaXbxK",
+  "sourceHash": "c9ad14ab7028b83f161913fc5dc0dd623a4c44b7c54bb791a9856a937787cad0",
+  "files": [
+    {
+      "path": "apps/testnet-web/app/draft-editor.tsx",
+      "sha256": "2d98754c8ceb495d5ef0a05cc18a68d6eb0503db5a948e6f0041be2075572bd6"
+    },
+    {
+      "path": "apps/testnet-web/app/icon.svg",
+      "sha256": "5cda66f6cf50d357c256f99523a3f2650cc25c7b62036600b8f7cbe3de7d1b16"
+    },
+    {
+      "path": "apps/testnet-web/app/layout.tsx",
+      "sha256": "2ae9996de10111f9418a7302dd5c93a38b79c424337e0e9ef7b0656d26944013"
+    },
+    {
+      "path": "apps/testnet-web/app/market-check/page.tsx",
+      "sha256": "cec993b26196bfc744ac6a5d91c43a0dc93d8ca4891707a11c6fe7e76c738945"
+    },
+    {
+      "path": "apps/testnet-web/app/page.tsx",
+      "sha256": "59e4951784f407f090aa2065f5f8aaa04cd032f8f6e583ff36e44bdea92c0032"
+    },
+    {
+      "path": "apps/testnet-web/app/recovery-lab/page.tsx",
+      "sha256": "20dc01db2cd9c37eab1be016e9c3c443649f2e775d97c9cfd4086573d45c6440"
+    },
+    {
+      "path": "apps/testnet-web/app/recovery-lab/simulation.ts",
+      "sha256": "75821a0f1f8621550c96350a7b69c042944b1ffb26afc98d0bb2751497f8ca26"
+    },
+    {
+      "path": "apps/testnet-web/app/style.css",
+      "sha256": "926461308fcfe5c0191d942bbe8ab8fee78ea5a7850aca14709cec7531024640"
+    },
+    {
+      "path": "apps/testnet-web/app/trade/page.tsx",
+      "sha256": "71edac49bb9044516e3bca9be48b4b4ccfe7ded5a7cbfefb41a06cb3f567b795"
+    },
+    {
+      "path": "apps/testnet-web/app/trade/terminal.css",
+      "sha256": "4b384fa4fddee1be6a930b6e71a206cfcb59ba2f1501fb372c39bf5e20f63af6"
+    },
+    {
+      "path": "apps/testnet-web/app/wallet-check/page.tsx",
+      "sha256": "73950bece11da5dc3682ea3ed2681303f8d1e3a39584b8bf4b2f39d3ea8d783d"
+    },
+    {
+      "path": "apps/testnet-web/app/wallet/binance/page.tsx",
+      "sha256": "c02c0e58c6c3b63371a0d8eb6cb61bb65b8384cae0bf05d43096bb0d94059a79"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/chart.tsx",
+      "sha256": "11113f961e4e4b6d9630ce99a64e006ea64665d48e5583fd90f06d1c9dcd7e1f"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/depth-panel.tsx",
+      "sha256": "30f177c07ad082960fdaddb890290788575f7dc4e5a9d14ca39ab8e3816cb2e4"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/market-selector.tsx",
+      "sha256": "be961d9ba1b29bfb554b3fcdc2d34171e149d15702c5bdf50d7b1380d717a98c"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/position-panel.tsx",
+      "sha256": "48bafc45481d97987f54ca33bf632afc650534ba94319b9d3106e3a0604c1a6e"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/timing.ts",
+      "sha256": "95db9411b0f79d806980ea9906568adfdf1ba9f204a25639bac6c78bc16997ee"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/trade-history.tsx",
+      "sha256": "2209558db4b14c9c1c5e6bf560791111869a14741835de51b508851de836d4b4"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/use-market.ts",
+      "sha256": "c6f0dc0f5bb1d94584fbe2107394c9a39e42c3ab873508eab1bc8a448a5bebc6"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/wallet-panel.css",
+      "sha256": "57ba8af886d836c733dc416d23f26b7ae81bc602fbfc8c0043383885309e244b"
+    },
+    {
+      "path": "apps/testnet-web/components/terminal/wallet-panel.tsx",
+      "sha256": "91cd3115c5ecf78b3e65b4d04f8b428478e22c2cbf71c6388bba357a7ddf36dc"
+    },
+    {
+      "path": "apps/testnet-web/next.config.ts",
+      "sha256": "a9c0d729371024277c98b107ada453d0f2af9054e4f70d4b4682859d292538c7"
+    },
+    {
+      "path": "apps/testnet-web/package.json",
+      "sha256": "bbd82c005e191af9aa13e2c48d7365fb8c7c7b0fea2bb79f47f1eb64d94c92f6"
+    },
+    {
+      "path": "apps/testnet-web/public/wallets/binance.svg",
+      "sha256": "22c2ad7d990bfd8a978a08c71fa0bc8bc354535d722890baf5d094fa8a9d7c66"
+    },
+    {
+      "path": "apps/testnet-web/public/wallets/metamask.svg",
+      "sha256": "1489898add91119438809430cb5e39293e6a9bd2b273f7f24563de1f2f33918b"
+    },
+    {
+      "path": "apps/testnet-web/tsconfig.json",
+      "sha256": "3c9f7b0a85dddc0adcb7635d133ffb4a48aed960fd3625bb5b959f1c6d916755"
+    },
+    {
+      "path": "package.json",
+      "sha256": "468b6b35004bf8ec8f50fde77164bc97c7227212a67af2d416284f855a4c25a4"
+    },
+    {
+      "path": "packages/domain/package.json",
+      "sha256": "790f8aaf1c86d852a65438b89a2497dde69ba433971108ffa12a1d0ed9e1a180"
+    },
+    {
+      "path": "packages/domain/src/estimates.ts",
+      "sha256": "d86cc38991e7165262112de35274b6bc29bc95b2e9776a1f98daea57b6da2dc3"
+    },
+    {
+      "path": "packages/domain/src/index.ts",
+      "sha256": "279bcbb01fbc7dd95a69b36d4f960c7d3559302777329d9ea7fa21caa294e9c4"
+    },
+    {
+      "path": "packages/domain/src/markets.ts",
+      "sha256": "1bc08ab471bf2a564a21d908796c9f850243eb4b712e347d10fe51cb8a55ee32"
+    },
+    {
+      "path": "packages/domain/src/quotes.ts",
+      "sha256": "371b6d2636d513ce0bd697b2e8c3e42b8aab5b7c5b99dd19d9a9dab2a3417edf"
+    },
+    {
+      "path": "packages/execution-domain/package.json",
+      "sha256": "9fc8c679f136391040b09f8a2ce4ef86523de13925b12e8f8b70513d7cd10a5e"
+    },
+    {
+      "path": "packages/execution-domain/src/contracts.ts",
+      "sha256": "42abc3192865b06b5a9abb4205dbc81132e8aee32744868d97da8f2853e89af4"
+    },
+    {
+      "path": "packages/execution-domain/src/decimal.ts",
+      "sha256": "510173b475c509446bd81bff798fd4223a1fc72efafbb369475dd98d614b9cfc"
+    },
+    {
+      "path": "packages/execution-domain/src/draft.ts",
+      "sha256": "1a72693b3977d68b58246071010bcca791dda7ec2ca635655900b3159da33202"
+    },
+    {
+      "path": "packages/execution-domain/src/environment.ts",
+      "sha256": "8306df76b20964bc6a9b4e46a411e76b1497a89783d5d46d7cec7b37fed7532d"
+    },
+    {
+      "path": "packages/execution-domain/src/index.ts",
+      "sha256": "7afe394138256a49c305575c379537e6f84fd2032a0ac7ae8bf59054940499d0"
+    },
+    {
+      "path": "packages/execution-domain/src/intent.ts",
+      "sha256": "54519b1062076682dbe4dfd109d637032d8b0631c7b5b982a0cb2345a842849e"
+    },
+    {
+      "path": "packages/execution-domain/src/preview-machine.ts",
+      "sha256": "ac266a018ac780cd154c3631bde6259561333e14d97fded8797d8b6ae048f6b5"
+    },
+    {
+      "path": "packages/execution-domain/src/recovery.ts",
+      "sha256": "27f37052e67df1d1e4a3853521d74fa701949168aaf2cfe48dc9f994cdd6005f"
+    },
+    {
+      "path": "packages/execution-domain/src/reduction.ts",
+      "sha256": "6b37f6703c142d2f7f7e82fc3cb2bad73e472e4c68f7363f553dbaee2fdef0b0"
+    },
+    {
+      "path": "packages/execution-domain/src/session.ts",
+      "sha256": "bf34be5679dd7900ac2378b0b5a1ea7e18f3dc6ed6fef11e69bdb80d7a3ae64b"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/package.json",
+      "sha256": "23e40c38e59953e52b2ce75d048389bde4460c6f368c5c5ae0412a971f781434"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/protocol.ts",
+      "sha256": "d9d12093ae6a9928bbe5d36759bc1c3685e72cb5ec7127d7aa34cfd3746ee663"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/reader.ts",
+      "sha256": "3d963b7eb47d4fcef2d133117c43214ab93e122136216f46f1aec4f5b26429e6"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/schema.ts",
+      "sha256": "204c910c63e3fdce1cfbf9acbd227c1441339912a82ef7da402a59b4c75c3f1e"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/session.ts",
+      "sha256": "fe240b5a3ba18ed4135367403d12ba3a84fe77fcb0632d330868d866e34d4ec8"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/funding.ts",
+      "sha256": "85f5c9e0d0a0e6c1af9d906014c4b2dd5a840f065722f9c392339e153c14983a"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/http.ts",
+      "sha256": "63b20203669ad54d6e307f852cc9840982a9235cf0de95f4fe72a72b243c9a96"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/index.ts",
+      "sha256": "e30b87e4ad713d964b7430d0f53464d37e7c439a91cad29bbffa223f6dbd8e05"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/markets/registry.ts",
+      "sha256": "979d5608bf9cb9113e05fee084623b7ae97551e202ae9ac7be914fc11b9bbdc4"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/policy.ts",
+      "sha256": "aa9d989fd28ea4642596f7e72fa955d5a8deb934c90ec0c1a23eebe8f3433066"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/public-reader.ts",
+      "sha256": "39f778f54f5090ceb6d3746779816721de37f7c418caf3a40fff6b0afb6f0e87"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/backoff.ts",
+      "sha256": "0b1fe5dd46a406738ecd42608142f59206012a2e360c3c1fa838bc1890de31e7"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/protocol.ts",
+      "sha256": "c373654e975a5cda33f8a981011911b543a1359bb706a48ae34316d256459d52"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/scheduler.ts",
+      "sha256": "1d70bb2955d6d618d91879d43cea687a4e440990b6bf0988e0e2e534759fd185"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/session.ts",
+      "sha256": "d62c11f63027d87c540d5ddb70767aec81f9b2f4a78eefb673684b2d9c9165b8"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/socket.ts",
+      "sha256": "10291b94aaf2b39f75ac491c68fadd8e4d7b6427ad0548bcd7d35f99e64476d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/state.ts",
+      "sha256": "efc4d7bbb1173f284e88dcec15f3fdd98c0be9320b589c9fe13727f7069bb6fd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/read-scheduler.ts",
+      "sha256": "5e1ab9c688f1b37c2ad611f676d3d9a85e2cca93d5f9caaf5a1dd4a80032660d"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/s1-reader.ts",
+      "sha256": "b9baed56394aae6d45dce851dd572c6414357355e8ce67e2b308d6b32f2fadec"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/schemas/public.ts",
+      "sha256": "e3ffa04bb4df7e33b6c1c004692bc5ef36847a1f2a7eb268aabc4f6af29346d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/terminal.ts",
+      "sha256": "e8ccda1e490e3fd35439a04a1b29c882d3134b333af18da87cdd64c703103192"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/binance-frame.ts",
+      "sha256": "31cb0e042c58bb24a4b1e2a052fa0b615749ae1885953f4c1032161c3331d9bd"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/binance-qr.ts",
+      "sha256": "58c96ca4ac483a53de66193d02e582adcca2f64113e561104ddca26618a91475"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/wallet/controller.ts",
+      "sha256": "50cb65a15943152fd81baa9fbb6dc4d7a2a1259e6b97fc8e322552bb3d3c9e16"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/package.json",
+      "sha256": "8294783ccecf7ca45a004ebc5a1b4058eb0fa028a56158896fb60bd64ae2853c"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/display-budget.ts",
+      "sha256": "573e39d7c9523985d99ab8b6d9db6fc50467ebb789ff0f6186452eb47a617085"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/execution-stream.ts",
+      "sha256": "9dba7907e5a5f46653a70dc1eb37f8ac459a314ab1b361defc0e82be5765bf10"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/http.ts",
+      "sha256": "2a6facd5993a38438e3be31cd0022e7e4f61fc6b8074751ed5c7ff049a7db526"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/index.ts",
+      "sha256": "face4e750a3634aeba7f2cb80a1b928813f2713c3198c0f7796dcf49dba1ecf0"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/journal.ts",
+      "sha256": "d14e7576f81b1dd80f4e7ecdaf968196d526892b89a89c3088f60b7ce9f4e65f"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/market-display.ts",
+      "sha256": "602f96195e16dea9b8e55b441a662a97c138a81385da0644670f129292cf0429"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/market-stream.ts",
+      "sha256": "1477b415fb71d311423cf465528731d05c8b80d229b3d2e73d8ab5d2ed098608"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/public.ts",
+      "sha256": "60803447a321050a8844dfa1eb740218466305421ac0fd3acbcebfb96954eb76"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/reader.ts",
+      "sha256": "f9f0f77bc9300c23a4eaba32c2cedc3c69b31837deb66e1fc6f4138d4315f07f"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/recent-fills.ts",
+      "sha256": "893d142fb50506c6029bbeefe6b1ffbc23eb2c63a2b7dc12c0c897e704c62197"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/recovery-reader.ts",
+      "sha256": "c8f35e2ed7184590f49ce328d6a4602f5a3e48ee7f91eda4db94e0252bee2124"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/registry.ts",
+      "sha256": "27af8bdf3a21ad6f307c1edafe048b7c0727b74794f37fbb77137b4ebc68a417"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading-funds.ts",
+      "sha256": "93fb6ed4a85bc31f63d599826ae0ea172aed706eda1d1a765457f28af181bc46"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading-risk.ts",
+      "sha256": "36706b116c8050ab0a93d85f04c049c33212e876ee70e47b1afa3636c526342d"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading.ts",
+      "sha256": "c20698570980c794ad52a1c9399517c9e6829b9789a6da7dc9092408e745a336"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/binance-frame.ts",
+      "sha256": "de970ad3120acf5172f444d0083e04baf0d7927a4251992cc580cb8e61eab6df"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/binance-qr.ts",
+      "sha256": "8e11b1c10a13bc2e9926d72d498704470a82ee1d098b4d095a23ad043097cfc2"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/controller.ts",
+      "sha256": "1399d7f8cad6a2c9d0577660378b58de42090c01cf9bb1194b60500add68e07c"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/l1.ts",
+      "sha256": "1fd18d9702e6c0c4c563ccfaeb7e04ab9ad1ffeb2aad542b59247a1f0811484a"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/policy.ts",
+      "sha256": "e01d1141e20234e15cb2c63c45f44caa71d34c208b51b82fed8ec90c989cc013"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/session-agent.ts",
+      "sha256": "82162d8e016d1493171e55e2cc4473bca74db518ef16e606e8aad032eb2af439"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/signer.ts",
+      "sha256": "c6db2aea47fd939dc35c8fee7452a5cefbe2c8c01485c5a317a7b3f0fedbb6cd"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/typed-data.ts",
+      "sha256": "6bb6ce551571dda9bb8c6e27419482921a57a306b2ac58b752c41bfd085e38de"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/types.ts",
+      "sha256": "e53543c9f6acd6250fd8c568b59bd34cd699fd9c3a33d81e4e1026aba9952e2f"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/xyz-opening.ts",
+      "sha256": "6ccf722f101a411b96f719e86043303446d5e1006f4c19bd1a5cdec1ea4dde24"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "dd782ab6e2f8aee6ecf5575d8191047f54544a855c46b80715f980a27ecd1015"
+    }
+  ]
+}

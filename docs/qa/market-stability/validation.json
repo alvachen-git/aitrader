@@ -1,0 +1,110 @@
+{
+  "buildId": "8SdvjMwyjAQE0uxh2p03T",
+  "sourceHash": "e2068cbe2add587f373e5535514ff140c2c9200e75370f20b8351aa72a626802",
+  "currentSourcesVerified": true,
+  "release": "preview",
+  "unitContract": 809,
+  "mainnetUnitContract": 14,
+  "testnetBrowser": 136,
+  "mainnetPreviewBrowser": 3,
+  "additionalTargetedBrowserRerun": 3,
+  "realPublicObservationSeconds": 480,
+  "observationSamples": 478,
+  "liveSamples": 475,
+  "expectedMarketSwitchSamples": 3,
+  "observedDegradedSamples": 0,
+  "recovery": {
+    "started": 1796272061253,
+    "before": "行情：LIVE",
+    "offline": "行情：降級更新",
+    "offlineReason": "stream-silent",
+    "onlineAt": 1796272069263,
+    "recoveredAt": 1796272072056,
+    "recoveryMs": 2793,
+    "after": "行情：LIVE"
+  },
+  "realWalletAndExecution": "NOT_RUN",
+  "longDurationCrossSessionAcceptance": "NOT_RUN",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "sha256": "de74f814e083da660488957d0b1659376f77278e12890aa347e58710c5591b21"
+    },
+    {
+      "path": "after-report.json",
+      "sha256": "d9e47b05a1599b495d8906278b2ed3f8f41e47d44a85cd6277fe8164f37ae056"
+    },
+    {
+      "path": "after-samples.ndjson",
+      "sha256": "ede129bf22f8360b5855ad370418905578836743bda75ed49fe0e8927f5882e4"
+    },
+    {
+      "path": "after-source.json",
+      "sha256": "75059be88c3780c574098c4fa508486c4974986e9edd4aa50f0188e7c9c84de6"
+    },
+    {
+      "path": "after.png",
+      "sha256": "75e64cf59b7de1d9e0b6b960bc2e492d3d8702c3360abde1a067970efa0e0948"
+    },
+    {
+      "path": "before.json",
+      "sha256": "f0a63a2cd8ab8aeca3ca17c940b831b064fb279c29d5ed935d5374e9cb2ab8b7"
+    },
+    {
+      "path": "diagnostics-recovery.json",
+      "sha256": "b52f390b486637435684547a6f532bfe8f031942fb1a66f0b04783d26c54c191"
+    },
+    {
+      "path": "freeze-initial-dom-check.json",
+      "sha256": "c5485bcc01640428f2bffd1d003b75fbf9b71dcb9d68043e0ee46c7efce7bf38"
+    },
+    {
+      "path": "freeze.json",
+      "sha256": "4e826d25d61d0064cdc64b720434c5752376fd539398fb031986d548e325df8d"
+    },
+    {
+      "path": "logs/live-observation.log",
+      "sha256": "20ca5b45fe4702c29060efd935d2efd8f74e78c6104ee96d99477d8b62785674"
+    },
+    {
+      "path": "logs/mainnet-build.log",
+      "sha256": "f7359e80e35c4eb206bd14b4cc001ba782ff09d4ddac8c7ffe4037f16d11876a"
+    },
+    {
+      "path": "logs/mainnet-unit.log",
+      "sha256": "82bf543ecc9944bb734dfa4bcb822c614d641c6cb1033e04777223089d74e025"
+    },
+    {
+      "path": "logs/preview-browser.log",
+      "sha256": "f0b0de76dbf4973a15bffa5f01b0f27970e9d3faa6cf422131d076bc3832cb5a"
+    },
+    {
+      "path": "logs/targeted-browser.log",
+      "sha256": "71ba269bb8eba73bbfce80c6e10ce5e138820d21600752f201cdad5b745a47db"
+    },
+    {
+      "path": "logs/testnet-browser.log",
+      "sha256": "a80c556251ca8609cbb5b2f9d2ba38c593687d515dea5fbe8157c043442cfe8c"
+    },
+    {
+      "path": "logs/testnet-build.log",
+      "sha256": "5abece733c1f82fce9722e13bb0d0185305d318d7cbbf7ba738cde9b7cb4cc7b"
+    },
+    {
+      "path": "logs/tsc.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/typecheck.log",
+      "sha256": "78f270080cee98adb04af380b791f89c07aa30d59e5bb984d7661ea0bef26b96"
+    },
+    {
+      "path": "logs/unit.log",
+      "sha256": "8344e5643dcbd9849c194a1cc1b8e95460377b1083caceda46e750711e334d15"
+    },
+    {
+      "path": "recovery.json",
+      "sha256": "0612d8297de8a7664bd64d3040c0298a26080271bbd31188d14fce9aa86b5e21"
+    }
+  ]
+}

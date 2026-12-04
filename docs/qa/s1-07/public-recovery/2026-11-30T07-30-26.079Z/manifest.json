@@ -1,0 +1,14 @@
+{
+  "kind": "live-public-local-outage",
+  "network": "mainnet",
+  "result": "PASS",
+  "startedAtUtc": "2026-11-30T07:30:26.079Z",
+  "completedAtUtc": "2026-11-30T07:31:34.185Z",
+  "buildId": "0-qy1C_Jog5eT2dEIDpbk",
+  "file": "events.ndjson",
+  "sha256": "9c038f1fecd1a77a0762bba8f6e34664de39e2f91ac7bf3655b403f380baf9bc",
+  "bytes": 5022,
+  "frames": 43,
+  "maxSockets": 1,
+  "limits": "Actual mainnet public responses through a local test proxy. A 30s transport failure is injected locally; this is not an exchange outage. No wallet or account reads. Incoming frames validated but not stored; outgoing requests recorded."
+}

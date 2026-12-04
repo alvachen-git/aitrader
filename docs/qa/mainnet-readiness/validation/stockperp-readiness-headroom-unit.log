@@ -1,0 +1,9 @@
+
+ RUN  v5.1.2 /Users/alvachen/Documents/ChatGPT/hyperliqued
+
+
+ Test Files  3 passed (3)
+      Tests  23 passed (23)
+   Start at  20:48:30
+   Duration  373ms (import 39%, transform 39%, tests 19%, worker 3%)
+

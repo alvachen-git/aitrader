@@ -1,0 +1,10 @@
+$ vitest run
+
+ RUN  v5.1.2 /Users/alvachen/Documents/ChatGPT/hyperliqued
+
+
+ Test Files  32 passed (32)
+      Tests  621 passed (621)
+   Start at  21:01:39
+   Duration  1.40s (tests 59%, import 31%, transform 8%, worker 2%)
+

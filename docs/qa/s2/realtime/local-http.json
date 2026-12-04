@@ -1,0 +1,8 @@
+{
+  "observedAtUtc": "2026-12-01T03:51:09.011807+00:00",
+  "url": "http://127.0.0.1:3150/trade",
+  "status": 200,
+  "buildId": "sGKbmobyHH4KXi80Z57nb",
+  "htmlContainsBuildId": true,
+  "csp": "Content-Security-Policy: connect-src 'self' https://api.hyperliquid-testnet.xyz/info https://api.hyperliquid-testnet.xyz/exchange wss://api.hyperliquid-testnet.xyz/ws; frame-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+}

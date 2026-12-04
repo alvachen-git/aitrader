@@ -1,0 +1,33 @@
+{
+  "recordedAt": "2026-12-02T15:19:05.639210+00:00",
+  "realMainnetExecution": "NOT_RUN",
+  "mainnetMode": "preview",
+  "builds": {
+    "mainnet": "l6iNfa3nhrX-t_ORub-Ye",
+    "synthetic": "eIMc4Qu8h-uK-Notlk69C",
+    "testnet": "1EJDAXei1ljNZpHtfbeQh",
+    "readonly": "-jfzJ_hF48DDfC_jTB-8c"
+  },
+  "sha256": {
+    "public/capture.json": "bb260baa2f2c50334396d0e4d6cc77595b941c36f60b17db0f73cf49b4eda672",
+    "public/market-frames.json": "74a7a0741a2225e14969dbc36c71441afc2b045f090c8e214e9410b47f26f47b",
+    "logs/boundaries.log": "661b26ae03511cb3c0975b9232830ad2161843f398397aba3b099c26d3c4abf1",
+    "logs/format.log": "1d66faad74f5e8709353f7288592866bd3a9095da1174a916e7aa632949971e2",
+    "logs/lint.log": "960f1eb37ac4d28430af9bef2c98f32333254854ffde619330f53d373ce0f632",
+    "logs/mainnet-build.log": "512ea7309ef919d647bc91fbe8a1e3387d985fc2b1bff733b45bb1ae143446e4",
+    "logs/mainnet-e2e.log": "2f959291fd7263f864382ba09b342d39303c7b385bcf1946a3bf2ae3881ddc1c",
+    "logs/mainnet-unit.log": "1361dca8ca3bb956b49c6024b227664bd7c7b3c74d1554ecc03897958f49f65b",
+    "logs/readonly-build.log": "6b2580f0677d363ab1f18c276cdb9ba24e952c0cae502e38e40f875c1c001f11",
+    "logs/readonly-e2e.log": "5dc6fd65513b1137b03a65cbe96af24d899fa01e81746cab9a448b49cd2ae6de",
+    "logs/synthetic-build.log": "4de33c6a321e92fd1a6e019f6503f92600e95001175cb4868a897728ba9a244a",
+    "logs/testnet-build.log": "c6d58e230fc6a1fe795c1c1e96102274356f1de73384e3aba27e587becc63d64",
+    "logs/testnet-e2e.log": "9c58ac6a56ba0157b5875f00ab4777792036063614d69e2248eca7c75d5ae4dc",
+    "logs/testnet-final-smoke.log": "f433ceda10a8678bece767aeaeed82b100bcfa15106967db66c471a380436ac7",
+    "logs/typecheck.log": "78f270080cee98adb04af380b791f89c07aa30d59e5bb984d7661ea0bef26b96",
+    "logs/unit.log": "a198b9ebe168678a0f7fd34905b28e0f183a11fb6a7808ab0bae2ea668c1f167"
+  },
+  "httpEntryChecks": {
+    "3150": 200,
+    "3160": 200
+  }
+}

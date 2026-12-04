@@ -1,0 +1,38 @@
+{
+  "kind": "S2-realtime-user-screenshot-and-readonly-check",
+  "recordedAtUtc": "2026-12-01T04:01:13.725323+00:00",
+  "parentEvidence": {
+    "path": "docs/qa/s2/realtime/delivery.json",
+    "sha256": "6790ae44d82d1bc52bbbdb3d0631401b03746503c15c02897299695ffd125504"
+  },
+  "previous158HashesUnchanged": true,
+  "confirmed": [
+    "new BTC canceled status",
+    "historical BTC fill quantity and fees",
+    "existing XYZ open status",
+    "two subscription acknowledgements visible"
+  ],
+  "pending": [
+    "location of cancel action and automatic update confirmation",
+    "LIVE after reconciliation",
+    "real disconnect recovery",
+    "XYZ fill/cancel/reduction full cycle"
+  ],
+  "assistantActivity": {
+    "infoReads": 4,
+    "walletRequests": 0,
+    "exchangeWrites": 0
+  },
+  "codeChanged": false,
+  "testsRerun": false,
+  "files": [
+    {
+      "path": "docs/qa/s2/realtime-user-acceptance/USER_ACCEPTANCE.md",
+      "sha256": "7e4b940f36c0af0ea09854c58bdf12279f0469f4e94de4f3491f6f3ce5ac5b56"
+    },
+    {
+      "path": "docs/qa/s2/realtime-user-acceptance/read-check-redacted.json",
+      "sha256": "b8524ef36aa8468467635f806ff25d3a3be65427dc1c0958f730d3ea7939c422"
+    }
+  ]
+}

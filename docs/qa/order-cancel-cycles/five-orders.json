@@ -1,0 +1,65 @@
+{
+  "scenario": {
+    "name": "five-orders",
+    "count": 5,
+    "reconnect": false
+  },
+  "synthetic": true,
+  "budgetReset": false,
+  "clockAccelerated": false,
+  "delayMs": 250,
+  "samples": [
+    {
+      "index": 1,
+      "previewMs": 833,
+      "submittedMs": 807
+    },
+    {
+      "index": 2,
+      "previewMs": 57,
+      "submittedMs": 809
+    },
+    {
+      "index": 3,
+      "previewMs": 54,
+      "submittedMs": 822
+    },
+    {
+      "index": 4,
+      "previewMs": 61,
+      "submittedMs": 828
+    },
+    {
+      "index": 5,
+      "previewMs": 79,
+      "submittedMs": 820
+    }
+  ],
+  "reads": {
+    "metaAndAssetCtxs": 1,
+    "l2Book": 8,
+    "candleSnapshot": 1,
+    "recentTrades": 1,
+    "perpDexs": 1,
+    "meta": 2,
+    "spotMeta": 1,
+    "frontendOpenOrders": 8,
+    "clearinghouseState": 7,
+    "userAbstraction": 7,
+    "spotClearinghouseState": 7,
+    "userRateLimit": 1,
+    "extraAgents": 7,
+    "activeAssetData": 6,
+    "userFees": 6,
+    "orderStatus": 6
+  },
+  "writes": [
+    "approveAgent",
+    "order",
+    "order",
+    "order",
+    "order",
+    "order",
+    "cancel"
+  ]
+}

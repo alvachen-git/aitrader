@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "runId": "2026-11-29T11-24-06-729Z-f1aeca08",
+  "kind": "live-public-mainnet",
+  "workPackage": "S1-02",
+  "nodeVersion": "v24.22.3",
+  "collector": "scripts/capture-public.ts",
+  "completedAtUtc": "2026-11-29T11:24:11.089Z",
+  "expectedRequests": 15,
+  "records": [
+    {
+      "file": "01-perpDexs.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "perpDexs"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:06.732Z",
+      "receivedAtUtc": "2026-11-29T11:24:07.643Z",
+      "status": 200,
+      "bytes": 22781,
+      "sha256": "c57d576a6ccbee7dde7b848551c5b3edbebb5a7bde78a56ce94eabc877c60d47",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "02-meta.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "meta",
+        "dex": "xyz"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:07.648Z",
+      "receivedAtUtc": "2026-11-29T11:24:07.912Z",
+      "status": 200,
+      "bytes": 31557,
+      "sha256": "9f0fa7a902a02f49ab36c7d12226b120b721e8bdd1de2499872ca3ee0157f991",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "03-metaAndAssetCtxs.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "metaAndAssetCtxs",
+        "dex": "xyz"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:07.919Z",
+      "receivedAtUtc": "2026-11-29T11:24:08.352Z",
+      "status": 200,
+      "bytes": 66232,
+      "sha256": "7954b6dfc1b7f314b0a462f0ea2d81e4374b472ddc1908d67b37c5de57fac1fe",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "04-spotMeta.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "spotMeta"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:08.367Z",
+      "receivedAtUtc": "2026-11-29T11:24:08.853Z",
+      "status": 200,
+      "bytes": 144928,
+      "sha256": "03637d9015575bd1bfdc498b5693ad5a1dd7423e8610bea8823ba7f80ac657ab",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "05-perpsAtOpenInterestCap.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "perpsAtOpenInterestCap",
+        "dex": "xyz"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:08.879Z",
+      "receivedAtUtc": "2026-11-29T11:24:09.034Z",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "06-perpDexStatus.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "perpDexStatus",
+        "dex": "xyz"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:09.036Z",
+      "receivedAtUtc": "2026-11-29T11:24:09.207Z",
+      "status": 200,
+      "bytes": 43,
+      "sha256": "4d568b1f82125f1400822af83e10c376bf2e524b4b8ba14a3a7f2467dcf017c0",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "07-l2Book.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:NVDA"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:09.209Z",
+      "receivedAtUtc": "2026-11-29T11:24:09.352Z",
+      "status": 200,
+      "bytes": 1494,
+      "sha256": "932773817aa8fabc1ebd3a8272b04f72228634ce6aa88e14df962ae57e312d8a",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "08-recentTrades.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "recentTrades",
+        "coin": "xyz:NVDA"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:09.356Z",
+      "receivedAtUtc": "2026-11-29T11:24:09.511Z",
+      "status": 200,
+      "bytes": 2773,
+      "sha256": "c4951fef7f572eef09c748b9dc9f283db7c88eee60adce4e5f642d61f2cde178",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "09-candleSnapshot.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "xyz:NVDA",
+          "interval": "1m",
+          "startTime": 1795950246731,
+          "endTime": 1795951446731
+        }
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:09.516Z",
+      "receivedAtUtc": "2026-11-29T11:24:09.730Z",
+      "status": 200,
+      "bytes": 2671,
+      "sha256": "46aca5e8e12b901a7a8f04aadeafb076eb4c9a505653f26fdaa0ddd901676aa6",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "10-l2Book.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:TSLA"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:09.732Z",
+      "receivedAtUtc": "2026-11-29T11:24:09.877Z",
+      "status": 200,
+      "bytes": 1466,
+      "sha256": "5852142d627c29934c0711b2706cae3176dbb494e0735f58fad27b1250aaabbe",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "11-recentTrades.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "recentTrades",
+        "coin": "xyz:TSLA"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:09.879Z",
+      "receivedAtUtc": "2026-11-29T11:24:10.392Z",
+      "status": 200,
+      "bytes": 2769,
+      "sha256": "731fdb0f4075cd87e0b4d5b3ff414fa0f5f421b623a3d81722787604a15fa8ee",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "12-candleSnapshot.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "xyz:TSLA",
+          "interval": "1m",
+          "startTime": 1795950246731,
+          "endTime": 1795951446731
+        }
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:10.393Z",
+      "receivedAtUtc": "2026-11-29T11:24:10.548Z",
+      "status": 200,
+      "bytes": 2635,
+      "sha256": "c2579da39e8cb9b53925527c69b9ad45213d222710fcfea5791780bdfff35c84",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "13-l2Book.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:AMD"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:10.550Z",
+      "receivedAtUtc": "2026-11-29T11:24:10.778Z",
+      "status": 200,
+      "bytes": 1448,
+      "sha256": "cbe1866e392be37a5eb5c7de3270138b2e596e5545b6e0f62ce7c67d17a34ab7",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "14-recentTrades.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "recentTrades",
+        "coin": "xyz:AMD"
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:10.779Z",
+      "receivedAtUtc": "2026-11-29T11:24:10.932Z",
+      "status": 200,
+      "bytes": 2754,
+      "sha256": "3285338e5849e0d9f4b64fe4977100576a32a427baaf7d45bb4e0d403c61f786",
+      "redaction": "none; public market response, never an account query"
+    },
+    {
+      "file": "15-candleSnapshot.json",
+      "origin": "live-public-mainnet",
+      "network": "mainnet",
+      "request": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "xyz:AMD",
+          "interval": "1m",
+          "startTime": 1795950246731,
+          "endTime": 1795951446731
+        }
+      },
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "startedAtUtc": "2026-11-29T11:24:10.934Z",
+      "receivedAtUtc": "2026-11-29T11:24:11.087Z",
+      "status": 200,
+      "bytes": 2474,
+      "sha256": "fae748b4efda576d07d7239282ee2a03c60e84fe603cff13fac65a658bfd15a8",
+      "redaction": "none; public market response, never an account query"
+    }
+  ],
+  "failures": [],
+  "limits": "Single HTTP sampling run. No WS, wallet, account, stability or trading acceptance."
+}

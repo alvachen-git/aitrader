@@ -1,0 +1,68 @@
+{
+  "kind": "user-reported-post-fix-sync-confirmation",
+  "receivedDate": "2026-11-30",
+  "recordedAtUtc": "2026-11-30T09:57:43.470993+00:00",
+  "clientTimeZone": "Asia/Shanghai",
+  "testTime": null,
+  "source": "User reply to pending confirmation question in this project chat",
+  "question": "修复已写入本地项目。请刷新 http://127.0.0.1:3000/account，重新只读连接币安钱包，等待同步后回复：是否显示 LIVE、确认是否达到 6/6、INVALID_ACCOUNT_FRAME 是否消失？无需提供地址、金额或截图。",
+  "userReply": "是",
+  "result": "USER_REPORTED_PASS",
+  "scope": "Binance Wallet Unified account synchronization after acknowledgement parser fix",
+  "confirmed": {
+    "syncStatus": "LIVE",
+    "activeSubscriptions": 6,
+    "acknowledgedSubscriptions": 6,
+    "invalidAccountFrameErrorAbsent": true
+  },
+  "limitation": "User-performed synchronization retest; not developer-operated observation. No new financial comparison, other-wallet, lifecycle, hourly or cross-session acceptance is inferred.",
+  "previousChecks": {
+    "path": "docs/qa/s1-07/account-frame-fix/checks.json",
+    "sha256": "5abb269e517897735674e43f72fde3d2a63231c781bbba93c4708fa80c2f7f49",
+    "preserved": true
+  },
+  "previousDeliverySnapshot": {
+    "path": "docs/qa/s1-07/account-frame-fix/source-hashes.json",
+    "sha256": "ff2acacc6033f7416b9ebe140501997ad2f1b97f95ba1c5fafd521c221e3ed6b",
+    "preserved": true
+  },
+  "productionAndAutomatedEvidenceUnchanged": true,
+  "remainingAcceptance": [
+    "Standard wallet/raw mode/existing-item details",
+    "MetaMask/Rabby real-wallet evidence",
+    "Regular-session and weekend observations"
+  ],
+  "ac14": "NOT_RUN",
+  "ac29": "NOT_RUN",
+  "ac30": "NOT_RUN",
+  "documentationFiles": [
+    {
+      "path": "README.md",
+      "sha256": "d6f4ef72c19ce03006488fc942b60c07ea5fd732c1ddd7b103907213b98bf16c"
+    },
+    {
+      "path": "docs/API_CONTRACTS.md",
+      "sha256": "f8d85eb31b1377a3b0d4f106574abfe39b0ebbf41c1a4c90db96b852b96e5374"
+    },
+    {
+      "path": "docs/qa/s1-07/REPORT.md",
+      "sha256": "85a9204759ed5c983238736cccb0c83e9bb5eb25bac62247ac65dbc5b21141e3"
+    },
+    {
+      "path": "docs/qa/s1/acceptance-matrix.md",
+      "sha256": "44d64685c51c31577157627d08cf289ca9f59b8797e078ec29d3a3279c57a81e"
+    },
+    {
+      "path": "docs/qa/s1-07/account-checklist.md",
+      "sha256": "b7a61c0c6311fcd21f1b1477e030fb072ac1731db75f4defa520a5ca1c3cfdab"
+    },
+    {
+      "path": "docs/qa/s1-07/real-accounts.json",
+      "sha256": "83379e57ab9410549f2273d2f45695594f366a6e09e4071bd8e7cf62a5d95f6e"
+    },
+    {
+      "path": "docs/qa/s1-07/account-frame-fix/REPORT.md",
+      "sha256": "688b1d449582067693ce4c60c19c2eedd6280a144d47fa3c485593bfd8610320"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "budgetReset": false,
+  "visibilityInjected": true,
+  "samples": [
+    {
+      "reviewMs": 837,
+      "submittedMs": 808
+    },
+    {
+      "reviewMs": 62,
+      "submittedMs": 818
+    },
+    {
+      "reviewMs": 62,
+      "submittedMs": 808
+    }
+  ],
+  "hiddenRestRequests": 0,
+  "visibleResumed": true
+}

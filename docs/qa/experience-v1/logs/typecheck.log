@@ -1,0 +1,7 @@
+$ pnpm --filter @stockperp/web exec next typegen && pnpm --filter @stockperp/testnet-web exec next typegen && tsc --noEmit && pnpm --filter @stockperp/web typecheck && pnpm --filter @stockperp/testnet-web typecheck
+Generating route types...
+✓ Types generated successfully
+Generating route types...
+✓ Types generated successfully
+$ tsc --noEmit
+$ tsc --noEmit

@@ -1,0 +1,23 @@
+{
+  "observedAtUtc": "2026-11-30T12:52:08.699830+00:00",
+  "origin": "http://127.0.0.1:3150",
+  "route": "/wallet-check",
+  "buildId": "tIlQWdK-VX1hXH5J3cB8s",
+  "viewports": [1440, 390],
+  "horizontalOverflow": false,
+  "signDisabledBeforeConnect": true,
+  "realQrReady": true,
+  "cancelled": true,
+  "framesAfterCancel": 1,
+  "localStorageAfterCancel": 0,
+  "sessionStorageAfterCancel": 0,
+  "parentExternalHttp": [],
+  "realWalletSignatureRequested": false,
+  "realAccountConnected": false,
+  "exchangeRequests": 0,
+  "console": {
+    "errorCount": 1,
+    "warningCount": 1,
+    "detail": "one Binance click relay probe closed; QR still generated; native same-origin sandbox warning"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "kind": "zero-address-six-subscription-ack-probe",
+  "startedAtUtc": "2026-11-30T09:35:47.343Z",
+  "completedAtUtc": "2026-11-30T09:35:57.360Z",
+  "status": "ACKS_VERIFIED",
+  "subscriptions": [
+    {
+      "type": "clearinghouseState",
+      "user": "0x0000000000000000000000000000000000000000",
+      "dex": ""
+    },
+    {
+      "type": "clearinghouseState",
+      "user": "0x0000000000000000000000000000000000000000",
+      "dex": "xyz"
+    },
+    {
+      "type": "openOrders",
+      "user": "0x0000000000000000000000000000000000000000",
+      "dex": ""
+    },
+    {
+      "type": "openOrders",
+      "user": "0x0000000000000000000000000000000000000000",
+      "dex": "xyz"
+    },
+    {
+      "type": "activeAssetData",
+      "user": "0x0000000000000000000000000000000000000000",
+      "coin": "xyz:NVDA"
+    },
+    {
+      "type": "spotState",
+      "user": "0x0000000000000000000000000000000000000000",
+      "isPortfolioMargin": false
+    }
+  ],
+  "acknowledgedSubscriptions": 6,
+  "acks": [
+    {
+      "receivedAtUtc": "2026-11-30T09:35:47.966Z",
+      "message": {
+        "channel": "subscriptionResponse",
+        "data": {
+          "method": "subscribe",
+          "subscription": {
+            "type": "clearinghouseState",
+            "dex": "",
+            "user": "0x0000000000000000000000000000000000000000"
+          }
+        }
+      }
+    },
+    {
+      "receivedAtUtc": "2026-11-30T09:35:47.976Z",
+      "message": {
+        "channel": "subscriptionResponse",
+        "data": {
+          "method": "subscribe",
+          "subscription": {
+            "type": "clearinghouseState",
+            "dex": "xyz",
+            "user": "0x0000000000000000000000000000000000000000"
+          }
+        }
+      }
+    },
+    {
+      "receivedAtUtc": "2026-11-30T09:35:47.993Z",
+      "message": {
+        "channel": "subscriptionResponse",
+        "data": {
+          "method": "subscribe",
+          "subscription": {
+            "type": "openOrders",
+            "dex": "",
+            "user": "0x0000000000000000000000000000000000000000"
+          }
+        }
+      }
+    },
+    {
+      "receivedAtUtc": "2026-11-30T09:35:47.998Z",
+      "message": {
+        "channel": "subscriptionResponse",
+        "data": {
+          "method": "subscribe",
+          "subscription": {
+            "type": "openOrders",
+            "dex": "xyz",
+            "user": "0x0000000000000000000000000000000000000000"
+          }
+        }
+      }
+    },
+    {
+      "receivedAtUtc": "2026-11-30T09:35:48.010Z",
+      "message": {
+        "channel": "subscriptionResponse",
+        "data": {
+          "method": "subscribe",
+          "subscription": {
+            "type": "activeAssetData",
+            "user": "0x0000000000000000000000000000000000000000",
+            "coin": "xyz:NVDA"
+          }
+        }
+      }
+    },
+    {
+      "receivedAtUtc": "2026-11-30T09:35:48.021Z",
+      "message": {
+        "channel": "subscriptionResponse",
+        "data": {
+          "method": "subscribe",
+          "subscription": {
+            "type": "spotState",
+            "user": "0x0000000000000000000000000000000000000000",
+            "ignorePortfolioMargin": false
+          }
+        }
+      }
+    }
+  ],
+  "channels": {
+    "subscriptionResponse": 6,
+    "clearinghouseState": 6,
+    "openOrders": 6,
+    "activeAssetData": 3,
+    "spotState": 3
+  },
+  "errors": [],
+  "limitation": "Receipt compatibility only; no real-wallet or account-mode acceptance."
+}

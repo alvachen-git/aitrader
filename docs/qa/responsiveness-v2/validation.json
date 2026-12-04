@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-01T15:00:44.027607+00:00",
+  "scope": "local testnet implementation only",
+  "buildId": "4pxi332_IF2TJhDmW0sPO",
+  "checks": {
+    "unit": {
+      "passed": 745,
+      "files": 48,
+      "productionChangesAfterRun": "only final display CSS/static receipt copy; covered by final focused browsers"
+    },
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "format": "PASS for listed modified production and focused test files",
+    "boundaries": {
+      "result": "PASS",
+      "productionFiles": 100
+    },
+    "build": "PASS",
+    "browserFull": {
+      "passed": 101,
+      "failed": 1,
+      "total": 102,
+      "buildId": "DGIeqZB0O4gc1R3eMuYrX",
+      "failure": "old 3.5s slow-hint timing fixture crossed 3s hint + 1s timer boundary after faster preflight"
+    },
+    "browserFinal": {
+      "passed": 12,
+      "failed": 0,
+      "includes": "homepage, order experience, trade history, slow feedback; 6s slow response and early cancel/late open receipt race",
+      "completeSuiteRerunOnFinalBuild": false
+    }
+  },
+  "localSmoke": {
+    "url": "http://127.0.0.1:3150/trade",
+    "result": "PASS",
+    "historyTab": "visible; disconnected prompt correct",
+    "publicMarket": "LIVE",
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "walletConnected": false,
+    "screenshot": "output/playwright/responsiveness-v2/local-final-smoke.png"
+  },
+  "evidence": {
+    "benchmark": "fixed 200ms mock delays, BTC/NVDA 3 samples each; final display-only polish followed",
+    "publicProbe": "8 alternating read-only HTTP/WS l2Book pairs; Node, not order latency",
+    "historyScreenshot": "output/playwright/responsiveness-v2/order-history-desktop.png",
+    "mobileScreenshot": "output/playwright/responsiveness-v2/order-history-mobile.png",
+    "slowVideo": "output/playwright/responsiveness-v2/slow-actions.webm"
+  },
+  "notRun": [
+    "real wallet signature or orders",
+    "real signed WebSocket action to exchange",
+    "real external-client cancellation into this browser",
+    "bulk/multileg load tests",
+    "physical mobile acceptance",
+    "long soak on this build"
+  ],
+  "publication": {
+    "gitCommit": false,
+    "push": false,
+    "productionDeploy": false
+  },
+  "sha256": {
+    "apps/testnet-web/app/trade/page.tsx": "78b1f44b35f1524b9b6c883c399d002a290415a023fe501472d53a379bf61dd5",
+    "apps/testnet-web/app/trade/terminal.css": "ecef495690de2c5d1b7ed8bc4a9503dd7725a330fe564181004072292c1493d9",
+    "apps/testnet-web/components/terminal/order-history.tsx": "9fd534e026240fe479f974a6abfc3eeb54c83ccc04d2980d7ce849b90a789267",
+    "apps/testnet-web/components/terminal/operation-feedback.ts": "114fb8601749236546f860bffd58b5f3748817bcfb7d0432e7f3e7c4aac06301",
+    "apps/testnet-web/components/terminal/timing.ts": "0ef60af0677b14ee10f7dc92ac04940e222f67e6f43fd188a0c5050cc7999be4",
+    "packages/hyperliquid-testnet/src/order-history.ts": "5ce7123410b474b8e6b84f214350b9f09bb2cbf5928fa78f9567a71bcea56657",
+    "packages/hyperliquid-testnet/src/exchange-socket.ts": "761480a7de417dc16ac3debda2f79a09033c1177d9df776dbcf3ff7ce214a320",
+    "packages/hyperliquid-testnet/src/http.ts": "80dd4edd67a946dacb512bb41c89ea82df05de55cbef897b027358df86266efb",
+    "packages/hyperliquid-testnet/src/reader.ts": "84d2408bb1da2047142e7a059368b92bf04ede6a6a28280d4172d7265c40b040",
+    "packages/hyperliquid-testnet/src/trading.ts": "fb1f80743fc568fcb1fcaa5801e61c7fbcf41ed33e2e04e921b976ae6c0be427",
+    "packages/hyperliquid-testnet/src/trading-risk.ts": "2a5e1ff32237545f072c9ac700f23370ba12d9e985584573b234cb25d1768ddb",
+    "packages/hyperliquid-testnet/src/execution-stream.ts": "efd0192c3d3fa304e71dba9e563033bc5296c7b28fd75a583f94646e832169b5",
+    "packages/hyperliquid-testnet/src/index.ts": "2db49ea84a9f4c07c53b26d2adebf1a79e6891bc052cf64fc0f0746f8f5c06ec",
+    "scripts/lib/source-boundaries.ts": "ad27bf30bae2878d14c654a195c55e083d4d5d2709ce7a2958208f50eb376360",
+    "scripts/probe-execution-transport.ts": "f7cc181732d1633a110820d8de5701a23f98a86038cac83c1c7be900f31372d8",
+    "tests/helpers/trading.ts": "265b7d896a7748edccd255639bf794c7de2dcdae7025f83edf6b14703543e561",
+    "tests/e2e-testnet/order-experience.spec.ts": "0e56dea538216c715a90f61811189d24d4c76937c4037b8d4724e4707ab90663",
+    "tests/e2e-testnet/slow-feedback.spec.ts": "fc69db3644ebb927983eaf2e2d87e147fa0ba8d4ec71a8952f13b5f2c85d011d",
+    "tests/e2e-testnet/homepage.spec.ts": "5ae9b582dbe9573d39d3ee397bc3a1ea2a3f2b21a66596c1377731b97be8734a",
+    "tests/e2e-testnet/responsiveness.spec.ts": "d3a8fd0df9d24fdf9a993ddef8504c54b14a59e2211d655f1dd1c89e9ed012dc",
+    "tests/e2e-testnet/latency-benchmark.spec.ts": "872324e9430081123d9d3d3711025a2c055fea558fd91940b2ed33236c47beaa",
+    "tests/unit/execution-lane.test.ts": "201e756477df00345b5f930428c5737f9c1e9c4334f8fbbd497246a251214198",
+    "tests/unit/order-report-history.test.ts": "a0bb305d4b531658727490f5f3ac8aba3d7fadb1b0b850f223ddd097833a3e69",
+    "tests/unit/instrument-cache.test.ts": "79c4921c83e776ce7c5378c4c85cf70fd2941eb60864633eb440e44e7e3c4d0b"
+  }
+}

@@ -1,0 +1,49 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/sustained-orders.spec.ts
+[WebServer] (node:61432) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:61436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:61442) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:13:1 › continuous orders after reconnect retain real budgets and existing order history (22.7s)
+
+
+  1) [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:13:1 › continuous orders after reconnect retain real budgets and existing order history 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('trade-preview')
+    Expected: visible
+    Timeout: 4000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('trade-preview') with timeout 4000ms
+      - waiting for getByTestId('trade-preview')
+
+
+      35 |       const previewAt = Date.now();
+      36 |       await page.getByRole('button', { name: '核對並預覽', exact: true }).click();
+    > 37 |       await expect(page.getByTestId('trade-preview')).toBeVisible({ timeout: 4000 });
+         |                                                       ^
+      38 |       const previewMs = Date.now() - previewAt;
+      39 |       const submitAt = Date.now();
+      40 |       await page.getByRole('button', { name: '確認送出測試網訂單', exact: true }).click();
+        at /Users/alvachen/Documents/ChatGPT/hyperliqued/tests/e2e-testnet/sustained-orders.spec.ts:37:55
+
+    Error Context: test-results/testnet/sustained-orders-continuou-21aa1--and-existing-order-history-testnet-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/testnet/sustained-orders-continuou-21aa1--and-existing-order-history-testnet-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/testnet/sustained-orders-continuou-21aa1--and-existing-order-history-testnet-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [testnet-chromium] › tests/e2e-testnet/sustained-orders.spec.ts:13:1 › continuous orders after reconnect retain real budgets and existing order history 
+[ELIFECYCLE] Command failed with exit code 1.

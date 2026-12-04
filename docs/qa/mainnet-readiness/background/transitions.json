@@ -1,0 +1,58 @@
+[
+  {
+    "page": 1,
+    "coin": "BTC",
+    "startedAt": 1796284885190,
+    "endedAt": 1796284921870,
+    "phases": [
+      {
+        "at": 1796284885190,
+        "phase": "connecting",
+        "reason": "startup",
+        "visible": true
+      },
+      {
+        "at": 1796284885368,
+        "phase": "connecting",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796284886079,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      },
+      {
+        "at": 1796284886706,
+        "phase": "live",
+        "reason": "live",
+        "visible": false
+      },
+      {
+        "at": 1796284887227,
+        "phase": "paused",
+        "reason": "paused",
+        "visible": false
+      },
+      {
+        "at": 1796284918037,
+        "phase": "paused",
+        "reason": "paused",
+        "visible": true
+      },
+      {
+        "at": 1796284918090,
+        "phase": "degraded",
+        "reason": "subscriptions",
+        "visible": true
+      },
+      {
+        "at": 1796284918406,
+        "phase": "live",
+        "reason": "live",
+        "visible": true
+      }
+    ]
+  }
+]

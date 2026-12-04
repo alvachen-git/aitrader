@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "capturedAt": "2026-12-03T04:27:46.850Z",
+  "migrated": 500,
+  "newOrderIntents": 1501,
+  "cancellations": 600,
+  "uniqueRecords": 2601,
+  "backupPreserved": true,
+  "atomicRollback": true,
+  "localPrepareAndAbandonMs": {
+    "samples": 1500,
+    "p50": 0.7999997138977051,
+    "p95": 1.6000003814697266,
+    "p99": 2.700000286102295
+  },
+  "note": "Local Chromium IndexedDB operations only; not signed exchange throughput."
+}

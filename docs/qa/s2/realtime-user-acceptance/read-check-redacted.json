@@ -1,0 +1,40 @@
+{
+  "checkedAtUtc": "2026-12-01T03:59:53.698Z",
+  "network": "testnet",
+  "checks": [
+    {
+      "label": "new_btc_cancel",
+      "coin": "BTC",
+      "status": "canceled",
+      "oidMatchesScreenshot": true,
+      "coinMatchesScreenshot": true,
+      "statusMatchesScreenshot": true
+    },
+    {
+      "label": "historical_btc_fill",
+      "coin": "BTC",
+      "status": "filled",
+      "oidMatchesScreenshot": true,
+      "coinMatchesScreenshot": true,
+      "statusMatchesScreenshot": true,
+      "fillCountMatchesScreenshot": true,
+      "feeTokenMatchesScreenshot": true,
+      "feeTotalMatchesScreenshot": true,
+      "fillSizeMatchesScreenshot": true
+    },
+    {
+      "label": "existing_xyz_order",
+      "coin": "xyz:NVDA",
+      "status": "open",
+      "oidMatchesScreenshot": true,
+      "coinMatchesScreenshot": true,
+      "statusMatchesScreenshot": true
+    }
+  ],
+  "assistantActivity": {
+    "infoReads": 4,
+    "walletRequests": 0,
+    "exchangeWrites": 0
+  },
+  "privacy": "No address, order identifiers, amounts, signatures or raw account responses persisted."
+}

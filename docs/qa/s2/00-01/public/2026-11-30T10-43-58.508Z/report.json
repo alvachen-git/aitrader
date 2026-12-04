@@ -1,0 +1,218 @@
+{
+  "kind": "S2-00-01-public-testnet-probe",
+  "status": "PASS",
+  "startedAt": "2026-11-30T10:43:58.508Z",
+  "completedAt": "2026-11-30T10:44:02.182Z",
+  "environment": {
+    "network": "testnet",
+    "capability": "public_read_only",
+    "infoUrl": "https://api.hyperliquid-testnet.xyz/info"
+  },
+  "registryRevision": "ddcf4696a4a9bbb7f202d9279ebe69a76009c191d6ec02159a03dbca351fc613",
+  "markets": [
+    {
+      "reference": {
+        "key": {
+          "network": "testnet",
+          "dex": "",
+          "coin": "BTC"
+        },
+        "assetId": 3,
+        "revision": "ddcf4696a4a9bbb7f202d9279ebe69a76009c191d6ec02159a03dbca351fc613"
+      },
+      "szDecimals": 5,
+      "maxLeverage": 40,
+      "marginTableId": 54,
+      "onlyIsolated": false,
+      "marginMode": "default",
+      "isDelisted": false,
+      "collateral": {
+        "index": 0,
+        "name": "USDC",
+        "tokenId": "0xeb62eee3685fc4c43992febcd9e75443"
+      }
+    },
+    {
+      "reference": {
+        "key": {
+          "network": "testnet",
+          "dex": "xyz",
+          "coin": "xyz:TSLA"
+        },
+        "assetId": 750001,
+        "revision": "ddcf4696a4a9bbb7f202d9279ebe69a76009c191d6ec02159a03dbca351fc613"
+      },
+      "szDecimals": 3,
+      "maxLeverage": 10,
+      "marginTableId": 10,
+      "onlyIsolated": false,
+      "marginMode": "default",
+      "isDelisted": false,
+      "collateral": {
+        "index": 0,
+        "name": "USDC",
+        "tokenId": "0xeb62eee3685fc4c43992febcd9e75443"
+      }
+    },
+    {
+      "reference": {
+        "key": {
+          "network": "testnet",
+          "dex": "xyz",
+          "coin": "xyz:NVDA"
+        },
+        "assetId": 750002,
+        "revision": "ddcf4696a4a9bbb7f202d9279ebe69a76009c191d6ec02159a03dbca351fc613"
+      },
+      "szDecimals": 3,
+      "maxLeverage": 20,
+      "marginTableId": 20,
+      "onlyIsolated": false,
+      "marginMode": "default",
+      "isDelisted": false,
+      "collateral": {
+        "index": 0,
+        "name": "USDC",
+        "tokenId": "0xeb62eee3685fc4c43992febcd9e75443"
+      }
+    },
+    {
+      "reference": {
+        "key": {
+          "network": "testnet",
+          "dex": "xyz",
+          "coin": "xyz:AMD"
+        },
+        "assetId": 750014,
+        "revision": "ddcf4696a4a9bbb7f202d9279ebe69a76009c191d6ec02159a03dbca351fc613"
+      },
+      "szDecimals": 3,
+      "maxLeverage": 10,
+      "marginTableId": 10,
+      "onlyIsolated": true,
+      "marginMode": "noCross",
+      "isDelisted": false,
+      "collateral": {
+        "index": 0,
+        "name": "USDC",
+        "tokenId": "0xeb62eee3685fc4c43992febcd9e75443"
+      }
+    }
+  ],
+  "books": [
+    {
+      "coin": "BTC",
+      "receivedAtMs": 1796035441300,
+      "sourceAtMs": 1796035440072,
+      "sides": [
+        20,
+        20
+      ]
+    },
+    {
+      "coin": "xyz:TSLA",
+      "receivedAtMs": 1796035441517,
+      "sourceAtMs": 1796035441094,
+      "sides": [
+        4,
+        0
+      ]
+    },
+    {
+      "coin": "xyz:NVDA",
+      "receivedAtMs": 1796035441662,
+      "sourceAtMs": 1796035441198,
+      "sides": [
+        4,
+        2
+      ]
+    },
+    {
+      "coin": "xyz:AMD",
+      "receivedAtMs": 1796035442169,
+      "sourceAtMs": 1796035441198,
+      "sides": [
+        0,
+        1
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "response-1.json",
+      "request": {
+        "type": "perpDexs"
+      },
+      "bytes": 213580,
+      "sha256": "5dadf9d0c0e6476e6db26d210ab36d817579540eb6ed803ac3b37eac63361d1f"
+    },
+    {
+      "file": "response-2.json",
+      "request": {
+        "type": "meta",
+        "dex": ""
+      },
+      "bytes": 30874,
+      "sha256": "6126cfa29f5eb01e512c3d8bee8336ddf2068f5ffe6b81d07254e8b038f824ee"
+    },
+    {
+      "file": "response-3.json",
+      "request": {
+        "type": "meta",
+        "dex": "xyz"
+      },
+      "bytes": 23266,
+      "sha256": "faff0df7786b54dc3429b9124ca573f2c2f811d4deb2b8da6990de4b22d63522"
+    },
+    {
+      "file": "response-4.json",
+      "request": {
+        "type": "spotMeta"
+      },
+      "bytes": 738693,
+      "sha256": "79e89fc56983e8fcb899ba35ad7e9228a3ef4c444ac7d43b75c45189ffdde458"
+    },
+    {
+      "file": "response-5.json",
+      "request": {
+        "type": "l2Book",
+        "coin": "BTC"
+      },
+      "bytes": 3998,
+      "sha256": "1f195d6937a70a98a127a758397d6d67ca02b6a90b09d9e5626a064b7cf59b25"
+    },
+    {
+      "file": "response-6.json",
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:TSLA"
+      },
+      "bytes": 680,
+      "sha256": "b62ee4c0913e7a53637f39e98616a051effaa4fa943f9de5e53a7c8c54a7e550"
+    },
+    {
+      "file": "response-7.json",
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:NVDA"
+      },
+      "bytes": 860,
+      "sha256": "6234adc71f3a4816172a56e487897e9e8043f921a18c5df4a1d9b4f085a34415"
+    },
+    {
+      "file": "response-8.json",
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:AMD"
+      },
+      "bytes": 416,
+      "sha256": "fa2b0b3585e6e27d7b05cea8ff5e5bc58362344bd72ebf999da3070a1ea6c6d3"
+    }
+  ],
+  "publicRequests": 8,
+  "accountQueries": 0,
+  "walletCalls": 0,
+  "exchangeRequests": 0,
+  "bodyFormat": "Validated parsed JSON snapshots, reserialized here; not original HTTP bytes.",
+  "limitations": "Single public observation. Not trading or signing acceptance."
+}

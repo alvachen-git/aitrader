@@ -1,0 +1,9 @@
+{
+  "recordedAtUtc": "2026-11-30T12:11:01.238Z",
+  "phase": "unknown",
+  "intentId": "intent_8375a5c4510017fd87c1cf7ae31660c0",
+  "nonce": "1796040432389",
+  "pending": "1",
+  "text": "本地意圖記錄結果未知 · 只查詢，不重發意圖 IDintent_8375a5c4510017fd87c1cf7ae31660c0cloid0xa9d4572c10d802b24ed4df244e74ffb9nonce1796040432389已確認成交量 / 原數量0 / 1去重後成交筆數0核對結果UNKNOWN_OID_NOT_PROOF執行模擬恢復查詢",
+  "externalRequests": []
+}

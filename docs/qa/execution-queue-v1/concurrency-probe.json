@@ -1,0 +1,94 @@
+{
+  "synthetic": true,
+  "capturedAt": "2026-12-03T04:27:39.553Z",
+  "scenario": "Two HTTP order receipts held while a later queued order is removed and a cancellation completes",
+  "cancelVisibleMs": 127,
+  "orderWrites": 3,
+  "cancelWrites": 1,
+  "timings": [
+    {
+      "name": "stockperp.submit.feedback",
+      "ms": 29.899999618530273
+    },
+    {
+      "name": "stockperp.submit.receipt",
+      "ms": 63.200000286102295
+    },
+    {
+      "name": "stockperp.submit.queue",
+      "ms": 24.40000009536743
+    },
+    {
+      "name": "stockperp.submit.preflight",
+      "ms": 20.90000009536743
+    },
+    {
+      "name": "stockperp.submit.signing",
+      "ms": 5.199999809265137
+    },
+    {
+      "name": "stockperp.submit.exchange",
+      "ms": 7.600000381469727
+    },
+    {
+      "name": "stockperp.submit.queue",
+      "ms": 26
+    },
+    {
+      "name": "stockperp.submit.feedback",
+      "ms": 30.399999618530273
+    },
+    {
+      "name": "stockperp.submit.preflight",
+      "ms": 46.5
+    },
+    {
+      "name": "stockperp.submit.signing",
+      "ms": 7.599999904632568
+    },
+    {
+      "name": "stockperp.submit.queue",
+      "ms": 18.59999990463257
+    },
+    {
+      "name": "stockperp.submit.feedback",
+      "ms": 33.299999713897705
+    },
+    {
+      "name": "stockperp.submit.preflight",
+      "ms": 34
+    },
+    {
+      "name": "stockperp.submit.signing",
+      "ms": 2.799999713897705
+    },
+    {
+      "name": "stockperp.submit.feedback",
+      "ms": 29.90000009536743
+    },
+    {
+      "name": "stockperp.cancel.queue",
+      "ms": 20.40000009536743
+    },
+    {
+      "name": "stockperp.cancel.feedback",
+      "ms": 34.90000009536743
+    },
+    {
+      "name": "stockperp.cancel.preflight",
+      "ms": 24.600000381469727
+    },
+    {
+      "name": "stockperp.cancel.signing",
+      "ms": 4.299999713897705
+    },
+    {
+      "name": "stockperp.cancel.exchange",
+      "ms": 5.800000190734863
+    },
+    {
+      "name": "stockperp.cancel.status",
+      "ms": 11.400000095367432
+    }
+  ]
+}

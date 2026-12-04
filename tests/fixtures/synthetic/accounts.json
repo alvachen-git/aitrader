@@ -1,0 +1,110 @@
+{
+  "kind": "synthetic",
+  "description": "Invented addresses and balances for S1-04 fault tests; not mainnet evidence.",
+  "user": "0x1111111111111111111111111111111111111111",
+  "otherUser": "0x2222222222222222222222222222222222222222",
+  "standardMode": "disabled",
+  "unifiedMode": "unifiedAccount",
+  "spot": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "1234.5",
+        "hold": "12.5",
+        "entryNtl": "0"
+      },
+      {
+        "coin": "USDT",
+        "token": 268,
+        "total": "77",
+        "hold": "0",
+        "entryNtl": "0"
+      }
+    ]
+  },
+  "native": {
+    "assetPositions": [
+      {
+        "type": "oneWay",
+        "position": {
+          "coin": "BTC",
+          "szi": "2",
+          "entryPx": "100",
+          "unrealizedPnl": "5",
+          "marginUsed": "20",
+          "liquidationPx": null,
+          "leverage": {
+            "type": "isolated",
+            "value": 10
+          }
+        }
+      }
+    ],
+    "marginSummary": {
+      "accountValue": "100",
+      "totalNtlPos": "200",
+      "totalRawUsd": "100",
+      "totalMarginUsed": "20"
+    },
+    "withdrawable": "100",
+    "time": 1795956000000
+  },
+  "xyz": {
+    "assetPositions": [
+      {
+        "type": "oneWay",
+        "position": {
+          "coin": "xyz:NVDA",
+          "szi": "2",
+          "entryPx": "100",
+          "unrealizedPnl": "5",
+          "marginUsed": "20",
+          "liquidationPx": null,
+          "leverage": {
+            "type": "isolated",
+            "value": 10
+          }
+        }
+      }
+    ],
+    "marginSummary": {
+      "accountValue": "200",
+      "totalNtlPos": "200",
+      "totalRawUsd": "200",
+      "totalMarginUsed": "20"
+    },
+    "withdrawable": "200",
+    "time": 1795956000000
+  },
+  "nativeOrders": [],
+  "xyzOrders": [
+    {
+      "coin": "xyz:NVDA",
+      "oid": 12345,
+      "side": "B",
+      "limitPx": "99",
+      "sz": "3",
+      "timestamp": 1795956000000,
+      "origSz": "3",
+      "isTrigger": true,
+      "isPositionTpsl": false,
+      "reduceOnly": true,
+      "orderType": "Stop Limit",
+      "triggerCondition": "Price above 100",
+      "triggerPx": "100"
+    }
+  ],
+  "limits": {
+    "user": "0x1111111111111111111111111111111111111111",
+    "coin": "xyz:NVDA",
+    "leverage": {
+      "type": "isolated",
+      "value": 10,
+      "rawUsd": "20"
+    },
+    "maxTradeSzs": ["2", "3"],
+    "availableToTrade": ["40", "60"],
+    "markPx": "101"
+  }
+}

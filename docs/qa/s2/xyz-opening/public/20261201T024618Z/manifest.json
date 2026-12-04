@@ -1,0 +1,94 @@
+{
+  "network": "testnet",
+  "endpoint": "https://api.hyperliquid-testnet.xyz/info",
+  "format": "raw HTTP response bytes",
+  "requests": [
+    {
+      "request": {
+        "type": "perpDexs"
+      },
+      "startedAtUtc": "2026-12-01T02:46:18.036257+00:00",
+      "receivedAtUtc": "2026-12-01T02:46:18.631405+00:00",
+      "file": "00-perpDexs.json",
+      "bytes": 131250,
+      "sha256": "70c5be62ad3d78e5f78d6d791ec46c645070f9e310ff38d64498f7239ddf358a"
+    },
+    {
+      "request": {
+        "type": "meta",
+        "dex": "xyz"
+      },
+      "startedAtUtc": "2026-12-01T02:46:18.037870+00:00",
+      "receivedAtUtc": "2026-12-01T02:46:18.356507+00:00",
+      "file": "01-meta.json",
+      "bytes": 15552,
+      "sha256": "ad47fc5a2a31bb8cf6cca01a30e712ac7f381458d03b9228ee4b21964acd97c9"
+    },
+    {
+      "request": {
+        "type": "metaAndAssetCtxs",
+        "dex": "xyz"
+      },
+      "startedAtUtc": "2026-12-01T02:46:18.038314+00:00",
+      "receivedAtUtc": "2026-12-01T02:46:18.533067+00:00",
+      "file": "02-metaAndAssetCtxs.json",
+      "bytes": 28130,
+      "sha256": "b4007abce2b1f8485862ca49d3ac68b76f8f38301888dd686b3ab5c61639288d"
+    },
+    {
+      "request": {
+        "type": "perpDexLimits",
+        "dex": "xyz"
+      },
+      "startedAtUtc": "2026-12-01T02:46:18.038560+00:00",
+      "receivedAtUtc": "2026-12-01T02:46:18.257307+00:00",
+      "file": "03-perpDexLimits.json",
+      "bytes": 1963,
+      "sha256": "15d176edb70ff614c2ee71e083082943de8f50253331306cf5b320033ecac307"
+    },
+    {
+      "request": {
+        "type": "perpsAtOpenInterestCap",
+        "dex": "xyz"
+      },
+      "startedAtUtc": "2026-12-01T02:46:18.257358+00:00",
+      "receivedAtUtc": "2026-12-01T02:46:18.512667+00:00",
+      "file": "04-perpsAtOpenInterestCap.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:NVDA"
+      },
+      "startedAtUtc": "2026-12-01T02:46:18.356627+00:00",
+      "receivedAtUtc": "2026-12-01T02:46:18.605635+00:00",
+      "file": "05-l2Book.json",
+      "bytes": 221,
+      "sha256": "51e201a222177ce6883807cf16e3a67a0c9fa9d433e9b5ae3a6b27f71ab5bfee"
+    },
+    {
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:TSLA"
+      },
+      "startedAtUtc": "2026-12-01T02:46:18.512704+00:00",
+      "receivedAtUtc": "2026-12-01T02:46:18.687427+00:00",
+      "file": "06-l2Book.json",
+      "bytes": 155,
+      "sha256": "55a48a3653eb8e6be98d35fdc27fbf9eb02f614a361e23234ce9bec80acc352d"
+    },
+    {
+      "request": {
+        "type": "l2Book",
+        "coin": "xyz:AMD"
+      },
+      "startedAtUtc": "2026-12-01T02:46:18.533255+00:00",
+      "receivedAtUtc": "2026-12-01T02:46:18.747752+00:00",
+      "file": "07-l2Book.json",
+      "bytes": 56,
+      "sha256": "7177f6860c522d89b9ff19361c86de968a7c15fc748e337c6b440e40256179fc"
+    }
+  ]
+}

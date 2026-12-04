@@ -1,0 +1,24 @@
+$ playwright test --config playwright.testnet.config.ts tests/e2e-testnet/trading.spec.ts
+[WebServer] (node:20828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:20853) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 12 tests using 1 worker
+
+(node:20883) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:28:3 › signed session, order, cancel, filled reduction and persistence 1440px (2.3s)
+  ✓   2 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:28:3 › signed session, order, cancel, filled reduction and persistence 390px (1.9s)
+  ✓   3 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:75:1 › lost response recovers across refresh without resending or retaining the session key (874ms)
+  ✓   4 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:91:1 › unknownOid remains unresolved and blocks duplicate new orders after reauthorization (1.3s)
+  ✓   5 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:109:1 › partial fills survive recovery, duplicate fill replay and cancellation (1.1s)
+  ✓   6 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:125:1 › wallet refusal and inadequate funds do not submit orders (557ms)
+  ✓   7 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:140:1 › unsupported stock opening, excessive size, stale preview, mainnet CSP and no automatic trade (1.1s)
+  ✓   8 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:176:1 › Binance App encrypted relay approves session on chain 1 and places a test order (6.1s)
+  ✓   9 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:197:1 › storage failure blocks sending; changed wallet invalidates ready session (665ms)
+  ✓  10 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:220:1 › cross-tab account lock prevents order dispatch while another tab operation is active (643ms)
+  ✓  11 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:243:3 › one-sided BTC book explains the applicable restriction without sending (456ms)
+  ✓  12 [testnet-chromium] › tests/e2e-testnet/trading.spec.ts:243:3 › one-sided xyz:TSLA book explains the applicable restriction without sending (425ms)
+
+  12 passed (21.7s)

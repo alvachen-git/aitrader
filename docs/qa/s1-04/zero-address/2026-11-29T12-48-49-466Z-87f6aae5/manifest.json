@@ -1,0 +1,62 @@
+{
+  "kind": "documented-zero-address-probe",
+  "sourceFiles": [
+    {
+      "path": "scripts/probe-zero-account.ts",
+      "sha256": "863e4aba3c295170c5f8f0863e302396377f1182dcc9df100ea63f66e0abad8e"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/schema.ts",
+      "sha256": "204c910c63e3fdce1cfbf9acbd227c1441339912a82ef7da402a59b4c75c3f1e"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/reader.ts",
+      "sha256": "3d963b7eb47d4fcef2d133117c43214ab93e122136216f46f1aec4f5b26429e6"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/protocol.ts",
+      "sha256": "8be5423c039ff7ffcc0daccd7187f324c17ee0df1ec7babbc435114a5446a405"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/account/session.ts",
+      "sha256": "d71df18e815b5e9457db82b14618cdd42f18858c5353cc6c2610efc1103314dc"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/s1-reader.ts",
+      "sha256": "b9baed56394aae6d45dce851dd572c6414357355e8ce67e2b308d6b32f2fadec"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/read-scheduler.ts",
+      "sha256": "fbce1c36d72fbf5ab49616e722e166923fb1290faa28797ef5cfdff526b7c491"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/socket.ts",
+      "sha256": "10291b94aaf2b39f75ac491c68fadd8e4d7b6427ad0548bcd7d35f99e64476d5"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/quotes/backoff.ts",
+      "sha256": "0b1fe5dd46a406738ecd42608142f59206012a2e360c3c1fa838bc1890de31e7"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/http.ts",
+      "sha256": "63b20203669ad54d6e307f852cc9840982a9235cf0de95f4fe72a72b243c9a96"
+    },
+    {
+      "path": "packages/hyperliquid-adapter/src/policy.ts",
+      "sha256": "aa9d989fd28ea4642596f7e72fa955d5a8deb934c90ec0c1a23eebe8f3433066"
+    }
+  ],
+  "network": "mainnet",
+  "startedAtUtc": "2026-11-29T12:48:49.470Z",
+  "completedAtUtc": "2026-11-29T12:49:09.478Z",
+  "address": "0x0000000000000000000000000000000000000000",
+  "endpoints": [
+    "https://api.hyperliquid.xyz/info",
+    "wss://api.hyperliquid.xyz/ws"
+  ],
+  "file": "events.ndjson",
+  "bytes": 75778,
+  "sha256": "4cd0c2b53a4f2d3e76c8ae982569b4118a87e2d89b94f48dc56c6a9672d9f56d",
+  "scope": "Documented zero-address shape probe only; zero address is not assumed empty; not a real wallet, Standard or Unified account acceptance.",
+  "result": "OBSERVED"
+}

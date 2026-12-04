@@ -1,0 +1,167 @@
+{
+  "kind": "S2-04-chain-mismatch-fix",
+  "recordedAtUtc": "2026-11-30T13:05:35.885573+00:00",
+  "buildId": "TK0uAXrNi3CJnrjFcrj_2",
+  "checks": {
+    "unitContract": 621,
+    "unitFiles": 32,
+    "newRegressions": 12,
+    "browser": 31,
+    "browserSeconds": 30.8,
+    "format": "PASS",
+    "lint": "PASS",
+    "typecheck": "PASS both apps",
+    "boundaries": "PASS",
+    "build": "PASS"
+  },
+  "userEvidence": {
+    "source": "User screenshot 2026-11-30 20:58",
+    "wallet": "Binance extension",
+    "currentNetwork": "BNB Smart Chain",
+    "observed": "Old WalletCheck chain 1337 was blocked; confirm disabled",
+    "actualL1Request": false,
+    "privateIdentifiersArchived": false
+  },
+  "integrity": {
+    "parentSha256": "743549f39d8a1b278a29a874b5cf436f1d034e7bb1cb807f3ad78cf0c234ba80",
+    "s1Unchanged": true,
+    "priorScreenshotsUnchanged": true,
+    "priorReportUnchanged": true
+  },
+  "manualBrowser": {
+    "route": "http://127.0.0.1:3150/wallet-check",
+    "width": 390,
+    "newHeading": true,
+    "signDisabledBeforeConnection": true,
+    "orderSigningUnavailableVisible": true,
+    "horizontalOverflow": false
+  },
+  "realWalletRetest": "NOT_RUN",
+  "realL1Signing": "UNRESOLVED",
+  "exchangeRequests": 0,
+  "scope": "Generic WalletCheck now matches active wallet chain. L1 remains 1337 and mismatch stops before signing RPC. No automatic chain switch or agent authorization.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "76c0ac72927bd7029f23c48dfde43bbc6dbc738683db679b79c79a232b40b76d"
+    },
+    {
+      "path": "StockPerp_S2_Testnet_Development_Plan.md",
+      "sha256": "a3f812dabe319b4a5beacbf786b93821c977f38ed0baa8ca530d3c70ead9d778"
+    },
+    {
+      "path": "apps/testnet-web/app/wallet-check/page.tsx",
+      "sha256": "73950bece11da5dc3682ea3ed2681303f8d1e3a39584b8bf4b2f39d3ea8d783d"
+    },
+    {
+      "path": "docs/S2_SIGNING.md",
+      "sha256": "6d70a46146c81c98276033776bfcda4b81e761769f574eb265bfb0e28553b2cf"
+    },
+    {
+      "path": "docs/qa/s2/04-chain-fix/REPORT.md",
+      "sha256": "2e4e5393836843f22cb2b006f82e1403631937fd961991562a2b06a91e7dd341"
+    },
+    {
+      "path": "docs/qa/s2/04-chain-fix/boundaries.txt",
+      "sha256": "02e5d194ebaa08cca771503c28afde21f6fe8706247e24eece0d70a50cfbaeda"
+    },
+    {
+      "path": "docs/qa/s2/04-chain-fix/browser-tests.txt",
+      "sha256": "1cc5ff2867ca7fb394cd15e514f9f5ccf6fa7d59011e5cb9d0cd24e5d2201155"
+    },
+    {
+      "path": "docs/qa/s2/04-chain-fix/build.txt",
+      "sha256": "c951105af750fd7de387bce403c7b2607d0807d5bc2daf8690247c3c9108c3c6"
+    },
+    {
+      "path": "docs/qa/s2/04-chain-fix/format.txt",
+      "sha256": "1d66faad74f5e8709353f7288592866bd3a9095da1174a916e7aa632949971e2"
+    },
+    {
+      "path": "docs/qa/s2/04-chain-fix/lint.txt",
+      "sha256": "960f1eb37ac4d28430af9bef2c98f32333254854ffde619330f53d373ce0f632"
+    },
+    {
+      "path": "docs/qa/s2/04-chain-fix/typecheck.txt",
+      "sha256": "6dbf4f2e988167ab6b801bfd6b94a829e8c7276e7504821cc0790a0c1ec993e6"
+    },
+    {
+      "path": "docs/qa/s2/04-chain-fix/unit-tests.txt",
+      "sha256": "b2b5a66a8f4137cbe8c539f10ef2dbb3d1fc7b4d5dbcb77243c829f1a4affed8"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/signer.ts",
+      "sha256": "5648c57bfe2eb899bb1ab8f3c12da2cfc65a61bde69d8c4f6f6adaa25a467537"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/wallet/typed-data.ts",
+      "sha256": "65ac1d7ac8499d84a8074ffe33aace38ec15d75f35570682f9476771ebb68115"
+    },
+    {
+      "path": "tests/e2e-testnet/draft.spec.ts",
+      "sha256": "e8a440e06ad00544e154501a02a44a966e26bf3b47fc6539d15c06a576859931"
+    },
+    {
+      "path": "tests/e2e-testnet/public.spec.ts",
+      "sha256": "04fc28f88a8fced755dbb4a767913af682a3c35d98faa3d1842543ce3ee55d56"
+    },
+    {
+      "path": "tests/e2e-testnet/recovery.spec.ts",
+      "sha256": "7b6fbaec9b11a3e976b4a2f2887db7a5169e450c423394502f20c1ca9611990b"
+    },
+    {
+      "path": "tests/e2e-testnet/signing.spec.ts",
+      "sha256": "ac146ed3e353cfca6c0ba0acacda99466d3eb0cd3bff742f6d0de8e60573eeef"
+    },
+    {
+      "path": "tests/helpers/binance-signing-relay.ts",
+      "sha256": "8fc2131f05777ff1ea4a0940c4e58e1f61dc403b9fb8a509513039a793c8ab12"
+    },
+    {
+      "path": "tests/helpers/signing.ts",
+      "sha256": "45c223518cbc26ccdb2b4c85a727ca0d18009d3b9ba0e6ad8373f8655701ea3e"
+    },
+    {
+      "path": "tests/unit/s2-signing.test.ts",
+      "sha256": "ed06f9c4b5747ce781eb3f4cd32d9de6486e4f1fef653ea0f204e58793c6da56"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "output/playwright/s2-04-chain-fix-baseline-desktop.png",
+      "sha256": "0db38859da5c72890b20a26c1f3e011b5d334164f2e2bf396be94a9731690952"
+    },
+    {
+      "path": "output/playwright/s2-04-chain-fix-baseline-mobile.png",
+      "sha256": "d5859ea8a314c47021498108f6811a092572806d9385f1c29327fdf3b535b157"
+    },
+    {
+      "path": "output/playwright/s2-04-chain-fix-draft-1440.png",
+      "sha256": "529642378a1a02390ebeac8a337866967ef28001a906bc7e7f6a04386cdaa7e1"
+    },
+    {
+      "path": "output/playwright/s2-04-chain-fix-draft-390.png",
+      "sha256": "6cf63f3b1e292258d1b0d5736d95bf80f44cbb65587feac2f7b8ffa01839a306"
+    },
+    {
+      "path": "output/playwright/s2-04-chain-fix-recovery-1440.png",
+      "sha256": "c879bfaff5592f6111411b9d642d835b5f476e7950b68681f5dfd8e9c210265f"
+    },
+    {
+      "path": "output/playwright/s2-04-chain-fix-recovery-390.png",
+      "sha256": "d64179a624ec78d0506557278b96cb37b1149ef30ab526c58882570352fb378c"
+    },
+    {
+      "path": "output/playwright/s2-04-chain-fix-signing-1440.png",
+      "sha256": "af7173e2293b19c9d135ab273ebb4974dcc872df576cff73721b419906c1d68d"
+    },
+    {
+      "path": "output/playwright/s2-04-chain-fix-signing-390.png",
+      "sha256": "b84c8911f3a9b25b43290683153891584276b6616b3983f6b17d215f98d0761e"
+    },
+    {
+      "path": "output/playwright/s2-04-chain-fix-signing-qr-390.png",
+      "sha256": "e958bc041c0f6ca37fcdadf0271c25119e75a0dd073706d531decfac92f327b7"
+    }
+  ]
+}

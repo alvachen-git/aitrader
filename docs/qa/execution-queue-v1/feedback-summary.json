@@ -1,0 +1,93 @@
+{
+  "synthetic": true,
+  "smallSample": true,
+  "viewports": {
+    "1440": {
+      "cpuRate": 1,
+      "measures": {
+        "review.visible": {
+          "n": 5,
+          "p50ms": 30.8,
+          "p95ms": 31.8,
+          "p99ms": 31.8
+        },
+        "submit.feedback": {
+          "n": 5,
+          "p50ms": 31.9,
+          "p95ms": 32.4,
+          "p99ms": 32.4
+        },
+        "cancel.feedback": {
+          "n": 5,
+          "p50ms": 31.8,
+          "p95ms": 32,
+          "p99ms": 32
+        },
+        "receipt.visible": {
+          "n": 15,
+          "p50ms": 8.6,
+          "p95ms": 34.8,
+          "p99ms": 34.8
+        }
+      }
+    },
+    "390": {
+      "cpuRate": 4,
+      "measures": {
+        "review.visible": {
+          "n": 5,
+          "p50ms": 26.8,
+          "p95ms": 28.6,
+          "p99ms": 28.6
+        },
+        "submit.feedback": {
+          "n": 5,
+          "p50ms": 27.5,
+          "p95ms": 30.5,
+          "p99ms": 30.5
+        },
+        "cancel.feedback": {
+          "n": 5,
+          "p50ms": 25.1,
+          "p95ms": 26.3,
+          "p99ms": 26.3
+        },
+        "receipt.visible": {
+          "n": 15,
+          "p50ms": 22,
+          "p95ms": 47.3,
+          "p99ms": 47.3
+        }
+      }
+    },
+    "320": {
+      "cpuRate": 4,
+      "measures": {
+        "review.visible": {
+          "n": 5,
+          "p50ms": 25.6,
+          "p95ms": 27.1,
+          "p99ms": 27.1
+        },
+        "submit.feedback": {
+          "n": 5,
+          "p50ms": 26,
+          "p95ms": 28.5,
+          "p99ms": 28.5
+        },
+        "cancel.feedback": {
+          "n": 5,
+          "p50ms": 26.5,
+          "p95ms": 28.3,
+          "p99ms": 28.3
+        },
+        "receipt.visible": {
+          "n": 15,
+          "p50ms": 23.9,
+          "p95ms": 43.4,
+          "p99ms": 43.4
+        }
+      }
+    }
+  }
+}

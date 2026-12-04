@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "theme": "deep-sea-blue",
+  "status": "user-selected-color-and-desktop-layout",
+  "source": "User attachment 截屏2026-12-01 下午1.37.17.png",
+  "reference": "references/approved-deep-sea-blue.png",
+  "sha256": "277a19173b95247420b305cb41d607830093646ce367f14505e81689ec42260d",
+  "selection": "用户：就用这个色系吧",
+  "prior_layout_selection": "顶部行情与大图表来自全景看盘台，右侧纵向交易面板来自曜石交易台",
+  "scope": "Design baseline only; no business application integration",
+  "taste_skill": "Rules consulted; not installed; automated scripts not run"
+}

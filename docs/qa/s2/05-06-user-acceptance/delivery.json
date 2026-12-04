@@ -1,0 +1,104 @@
+{
+  "kind": "S2-BTC-user-acceptance-and-opening-message-fix",
+  "recordedAtUtc": "2026-11-30T14:32:13.643071+00:00",
+  "buildId": "FH2QiRIte9X7LrkDCH69v",
+  "parentEvidence": {
+    "path": "docs/qa/s2/05-06-unified-funds-fix/delivery.json",
+    "sha256": "5edce2cfaf88707a84da0f029b74b81f4cef74a01b1a6e9324f4068ff905358b"
+  },
+  "checks": {
+    "unitContract": 649,
+    "unitFiles": 34,
+    "targetedBrowser": 12,
+    "newBrowser": 2,
+    "browserSeconds": 21.7,
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "sourceBoundaries": "PASS 78 production files",
+    "build": "PASS"
+  },
+  "userAcceptance": {
+    "BTC_limit_resting": "screenshot PASS",
+    "BTC_cancel": "screenshot and read-only orderStatus PASS",
+    "BTC_full_fill": "screenshot and read-only orderStatus PASS",
+    "BTC_position_display": "screenshot PASS",
+    "reduce_only": "NOT_RUN",
+    "stock_opening": "NOT_ENABLED"
+  },
+  "assistantActivity": {
+    "userInfoReads": 2,
+    "walletRequests": 0,
+    "exchangeWrites": 0
+  },
+  "priorReportsAndScreenshots": "UNCHANGED",
+  "files": [
+    {
+      "path": "StockPerp_S2_Testnet_Development_Plan.md",
+      "sha256": "c8b9fce5fc1875f11ada90204a6bb704f59838c9c41add6b08d069a2be39ff6a"
+    },
+    {
+      "path": "apps/testnet-web/app/trade/page.tsx",
+      "sha256": "c867ae06c5a89582f2afc90878d3121b24e7d80b7275da6b0033e6b3ae1eb76f"
+    },
+    {
+      "path": "docs/S2_TRADING.md",
+      "sha256": "d9b2aafb291ec0e7c88c8405c0c2982ad1ec1bbd95ab7ea7bfa823b1a5c1cb73"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/REPORT.md",
+      "sha256": "a8a86b0d6f44b4785f6491604177060da4613645a2c1d3f3e0e82fc44335c9cd"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/USER_ACCEPTANCE.md",
+      "sha256": "5b48495f2be1c08787ecdb9a1a1607ec3ac89c1f4fcb6fbf5b38adc702463b04"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/boundaries.log",
+      "sha256": "d6ff40e608bb9e3e8123c7d6f8a9dcfba71a09b7287f061a186a585be2cbd74f"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/browser.log",
+      "sha256": "404565de23182060d82dd1ac3461192d2f102cd71b716837d1990417ab7ca137"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/build.log",
+      "sha256": "000f95888350e2eebf74c83a80816b943c77a8b61e0ccf387be1136d901da066"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/lint.log",
+      "sha256": "960f1eb37ac4d28430af9bef2c98f32333254854ffde619330f53d373ce0f632"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/live-order-status.json",
+      "sha256": "8a87e18f3b0a4602adae38b63c55d828ff72597c1ad21d80cc47d1d00412e231"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/typecheck.log",
+      "sha256": "6dbf4f2e988167ab6b801bfd6b94a829e8c7276e7504821cc0790a0c1ec993e6"
+    },
+    {
+      "path": "docs/qa/s2/05-06-user-acceptance/unit.log",
+      "sha256": "ce790a83f4ae6b3bf4e67b4f964af7d71cfe567a2abcb819be7fd04075e1efd7"
+    },
+    {
+      "path": "output/playwright/s2-acceptance-trade-1440.png",
+      "sha256": "cb3b3cb266e29a3c02eadec45e89349382ba3cb8ab13f333472e5ce857039118"
+    },
+    {
+      "path": "output/playwright/s2-acceptance-trade-390.png",
+      "sha256": "f642e9b2d489b4d5e01d4dafa3e9029ace9524bbee88b343a0095a9c005d111e"
+    },
+    {
+      "path": "packages/hyperliquid-testnet/src/trading-risk.ts",
+      "sha256": "12eb96147146afc6321235afbab1e6de245b46ae53d2abb7ec743dee406a1990"
+    },
+    {
+      "path": "tests/e2e-testnet/trading.spec.ts",
+      "sha256": "a5469f0d42ffafe0a8de58f1fc7306a61b99843ca15f71017a96292adda7860c"
+    },
+    {
+      "path": "tests/helpers/trading.ts",
+      "sha256": "95ee43c56166c0759e1ef688f82d8eaba8660bbd34008bc6d9d7da2dbcdfe2d4"
+    }
+  ]
+}

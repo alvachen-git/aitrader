@@ -1,0 +1,164 @@
+{
+  "classification": "synthetic-offline-public-test-key-1-expired-2023",
+  "officialSource": "https://github.com/hyperliquid-dex/hyperliquid-python-sdk",
+  "versions": {
+    "hyperliquid-python-sdk": "0.23.0",
+    "eth-account": "0.13.7",
+    "eth-utils": "5.3.1",
+    "msgpack": "1.2.4"
+  },
+  "officialSigningSourceSha256": "938ec0a1f9611874b423ca946696e19a71d32d14709f521ea5d526f4398c0b85",
+  "vectors": [
+    {
+      "name": "btc-order",
+      "action": {
+        "type": "order",
+        "orders": [
+          {
+            "a": 0,
+            "b": true,
+            "p": "60000",
+            "s": "0.001",
+            "r": false,
+            "t": {
+              "limit": {
+                "tif": "Gtc"
+              }
+            },
+            "c": "0x0123456789abcdef0123456789abcdef"
+          }
+        ],
+        "grouping": "na"
+      },
+      "nonce": 1700000000000,
+      "expiresAfter": 1700000060000,
+      "connectionId": "0x144abceb2db55f49c5466f9c0f5e3807ee2538caaba2944d2a8db525d25d2bd4",
+      "digest": "0x94628ad03d066133eae1f7c9a55c41951039663490becb14e566eae910b6581a",
+      "mainnetDigest": "0x5e120b0f1cf865c14907dcd63607db63e7a6380adb16ceb4eb2f6b75ad78c854",
+      "signature": "0xcfd8a6addfa64c0289437c143c47a1fe2e13a9324ef33640f3d1097672ba5d885daca08ac4c2c0449c45b643d9c244980688ef1f37c3eee072a112a7d196731c1b",
+      "recoveredAddress": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "noExpiryConnectionId": "0xde2204b0b0be9fe50cdc176a85c6f020a0dc6fce8af30bf08cdf85ccec054433"
+    },
+    {
+      "name": "xyz-order",
+      "action": {
+        "type": "order",
+        "orders": [
+          {
+            "a": 750002,
+            "b": true,
+            "p": "160.25",
+            "s": "3.125",
+            "r": false,
+            "t": {
+              "limit": {
+                "tif": "Gtc"
+              }
+            },
+            "c": "0x0123456789abcdef0123456789abcdef"
+          }
+        ],
+        "grouping": "na"
+      },
+      "nonce": 1700000000000,
+      "expiresAfter": 1700000060000,
+      "connectionId": "0x79ab2b8d132fd3e8aab120729a1ddf39581b3a9f6ba79c13570ddfcb4ce255c2",
+      "digest": "0xc5c02fc1b5f8c7394909a64fe511ca74078880b984e436e110a92a48147c6adc",
+      "mainnetDigest": "0xd57480b5310679029d1eb6098ed1c7c687407a272432e2a0df174e385ca1f64a",
+      "signature": "0x37d738ecbd049b28dc459d4de4bdf4fd70fe1f58449360933cf48498d8e00e6a73be4bcf69cadd6f376034c68baf46931d62ba257bdb7cda88f3c997700ec4a61c",
+      "recoveredAddress": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "noExpiryConnectionId": "0x93ad34599eaaf465c26542a209e7068016023f2ebb0bde12715080f9f5caf4b3"
+    },
+    {
+      "name": "reduce-only",
+      "action": {
+        "type": "order",
+        "orders": [
+          {
+            "a": 750002,
+            "b": false,
+            "p": "160",
+            "s": "1",
+            "r": true,
+            "t": {
+              "limit": {
+                "tif": "Gtc"
+              }
+            },
+            "c": "0x0123456789abcdef0123456789abcdef"
+          }
+        ],
+        "grouping": "na"
+      },
+      "nonce": 1700000000000,
+      "expiresAfter": 1700000060000,
+      "connectionId": "0xe8fcb839a817fe48c0f792d475130465e6b05e60974c96ecd79870780e4e02ba",
+      "digest": "0x4f34e9122318b87361d8056142356c0de91dfb3aa54387d950e9624574e1927e",
+      "mainnetDigest": "0x899cc97fff01be2772724ab5ecae2fb05b91015d3138e5e577a94d412a056d65",
+      "signature": "0x29ed43f8581a3b3455ff7f1db9563004894ec40161c027c672fbb20ecfd43094107a0428f43f19fdd685dc8a0fc29ecb49ce65f5950fdbd8db83297a59e22e7e1c",
+      "recoveredAddress": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "noExpiryConnectionId": "0xe2b807b04e9615c6a78f8d52fe5632ae6bb44a7bbe84b01d2cc6306b1e9365be"
+    },
+    {
+      "name": "cancel-u64",
+      "action": {
+        "type": "cancel",
+        "cancels": [
+          {
+            "a": 750002,
+            "o": 620004671859
+          }
+        ]
+      },
+      "nonce": 1700000000000,
+      "expiresAfter": 1700000060000,
+      "connectionId": "0x6b02a6937c669f52e62bcaf82c3cb791b68cc1da4fe58bf955b088b247c50022",
+      "digest": "0x870848e49028cf903dd32d00d0ca6e0816746bafb1c557d9b25a4600eadc60a2",
+      "mainnetDigest": "0xdb045d5eeea129a647f9a56b4f315f983b4be08c0033091fbd446ddc5bd0bce0",
+      "signature": "0x6dc34f4344d542815dd5dc6eb06846e645d92b3c7495bb724dfaa75757fe03bc5e407b8e5154c3daba023604cec86d6140e03d467682fe2c5ed7f5cfd63886b51b",
+      "recoveredAddress": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "noExpiryConnectionId": "0x955b6d28ece85686162811831e5d643e6b3f3b2687e78b08c348a91135cf3fed"
+    },
+    {
+      "name": "cancel-f",
+      "action": {
+        "type": "cancel",
+        "cancels": [
+          {
+            "a": 0,
+            "o": 9007199254740991
+          }
+        ],
+        "f": true
+      },
+      "nonce": 1700000000000,
+      "expiresAfter": 1700000060000,
+      "connectionId": "0x1e59a6306729e4430abc5485c5dcd3845a24bb530c0db5a3b9e4b6982b319ca2",
+      "digest": "0x501e663e3108e5aeaf00bd0cd62f12f5576b26dc69212cfcf98a6e46f833cce9",
+      "mainnetDigest": "0xfee5e6c2a663256c8bd04ad8716168f9cf9c6e019908949d83e3b55defb38ae0",
+      "signature": "0x86445c9fc7fc418c2ad4f827bfd21ee2694fdea4a8d76a1fa0c802a8a1a41fab799fe024b029b6cebcd0e52208a03a242318f93e81cea9a1f6cda9b92fee124e1b",
+      "recoveredAddress": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "noExpiryConnectionId": "0x969d3147698583487b46a73abe7b6722c023a01b9b4356347edc285ffbc06899"
+    },
+    {
+      "name": "cancel-cloid",
+      "action": {
+        "type": "cancelByCloid",
+        "cancels": [
+          {
+            "asset": 750002,
+            "cloid": "0x0123456789abcdef0123456789abcdef"
+          }
+        ]
+      },
+      "nonce": 1700000000000,
+      "expiresAfter": 1700000060000,
+      "connectionId": "0xd070d569daccfa8638dc352226e79dc692522e5cae543bd05aae602d559686d4",
+      "digest": "0xa503b24ae869af764ed9deddaf7f0b3778871d77668aec53d63dd403c19d7d0c",
+      "mainnetDigest": "0x0c5c1540cc76b04cd8df27987198e6698d6656d0863e62fd7a1f43f36a8029d1",
+      "signature": "0x4c2c2d900dafd36f208ec026be73feb48ddd7961d7a836fb3931a5799e445bfa0395e3958161622021a9fef4773d93797c9bbbb97c08b507b0729a185f53c3971c",
+      "recoveredAddress": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "noExpiryConnectionId": "0x2394599b5f5b6af69986e7a8cf7d9447cc37b26958875ac69f0181e9699975fd"
+    }
+  ]
+}

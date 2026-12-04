@@ -1,0 +1,23 @@
+{
+  "checkedAtUtc": "2026-12-01T03:13:24.420089+00:00",
+  "network": "testnet",
+  "query": "orderStatus",
+  "result": "order",
+  "orderStatus": "open",
+  "statusTimestamp": 1796094740028,
+  "coin": "xyz:NVDA",
+  "checks": {
+    "oidMatchesScreenshot": true,
+    "coinMatchesScreenshot": true,
+    "sideMatchesScreenshot": true,
+    "limitMatchesScreenshot": true,
+    "sizeMatchesScreenshot": true,
+    "originalSizeMatchesScreenshot": true
+  },
+  "assistantActivity": {
+    "infoReads": 1,
+    "walletRequests": 0,
+    "exchangeWrites": 0
+  },
+  "privacy": "No address, order identifiers, signatures, balances or raw account response persisted."
+}

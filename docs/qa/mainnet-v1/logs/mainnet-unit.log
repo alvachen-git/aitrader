@@ -1,0 +1,10 @@
+$ vitest run --config vitest.mainnet.config.ts
+
+ RUN  v5.1.2 /Users/alvachen/Documents/ChatGPT/hyperliqued
+
+
+ Test Files  3 passed (3)
+      Tests  14 passed (14)
+   Start at  23:15:54
+   Duration  360ms (import 65%, tests 20%, transform 14%, worker 1%)
+

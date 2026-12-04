@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "build": "t1PHEFsRhgzDH07_hMGW3",
+  "unit": {
+    "passed": 780,
+    "files": 54
+  },
+  "e2e": {
+    "uniqueScenariosVerified": 123,
+    "fullRun": {
+      "passed": 119,
+      "failed": 4,
+      "failureCause": "old Web Storage expectations disallowed newly intentional public metadata cache"
+    },
+    "afterStorageAllowlistUpdate": {
+      "passed": 4,
+      "failed": 0
+    },
+    "sameProductionBuild": true,
+    "notASingleCleanFullRun": true
+  },
+  "targeted": {
+    "passed": 5,
+    "syntheticNetwork": true,
+    "perRequestDelayMs": 250,
+    "gapMs": 3500,
+    "resetBudget": false,
+    "acceleratedClock": false
+  },
+  "checks": {
+    "typecheck": "passed",
+    "lint": "passed",
+    "sourceFormat": "passed",
+    "boundaries": "passed",
+    "build": "passed"
+  },
+  "realWalletOrExchangeOrdersRun": false,
+  "knownLimits": [
+    "Five orders with a mid-sequence reload/reapproval still reached capacity on the fifth in the exploratory run.",
+    "Two simultaneously visible windows still perform separate account reconciliations.",
+    "Shared external IP traffic and official address quotas may still require waiting."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "manual-cash-market-window-review",
+  "recordedAtUtc": "2026-11-30T07:43:46.443699+00:00",
+  "observation": "docs/qa/s1-07/observations/2026-11-30T06-42-40.591Z-4f720891",
+  "eventsSha256": "79a44e3034dd8595aee20eea771be41fa7132c7994b7a854b40137e41a68370a",
+  "timeZone": "America/New_York",
+  "sampleStart": "2026-11-30T01:42:43.213000-05:00",
+  "sampleEnd": "2026-11-30T02:42:45.824000-05:00",
+  "durationMs": 3602638.4502919996,
+  "window": "off-hours",
+  "result": "PASS",
+  "cashMarketReferenceOnly": true,
+  "basis": "2026-11-30 is Monday. Entire interval precedes the 09:30 ET core session; the Nasdaq 2026 holiday calendar reviewed this turn lists no closure for this date. This does not establish XYZ trading or oracle session status.",
+  "sources": [
+    "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+    "https://www.nyse.com/trade/hours-calendars"
+  ],
+  "regular": "NOT_RUN",
+  "weekend": "NOT_RUN"
+}

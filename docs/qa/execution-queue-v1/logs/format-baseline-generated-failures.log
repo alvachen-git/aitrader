@@ -1,0 +1,27 @@
+$ prettier --check .
+Checking formatting...
+[warn] .playwright-cli/page-2026-12-01T10-07-12-370Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-11-53-221Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-24-12-884Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-25-32-886Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-25-34-220Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-28-42-929Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-34-42-502Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-36-11-497Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-37-58-625Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-44-15-094Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-47-07-282Z.yml
+[warn] .playwright-cli/page-2026-12-01T10-49-15-985Z.yml
+[warn] .playwright-cli/page-2026-12-01T14-03-09-853Z.yml
+[warn] .playwright-cli/page-2026-12-01T14-05-29-848Z.yml
+[warn] .playwright-cli/page-2026-12-01T14-57-09-608Z.yml
+[warn] .playwright-cli/page-2026-12-01T14-58-40-728Z.yml
+[warn] .playwright-cli/page-2026-12-02T04-38-05-975Z.yml
+[warn] docs/qa/responsiveness-v1/feedback-1440.json
+[warn] docs/qa/responsiveness-v1/feedback-320.json
+[warn] docs/qa/responsiveness-v1/feedback-390.json
+[warn] docs/qa/responsiveness-v2/feedback-1440.json
+[warn] docs/qa/responsiveness-v2/feedback-320.json
+[warn] docs/qa/responsiveness-v2/feedback-390.json
+[warn] Code style issues found in 23 files. Run Prettier with --write to fix.
+[ELIFECYCLE] Command failed with exit code 1.

@@ -1,0 +1,26 @@
+$ playwright test --config playwright.mainnet.config.ts
+[WebServer] (node:82384) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:82411) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:82468) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:82472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:82478) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:5:3 › preview is readable, correctly labelled and cannot sign or send 1440px (922ms)
+  ✓  2 [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:5:3 › preview is readable, correctly labelled and cannot sign or send 390px (657ms)
+  ✓  3 [mainnet-preview] › tests/e2e-mainnet/preview.spec.ts:44:1 › diagnostic download exports timing aggregates without wallet or order contents (545ms)
+(node:82587) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  4 [mainnet-synthetic] › tests/e2e-mainnet/controlled.spec.ts:6:3 › mainnet signatures, order/cancel history, fills and reduce-only 1440px (1.9s)
+  ✓  5 [mainnet-synthetic] › tests/e2e-mainnet/controlled.spec.ts:6:3 › mainnet signatures, order/cancel history, fills and reduce-only 390px (1.8s)
+  ✓  6 [mainnet-synthetic] › tests/e2e-mainnet/controlled.spec.ts:44:1 › five-child partial rejection and priority batch cancellation retain independent results (3.8s)
+  ✓  7 [mainnet-synthetic] › tests/e2e-mainnet/controlled.spec.ts:63:1 › lost receipt reload restores mainnet-only journal without automatic approval or resend (1.2s)
+  ✓  8 [mainnet-synthetic] › tests/e2e-mainnet/controlled.spec.ts:84:1 › existing mainnet position can be reduced above the opening cap (769ms)
+
+  8 passed (20.2s)
