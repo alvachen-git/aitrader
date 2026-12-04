@@ -1715,9 +1715,10 @@ export class ExecutionTrading {
                   i.batch?.id === selectedBatch && window
                     ? await session.recover(i.clientIntentId, window)
                     : await session.recover(i.clientIntentId);
-                // A terminal order still holding a local cash reservation needs a newer
+                // A trial order still holding a local cash reservation needs a newer
                 // account snapshot before the UI can return that cash to available funds.
                 if (
+                  EXECUTION_PROFILE.trial &&
                   ['filled', 'canceled', 'rejected'].includes(result.phase) &&
                   work.some((w) => w.intentId === i.clientIntentId && w.state !== 'released')
                 )
