@@ -123,3 +123,44 @@ test('unexpected partial fill freezes new opens but the remaining test order can
   expect(wire.position).toBeGreaterThan(0);
   expect(wire.writes).toEqual(['approveAgent', 'order', 'cancel']);
 });
+test('queued opening expires before send while an owned order remains cancellable over WebSocket', async ({
+  page,
+}) => {
+  const end = Date.UTC(2040, 0, 1);
+  let time = end - 5000;
+  await page.clock.setFixedTime(time);
+  const wire = await tradingNetwork(page, '0x38', 'mainnet');
+  wire.now = () => time;
+  wire.wsPostSupported = true;
+  await connect(page, true);
+  await review(page);
+  await submit(page);
+  expect(wire.orderExpiries).toEqual([end]);
+  await review(page, '57900');
+  // Hold final account verification after confirmation, then finish it outside the window.
+  let release!: () => void;
+  const gate = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  let onChecking!: () => void;
+  const checking = new Promise<void>((resolve) => {
+    onChecking = resolve;
+  });
+  await page.route('https://api.hyperliquid.xyz/info', async (route) => {
+    if (route.request().postDataJSON()?.type === 'activeAssetData') {
+      onChecking();
+      await gate;
+    }
+    await route.fallback();
+  });
+  await page.getByRole('button', { name: '確認送出主網訂單', exact: true }).click();
+  await checking;
+  time = end + 1;
+  await page.clock.setFixedTime(time);
+  release();
+  await expect(page.getByTestId('operation-feedback')).toHaveAttribute('data-phase', 'failed');
+  await page.getByRole('button', { name: '撤銷此單', exact: true }).click();
+  await expect.poll(() => wire.orders.length).toBe(0);
+  expect(wire.writes).toEqual(['approveAgent', 'order', 'cancel']);
+  expect(wire.wsWrites).toContain('cancel');
+});

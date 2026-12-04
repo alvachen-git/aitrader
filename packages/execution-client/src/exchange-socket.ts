@@ -121,17 +121,21 @@ export class TestnetExchangeSocket {
       this.reset();
     }
   }
-  send(input: unknown, signal?: AbortSignal): Promise<unknown> {
+  send(input: unknown, signal?: AbortSignal, onDispatch?: () => void): Promise<unknown> {
     assertWriteAccess(this.account);
     const body = executionEnvelopeSchema.parse(input);
     if (EXECUTION_PROFILE.trial) {
       return new BrowserIntentJournal()
         .verifyTrialAction(this.account!, body.action, body.nonce, body.expiresAfter, true)
-        .then(() => this.sendVerified(body, signal));
+        .then(() => this.sendVerified(body, signal, onDispatch));
     }
-    return this.sendVerified(body, signal);
+    return this.sendVerified(body, signal, onDispatch);
   }
-  private sendVerified(body: z.infer<typeof executionEnvelopeSchema>, signal?: AbortSignal) {
+  private sendVerified(
+    body: z.infer<typeof executionEnvelopeSchema>,
+    signal?: AbortSignal,
+    onDispatch?: () => void,
+  ) {
     const now = Date.now();
     if (
       Math.abs(body.nonce - now) > 120_000 ||
@@ -155,6 +159,7 @@ export class TestnetExchangeSocket {
       this.pending.set(id, { resolve, reject, cleanup });
       signal?.addEventListener('abort', stop, { once: true });
       try {
+        onDispatch?.();
         socket.send(
           JSON.stringify({ method: 'post', id, request: { type: 'action', payload: body } }),
         );

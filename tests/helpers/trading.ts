@@ -44,6 +44,8 @@ export async function tradingNetwork(
     sockets: [] as WebSocketRoute[],
     marketSockets: [] as WebSocketRoute[],
     pauseMarket: false,
+    now: Date.now,
+    orderExpiries: [] as number[],
     subscriptions: [] as { type: string; user: string; aggregateByTime?: boolean }[],
     socketMessages: [] as { method: string }[],
     reads: [] as string[],
@@ -119,7 +121,7 @@ export async function tradingNetwork(
             channel: 'l2Book',
             data: {
               coin: marketCoin,
-              time: Date.now(),
+              time: state.now(),
               levels: [
                 Array.from({ length: 10 }, (_, i) => ({ px: String(base - i), sz: '0.1', n: 1 })),
                 state.oneSidedBook
@@ -214,11 +216,12 @@ export async function tradingNetwork(
       (route.request().url().endsWith('/exchange') ? state.exchangeDelayMs : state.infoDelayMs);
     if (delay) await new Promise((resolve) => setTimeout(resolve, delay));
     const url = route.request().url(),
-      now = Date.now();
+      now = state.now();
     if (url.endsWith('/exchange')) {
       const { action, nonce, signature, expiresAfter } = body;
       state.writes.push(action.type);
       state.nonces.push(nonce);
+      if (action.type === 'order') state.orderExpiries.push(expiresAfter);
       const raw = (signature.r +
         signature.s.slice(2) +
         Number(signature.v).toString(16)) as `0x${string}`;

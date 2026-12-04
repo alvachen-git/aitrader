@@ -43,7 +43,7 @@ async function open(
   h: ReturnType<typeof harness>,
   coin: 'xyz:NVDA' | 'xyz:TSLA' | 'xyz:AMD' = 'xyz:NVDA',
 ) {
-  for (let i = 0; i < 100 && (!h.sockets.length || h.latest().closed); i++) await flush();
+  await h.waitForSocket();
   expect(h.latest()).toBeDefined();
   expect(h.latest().closed).toBe(false);
   h.latest().open();
@@ -160,7 +160,7 @@ describe('generation-fenced quote session', () => {
   it('does not mistake subscription acknowledgements for fresh data', async () => {
     const h = harness();
     h.session.select('xyz:NVDA');
-    for (let i = 0; i < 100 && !h.sockets.length; i++) await flush();
+    await h.waitForSocket();
     h.latest().open();
     h.latest().ack();
     await flush();
@@ -321,7 +321,7 @@ describe('generation-fenced quote session', () => {
   it('bounds connection handshake and subscription rejection retries', async () => {
     const h = harness({ connectTimeoutMs: 1000 });
     h.session.select('xyz:NVDA');
-    for (let i = 0; i < 100 && !h.sockets.length; i++) await flush();
+    await h.waitForSocket();
     await vi.advanceTimersByTimeAsync(1000);
     expect(h.session.getSnapshot().error).toBe('CONNECT_TIMEOUT');
     await vi.advanceTimersByTimeAsync(1000);

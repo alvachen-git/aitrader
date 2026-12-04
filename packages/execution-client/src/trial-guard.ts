@@ -45,8 +45,7 @@ export function assertTrialCapacity(
       (w) =>
         w.scope.account === account &&
         w.trial?.run === EXECUTION_PROFILE.trial!.id &&
-        (w.trial.paused ||
-          (w.id !== except && (w.state === 'unknown' || (w.trial.sent && w.state === 'sending')))),
+        (w.trial.paused || (w.id !== except && w.state === 'unknown')),
     )
   )
     throw new Error('TRIAL_PAUSED');

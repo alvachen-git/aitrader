@@ -138,12 +138,19 @@ export class FakeWire {
 }
 export function fakeSockets() {
   const sockets: FakeWire[] = [];
+  let created = deferred<FakeWire>();
   const factory: QuoteSocketFactory = (handlers) => {
     const wire = new FakeWire(handlers);
     sockets.push(wire);
+    created.resolve(wire);
+    created = deferred<FakeWire>();
     return wire;
   };
-  return { sockets, factory, latest: () => sockets.at(-1)! };
+  const waitForSocket = () => {
+    const current = sockets.at(-1);
+    return current && !current.closed ? Promise.resolve(current) : created.promise;
+  };
+  return { sockets, factory, waitForSocket, latest: () => sockets.at(-1)! };
 }
 /** WebCrypto digests are native promises, not fake timers. */
 export async function flush() {

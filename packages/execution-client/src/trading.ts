@@ -920,9 +920,10 @@ export class ExecutionTrading {
       operationSignal.throwIfAborted();
       this.#agent!.assert();
       if (Date.now() >= Math.min(preview.expiresAt, deadline)) throw new Error('QUEUE_EXPIRED');
-      networkStarted = true;
       operationProgress(observe, 'sending', identity);
-      const response = await this.exchange.send(envelope, operationSignal);
+      const response = await this.exchange.send(envelope, operationSignal, () => {
+        networkStarted = true;
+      });
       operationProgress(observe, 'receipt', identity);
       // The persisted account scope remains valid even if the UI disconnects after sending.
       const result = await this.journal.recordResponse(scope, intent.clientIntentId, response);
@@ -1279,9 +1280,10 @@ export class ExecutionTrading {
       signal.throwIfAborted();
       this.#agent!.assert();
       if (Date.now() >= deadline) throw new Error('QUEUE_EXPIRED');
-      networkStarted = true;
       operationProgress(observe, 'sending', { children });
-      const raw = await this.exchange.send(envelope, signal);
+      const raw = await this.exchange.send(envelope, signal, () => {
+        networkStarted = true;
+      });
       operationProgress(observe, 'receipt', { children });
       if (EXECUTION_PROFILE.trial && kind === 'cancel') {
         const receipt = decodeExecutionResponse(raw, 'cancel', members.length);
@@ -1449,9 +1451,10 @@ export class ExecutionTrading {
       operationSignal.throwIfAborted();
       this.#agent!.assert();
       if (Date.now() >= deadline) throw new Error('QUEUE_EXPIRED');
-      networkStarted = true;
       operationProgress(observe, 'sending', { oid });
-      const raw = await this.exchange.send(envelope, operationSignal);
+      const raw = await this.exchange.send(envelope, operationSignal, () => {
+        networkStarted = true;
+      });
       operationProgress(observe, 'receipt', { oid });
       const result = decodeExecutionResponse(raw, 'cancel');
       if (

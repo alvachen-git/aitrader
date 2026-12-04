@@ -392,7 +392,7 @@ export class TestnetExchangeTransport {
   close() {
     this.socket.close();
   }
-  async send(input: unknown, signal?: AbortSignal): Promise<unknown> {
+  async send(input: unknown, signal?: AbortSignal, onDispatch?: () => void): Promise<unknown> {
     assertWriteAccess(this.account);
     const body = z.union([executionEnvelopeSchema, approvalEnvelopeSchema]).parse(input);
     const now = Date.now();
@@ -410,7 +410,7 @@ export class TestnetExchangeTransport {
       // No HTTP fallback after WS dispatch: it may already have executed.
       try {
         return await this.receipt(
-          await this.socket.send(body, signal),
+          await this.socket.send(body, signal, onDispatch),
           body.action.type === 'cancel',
         );
       } catch (e) {
@@ -432,6 +432,8 @@ export class TestnetExchangeTransport {
       if (Date.now() >= (expiry ?? 0)) throw new Error('INVALID_EXECUTION_EXPIRY');
     }
     const timeout = AbortSignal.timeout(10_000);
+    signal?.throwIfAborted();
+    onDispatch?.();
     const response = await fetch(TESTNET_EXCHANGE_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
