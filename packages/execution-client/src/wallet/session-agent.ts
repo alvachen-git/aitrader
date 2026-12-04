@@ -1,3 +1,4 @@
+import { BrowserIntentJournal } from '../journal';
 import { assertWriteAccess } from '@stockperp/execution-domain';
 import { EXECUTION_PROFILE } from '@stockperp/execution-profile';
 import { generatePrivateKey, privateKeyToAccount } from 'viem/accounts';
@@ -74,6 +75,16 @@ export class SessionAgent {
       Math.abs(nonce - this.now()) > 60_000
     )
       throw new Error('INVALID_SIGNING_WINDOW');
+    if (EXECUTION_PROFILE.trial) {
+      await new BrowserIntentJournal().verifyTrialAction(
+        this.binding.account,
+        action,
+        nonce,
+        expiresAfter,
+        false,
+      );
+      this.assert();
+    }
     const data = buildL1TypedData(action, nonce, expiresAfter);
     const raw = normalizeSignature(
       await this.#key!.signTypedData({

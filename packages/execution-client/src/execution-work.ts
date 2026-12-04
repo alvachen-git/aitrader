@@ -1,3 +1,5 @@
+import { EXECUTION_PROFILE } from '@stockperp/execution-profile';
+import { assertTrialCapacity, assertOwnedTrialOrders } from './trial-guard';
 import { z } from 'zod';
 import {
   addExact,
@@ -19,6 +21,21 @@ export const workSchema = z.strictObject({
   coin: z.string().min(1),
   pool: z.string().min(1),
   amount: unsignedDecimalSchema,
+  trial: z
+    .strictObject({
+      run: z.string(),
+      notional: unsignedDecimalSchema,
+      closed: z.boolean().default(false),
+      paused: z.boolean().default(false),
+      sent: z.boolean().default(false),
+      nonce: z.number().safe().optional(),
+      asset: z.number().safe().optional(),
+      cloid: z.string().optional(),
+      buy: z.boolean().optional(),
+      price: z.string().optional(),
+      size: z.string().optional(),
+    })
+    .optional(),
   state: z.enum(['queued', 'checking', 'sending', 'settling', 'unknown', 'released']),
   createdAt: z.number().int().nonnegative(),
   expiresAt: z.number().int().positive(),
@@ -38,7 +55,15 @@ export const priority = (w: ExecutionWork) =>
 export const outstanding = (w: ExecutionWork) => w.state !== 'released';
 export const waiting = (w: ExecutionWork) => ['queued', 'checking', 'sending'].includes(w.state);
 export function releaseWork(w: ExecutionWork, now = Date.now()): ExecutionWork {
-  return { ...w, state: 'released', releasedAt: now, activeUntil: 0 };
+  return {
+    ...w,
+    ...(w.trial && !w.intentId && w.kind === 'order'
+      ? { trial: { ...w.trial, closed: true } }
+      : {}),
+    state: 'released',
+    releasedAt: now,
+    activeUntil: 0,
+  };
 }
 /** Never expire a possibly sent reservation. A checking worker is fenced before dispatch. */
 export function expireWork(rows: ExecutionWork[], now = Date.now()) {
@@ -46,7 +71,12 @@ export function expireWork(rows: ExecutionWork[], now = Date.now()) {
     if (['queued', 'checking'].includes(w.state) && w.expiresAt <= now) return releaseWork(w, now);
     // A crashed/suspended sender must not occupy a lane forever. Its risk remains reserved.
     if (w.state === 'sending' && w.activeUntil <= now)
-      return { ...w, state: 'unknown' as const, activeUntil: 0 };
+      return {
+        ...w,
+        state: 'unknown' as const,
+        activeUntil: 0,
+        ...(w.trial ? { trial: { ...w.trial, paused: true } } : {}),
+      };
     return w;
   });
 }
@@ -107,6 +137,21 @@ export function admitWork(
   if (work.expiresAt <= now || work.state !== 'queued') throw new Error('PREVIEW_EXPIRED');
   const old = rows.find((w) => w.id === work.id);
   if (old) throw new Error('DUPLICATE_OPERATION');
+  const trial = EXECUTION_PROFILE.trial;
+  if (trial) {
+    if (
+      work.trial?.run !== trial.id ||
+      work.coin !== 'BTC' ||
+      work.scope.network !== 'mainnet' ||
+      !EXECUTION_PROFILE.accounts.includes(work.scope.account)
+    )
+      throw new Error('TRIAL_SCOPE');
+    if (work.kind === 'cancel') assertOwnedTrialOrders(rows, work.scope.account, [work.oid]);
+    else {
+      if (work.kind !== 'order' || work.batch) throw new Error('TRIAL_SINGLE_ONLY');
+      assertTrialCapacity(rows, work.trial.notional, work.scope.account, undefined, now);
+    }
+  }
   const limit = work.kind === 'cancel' ? CANCEL_QUEUE_LIMIT : QUEUE_LIMIT;
   if (
     groupCount(

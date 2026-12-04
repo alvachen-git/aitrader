@@ -1,3 +1,4 @@
+import { trialActionRows } from './trial-guard';
 import { EXECUTION_PROFILE } from '@stockperp/execution-profile';
 import {
   abandonPrepared,
@@ -16,6 +17,7 @@ import {
   type TestnetReference,
   decodeExecutionResponse,
   compareExact,
+  multiplyExact,
   type ExecutionScope,
   type IntentJournal,
   type IntentSeed,
@@ -229,7 +231,7 @@ export class BrowserIntentJournal {
               if (row.scope.account !== account.toLowerCase())
                 throw new Error('STORAGE_SCOPE_MISMATCH');
               // Tombstones outlive every admissible balance snapshot, preventing stale-budget reuse.
-              if (row.state === 'released' && Date.now() - row.releasedAt > 60_000)
+              if (!row.trial && row.state === 'released' && Date.now() - row.releasedAt > 60_000)
                 store.delete(row.id);
               else store.put(workSchema.parse(row));
             }
@@ -248,6 +250,77 @@ export class BrowserIntentJournal {
     } finally {
       db.close();
     }
+  }
+  verifyTrialAction(
+    account: string,
+    action: unknown,
+    nonce: number,
+    expiry: number | undefined,
+    sending: boolean,
+  ) {
+    return this.workTransaction(account, (rows) => {
+      const selected = trialActionRows(rows, account, action, nonce, expiry, sending);
+      return {
+        rows: sending
+          ? rows.map((w) =>
+              selected.includes(w) ? { ...w, trial: { ...w.trial!, sent: true } } : w,
+            )
+          : rows,
+        value: undefined,
+      };
+    });
+  }
+  async checkTrialResting(
+    account: string,
+    open: readonly { oid: number; coin: string; sz: string; origSz: string }[],
+  ) {
+    const issue = await this.workTransaction(account, (rows) => {
+      let missing = false;
+      let filled = false;
+      const next = rows.map((w) => {
+        if (
+          !w.trial ||
+          w.trial.run !== EXECUTION_PROFILE.trial?.id ||
+          w.kind !== 'order' ||
+          w.trial.closed ||
+          w.oid === null
+        )
+          return w;
+        const observed = open.find((o) => o.oid === w.oid && o.coin === w.coin);
+        if (!observed) missing = true;
+        else if (compareExact(observed.sz, observed.origSz) !== 0) {
+          filled = true;
+          return { ...w, trial: { ...w.trial, paused: true } };
+        }
+        return w;
+      });
+      return { rows: next, value: filled ? 'TRIAL_PAUSED' : missing ? 'TRIAL_RECHECK' : null };
+    });
+    if (issue) throw new Error(issue);
+  }
+  noteTrialFills(account: string, oids: readonly number[]) {
+    return this.workTransaction(account, (rows) => ({
+      rows: rows.map((w) =>
+        w.trial &&
+        w.trial.run === EXECUTION_PROFILE.trial?.id &&
+        w.kind === 'order' &&
+        w.oid !== null &&
+        oids.includes(w.oid)
+          ? { ...w, trial: { ...w.trial, paused: true } }
+          : w,
+      ),
+      value: undefined,
+    }));
+  }
+  pauseTrial(account: string, workId: string) {
+    return this.workTransaction(account, (rows) => ({
+      rows: rows.map((w) =>
+        w.trial && (w.id === workId || w.batch?.id === workId)
+          ? { ...w, trial: { ...w.trial, paused: true } }
+          : w,
+      ),
+      value: undefined,
+    }));
   }
   work(account: string) {
     return this.workTransaction(account, (rows) => ({ rows, value: rows }));
@@ -307,6 +380,8 @@ export class BrowserIntentJournal {
           w.state === 'released'
         )
           return w;
+        if (w.trial && w.kind === 'cancel' && w.trial.sent && w.state === 'sending')
+          return { ...w, state: 'unknown' as const, activeUntil: 0 };
         if (w.kind === 'cancel' || !w.intentId) return releaseWork(w);
         return w.state === 'sending'
           ? { ...w, state: 'unknown' as const, activeUntil: 0 }
@@ -423,7 +498,15 @@ export class BrowserIntentJournal {
         journal: { ...journal, lastNonce: nonce, cancels: [...journal.cancels, record] },
         value: record,
         work: task
-          ? work.map((w) => (w.id === task.id ? { ...w, cancelId: record.id } : w))
+          ? work.map((w) =>
+              w.id === task.id
+                ? {
+                    ...w,
+                    cancelId: record.id,
+                    ...(w.trial ? { trial: { ...w.trial, nonce, asset: reference.assetId } } : {}),
+                  }
+                : w,
+            )
           : undefined,
       };
     });
@@ -495,6 +578,12 @@ export class BrowserIntentJournal {
         task.coin !== seed.reference.key.coin
       )
         throw new Error('QUEUE_REMOVED');
+      if (
+        task.trial &&
+        compareExact(task.trial.notional, multiplyExact(seed.draft.price, seed.draft.quantity)) !==
+          0
+      )
+        throw new Error('TRIAL_SCOPE');
       const updated = { ...task, amount };
       assertBudget(work, updated, available, fundsAt, now);
       const covered = work
@@ -507,7 +596,25 @@ export class BrowserIntentJournal {
         journal: next.journal,
         value: next.intent,
         work: work.map((w) =>
-          w.id === workId ? { ...updated, intentId: next.intent.clientIntentId } : w,
+          w.id === workId
+            ? {
+                ...updated,
+                intentId: next.intent.clientIntentId,
+                ...(updated.trial
+                  ? {
+                      trial: {
+                        ...updated.trial,
+                        nonce: next.intent.nonce,
+                        asset: seed.reference.assetId,
+                        cloid: next.intent.cloid,
+                        buy: seed.draft.side === 'buy',
+                        price: seed.draft.price,
+                        size: seed.draft.quantity,
+                      },
+                    }
+                  : {}),
+              }
+            : w,
         ),
       };
     });
@@ -626,7 +733,13 @@ export class BrowserIntentJournal {
         value: records,
         work: work.map((w) => {
           const index = workIds.indexOf(w.id);
-          return index < 0 ? w : { ...w, cancelId: records[index]!.id };
+          return index < 0
+            ? w
+            : {
+                ...w,
+                cancelId: records[index]!.id,
+                ...(w.trial ? { trial: { ...w.trial, nonce, asset: reference.assetId } } : {}),
+              };
         }),
       };
     });
@@ -766,6 +879,25 @@ export class BrowserIntentJournal {
                 terminal: ['filled', 'canceled'].includes(next.phase),
               };
           }
+        }
+        if (changed?.trial) {
+          const uncertain = next.phase === 'unknown' && next.reason !== 'DISPATCH_RESULT_UNKNOWN';
+          const paused =
+            changed.trial.paused ||
+            uncertain ||
+            next.phase === 'filled' ||
+            next.phase === 'partially_filled' ||
+            compareExact(next.filledSize, '0') > 0;
+          changed = {
+            ...changed,
+            oid: next.oid ?? changed.oid,
+            trial: {
+              ...changed.trial,
+              paused,
+              closed:
+                changed.trial.closed || ['canceled', 'abandoned', 'rejected'].includes(next.phase),
+            },
+          };
         }
         return {
           journal: { ...journal, intents },

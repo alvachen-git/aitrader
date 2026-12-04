@@ -14,10 +14,12 @@ export function assertWriteAccess(account?: string) {
   if (issue) throw new Error(issue);
 }
 export function assertOpeningAccess(coin: string, reduceOnly: boolean) {
+  if (EXECUTION_PROFILE.trial && (coin !== 'BTC' || reduceOnly)) throw new Error('TRIAL_OPEN_ONLY');
   if (!reduceOnly && !EXECUTION_PROFILE.openingMarkets.includes(coin))
     throw new Error('MARKET_NOT_APPROVED');
 }
 export function assertBatchOpeningLimits(rows: readonly { price: string; quantity: string }[]) {
+  if (EXECUTION_PROFILE.trial) throw new Error('TRIAL_SINGLE_ONLY');
   if (rows.length < 2 || rows.length > EXECUTION_PROFILE.maxBatchOrders)
     throw new Error('BATCH_SIZE');
   const amount = rows.reduce(
@@ -29,4 +31,13 @@ export function assertBatchOpeningLimits(rows: readonly { price: string; quantit
     compareExact(amount, EXECUTION_PROFILE.maxBatchNotional) > 0
   )
     throw new Error('BATCH_NOTIONAL_LIMIT');
+}
+
+export function assertTrialWindow(now = Date.now()) {
+  const trial = EXECUTION_PROFILE.trial;
+  if (trial && (now < trial.startsAt || now >= trial.endsAt)) throw new Error('TRIAL_WINDOW');
+}
+export function assertTrialNotional(notional: string) {
+  if (compareExact(notional, '10') < 0 || compareExact(notional, '15') > 0)
+    throw new Error('TRIAL_NOTIONAL');
 }

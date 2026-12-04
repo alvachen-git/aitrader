@@ -273,6 +273,7 @@ export class ExecutionSigner {
     });
   }
   async signL1(input: L1Review, current: () => L1Review) {
+    if (EXECUTION_PROFILE.trial) throw new Error('TRIAL_SCOPE');
     const review = l1ReviewSchema.parse(input);
     const fingerprint = JSON.stringify(review);
     const context = () => {

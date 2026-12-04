@@ -3,6 +3,7 @@ import {
   assertOpeningAccess,
   assertBatchOpeningLimits,
 } from '@stockperp/execution-domain';
+import { assertTrialCapacity } from './trial-guard';
 import { EXECUTION_PROFILE } from '@stockperp/execution-profile';
 import { z } from 'zod';
 import {
@@ -230,6 +231,20 @@ export class ExecutionTrading {
       undefined,
       undefined,
       (event) => {
+        if (EXECUTION_PROFILE.trial) {
+          const filled =
+            event.channel === 'userFills'
+              ? event.data.fills.map((f) => f.oid)
+              : event.data
+                  .filter(
+                    (o) => o.status === 'filled' || compareExact(o.order.sz, o.order.origSz) !== 0,
+                  )
+                  .map((o) => o.order.oid);
+          if (filled.length)
+            void this.journal
+              .noteTrialFills(this.binding.account, filled)
+              .catch(() => this.close());
+        }
         if (
           event.channel === 'userFills'
             ? event.data.fills.length > 0
@@ -628,6 +643,7 @@ export class ExecutionTrading {
       // The full resting list is only needed for reduce-only conflicts or to hand an
       // unconfirmed local reservation over to exchange-account occupancy.
       const includeOpenOrders =
+        !!EXECUTION_PROFILE.trial ||
         draft.reduceOnly ||
         (await this.journal.work(this.binding.account)).some(
           (w) => w.state === 'settling' && !w.terminal,
@@ -635,7 +651,11 @@ export class ExecutionTrading {
       // Review-only reuse, scoped to this wallet/service and market. Keep original source times.
       // executeSubmit always supplies its own batch and therefore always rereads financial facts.
       const facts =
-        !batch && cached?.key === key && Date.now() >= cached.at && Date.now() - cached.at < 12_000
+        !EXECUTION_PROFILE.trial &&
+        !batch &&
+        cached?.key === key &&
+        Date.now() >= cached.at &&
+        Date.now() - cached.at < 12_000
           ? cached.facts
           : await readTradeFacts(
               this.binding,
@@ -655,6 +675,18 @@ export class ExecutionTrading {
         signal,
         facts,
       );
+      if (EXECUTION_PROFILE.trial) {
+        assertTrialCapacity(
+          await this.journal.work(this.binding.account),
+          result.notional,
+          this.binding.account,
+          workId,
+        );
+        await this.journal.checkTrialResting(
+          this.binding.account,
+          ordersSchema.parse(facts.rows[5]?.data),
+        );
+      }
       await this.journal.reconcileFunds(
         this.binding.account,
         result.fundingPool,
@@ -736,10 +768,17 @@ export class ExecutionTrading {
       kind: preview.draft.reduceOnly ? 'reduce' : 'order',
       coin: preview.market.reference.key.coin,
       pool: preview.fundingPool,
+      trial: EXECUTION_PROFILE.trial
+        ? { run: EXECUTION_PROFILE.trial.id, notional: preview.notional }
+        : undefined,
       amount: preview.draft.reduceOnly ? '0' : preview.fundsRequired,
       state: 'queued',
       createdAt: Date.now(),
-      expiresAt: Math.min(preview.expiresAt, this.#agent!.expiresAt),
+      expiresAt: Math.min(
+        preview.expiresAt,
+        this.#agent!.expiresAt,
+        EXECUTION_PROFILE.trial?.endsAt ?? Infinity,
+      ),
     });
     this.#recoveryAbort?.abort();
     this.#activityEpoch++;
@@ -861,7 +900,11 @@ export class ExecutionTrading {
       const envelope = await this.#agent!.sign(
         action,
         intent.nonce,
-        Math.min(Date.now() + 60_000, this.#agent!.expiresAt),
+        Math.min(
+          Date.now() + 60_000,
+          this.#agent!.expiresAt,
+          EXECUTION_PROFILE.trial?.endsAt ?? Infinity,
+        ),
       );
       this.assert();
       operationSignal.throwIfAborted();
@@ -883,6 +926,8 @@ export class ExecutionTrading {
       operationProgress(observe, 'receipt', identity);
       // The persisted account scope remains valid even if the UI disconnects after sending.
       const result = await this.journal.recordResponse(scope, intent.clientIntentId, response);
+      if (EXECUTION_PROFILE.trial && result.phase === 'unknown')
+        await this.journal.pauseTrial(scope.account, workId);
       if (['filled', 'partially_filled'].includes(result.phase)) {
         this.invalidatePreviewFacts();
         this.#financialInvalidatedAt = Date.now();
@@ -898,7 +943,10 @@ export class ExecutionTrading {
       if (!dispatched) await this.journal.abandon(scope, intent.clientIntentId);
       else if (!networkStarted)
         await this.journal.abandonBeforeTransport(scope, intent.clientIntentId);
-      if (networkStarted) throw new Error('ORDER_RESULT_UNKNOWN', { cause: error });
+      if (networkStarted) {
+        if (EXECUTION_PROFILE.trial) await this.journal.pauseTrial(scope.account, workId);
+        throw new Error('ORDER_RESULT_UNKNOWN', { cause: error });
+      }
       throw error;
     }
   }
@@ -912,6 +960,7 @@ export class ExecutionTrading {
     except?: string,
   ): Promise<BatchPreview> {
     this.assert();
+    if (EXECUTION_PROFILE.trial) throw new Error('TRIAL_SINGLE_ONLY');
     if (
       drafts.length < 2 ||
       drafts.length > EXECUTION_PROFILE.maxBatchOrders ||
@@ -1045,6 +1094,9 @@ export class ExecutionTrading {
         batch: { id, index, count: oids.length },
         kind: 'cancel',
         coin,
+        trial: EXECUTION_PROFILE.trial
+          ? { run: EXECUTION_PROFILE.trial.id, notional: '0' }
+          : undefined,
         pool: 'cancel',
         amount: '0',
         oid,
@@ -1231,10 +1283,17 @@ export class ExecutionTrading {
       operationProgress(observe, 'sending', { children });
       const raw = await this.exchange.send(envelope, signal);
       operationProgress(observe, 'receipt', { children });
+      if (EXECUTION_PROFILE.trial && kind === 'cancel') {
+        const receipt = decodeExecutionResponse(raw, 'cancel', members.length);
+        if (receipt.kind !== 'items' && receipt.kind !== 'protocol_rejected')
+          await this.journal.pauseTrial(scope.account, batchId);
+      }
       const results = await this.journal.batchResponse(scope, batchId, kind, raw);
       this.invalidatePreviewFacts();
       this.#financialInvalidatedAt = Date.now();
-      this.requestSync();
+      if (kind === 'cancel') {
+        for (const oid of oids) this.requestOrderSync(oid);
+      } else this.requestSync();
       return {
         scope,
         batchId,
@@ -1244,8 +1303,11 @@ export class ExecutionTrading {
     } catch (error) {
       this.invalidatePreviewFacts();
       if (!networkStarted) await this.journal.batchDispatch(scope, batchId, true, dispatched);
-      else this.requestSync();
+      else if (kind === 'cancel') {
+        for (const oid of oids) this.requestOrderSync(oid);
+      } else this.requestSync();
       if (networkStarted) {
+        if (EXECUTION_PROFILE.trial) await this.journal.pauseTrial(scope.account, batchId);
         try {
           return { scope, batchId, ...(await this.journal.batchRecords(scope, batchId)) };
         } catch (storageError) {
@@ -1270,6 +1332,9 @@ export class ExecutionTrading {
       scope,
       kind: 'cancel',
       coin,
+      trial: EXECUTION_PROFILE.trial
+        ? { run: EXECUTION_PROFILE.trial.id, notional: '0' }
+        : undefined,
       pool: 'cancel',
       amount: '0',
       oid,
@@ -1401,6 +1466,8 @@ export class ExecutionTrading {
           acknowledgement: 'rejected' as const,
         };
       }
+      if (EXECUTION_PROFILE.trial && !(result.kind === 'items' && result.items[0] === 'success'))
+        await this.journal.pauseTrial(scope.account, workId);
       // An accepted request is not a terminal order state: a fill can win the race.
       // Targeted verification runs outside the write lock and never resends the write.
       return {
@@ -1414,7 +1481,10 @@ export class ExecutionTrading {
     } catch (error) {
       if (!sent || !networkStarted)
         await this.journal.updateCancel(scope, record.id, 'abandoned', 'LOCAL_ONLY_ABANDONED');
-      if (networkStarted) throw new Error('CANCEL_RESULT_UNKNOWN', { cause: error });
+      if (networkStarted) {
+        if (EXECUTION_PROFILE.trial) await this.journal.pauseTrial(scope.account, workId);
+        throw new Error('CANCEL_RESULT_UNKNOWN', { cause: error });
+      }
       throw error;
     }
   }
@@ -1443,6 +1513,7 @@ export class ExecutionTrading {
       if (s === 'filled' || s === 'canceled' || s.endsWith('Canceled'))
         this.#dirtyOrders.add(record.oid);
       if (s === 'filled' || compareExact(status.order.order.sz, status.order.order.origSz) !== 0) {
+        if (EXECUTION_PROFILE.trial) await this.journal.noteTrialFills(scope.account, [record.oid]);
         this.invalidatePreviewFacts();
         this.#financialInvalidatedAt = Date.now();
       }

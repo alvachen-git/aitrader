@@ -124,12 +124,13 @@
       }
     },
     "smallLivePreparation": {
-      "status": "DRAFT_AWAITING_TEST_PARAMETERS_AND_ENFORCED_LIMITS",
+      "status": "SYNTHETIC_LIMITS_VERIFIED_AWAITING_USER_PARAMETERS",
       "executionEnabled": false,
       "actualOrders": "NOT_RUN",
       "testSheet": "SMALL_LIVE_TEST.md",
       "readiness": "NOT_READY",
-      "nextAction": "Implement and verify the proposed lower test limits; lock account, BTC market and test window before a separately authorized controlled build and user-executed test."
+      "nextAction": "Lock the real account and test window with the user before preparing a separate controlled build.",
+      "implementation": "BTC_TRIAL.md"
     }
   }
 }

@@ -1,4 +1,5 @@
 import { assertWriteAccess } from '@stockperp/execution-domain';
+import { BrowserIntentJournal } from './journal';
 import { EXECUTION_PROFILE } from '@stockperp/execution-profile';
 import {
   TESTNET_ENVIRONMENT,
@@ -419,6 +420,17 @@ export class TestnetExchangeTransport {
       }
     }
     if (body.action.type !== 'approveAgent') this.warmup();
+    if (EXECUTION_PROFILE.trial && body.action.type !== 'approveAgent') {
+      const expiry = 'expiresAfter' in body ? body.expiresAfter : undefined;
+      await new BrowserIntentJournal().verifyTrialAction(
+        this.account!,
+        body.action,
+        body.nonce,
+        expiry,
+        true,
+      );
+      if (Date.now() >= (expiry ?? 0)) throw new Error('INVALID_EXECUTION_EXPIRY');
+    }
     const timeout = AbortSignal.timeout(10_000);
     const response = await fetch(TESTNET_EXCHANGE_URL, {
       method: 'POST',

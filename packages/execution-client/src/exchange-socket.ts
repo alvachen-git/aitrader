@@ -1,3 +1,4 @@
+import { BrowserIntentJournal } from './journal';
 import { EXECUTION_PROFILE } from '@stockperp/execution-profile';
 import { createBudgetedSocket } from './socket-budget';
 import { assertWriteAccess, executionEnvelopeSchema } from '@stockperp/execution-domain';
@@ -123,6 +124,14 @@ export class TestnetExchangeSocket {
   send(input: unknown, signal?: AbortSignal): Promise<unknown> {
     assertWriteAccess(this.account);
     const body = executionEnvelopeSchema.parse(input);
+    if (EXECUTION_PROFILE.trial) {
+      return new BrowserIntentJournal()
+        .verifyTrialAction(this.account!, body.action, body.nonce, body.expiresAfter, true)
+        .then(() => this.sendVerified(body, signal));
+    }
+    return this.sendVerified(body, signal);
+  }
+  private sendVerified(body: z.infer<typeof executionEnvelopeSchema>, signal?: AbortSignal) {
     const now = Date.now();
     if (
       Math.abs(body.nonce - now) > 120_000 ||

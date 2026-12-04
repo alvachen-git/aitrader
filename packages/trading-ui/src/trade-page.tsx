@@ -153,6 +153,34 @@ const errors: Record<string, [string, string]> = {
     '資金資料暫時無法核對，請更新帳戶；未知餘額不代表 0。',
     'Funds could not be verified. Refresh the account; an unknown balance is not zero.',
   ],
+  TRIAL_RECHECK: [
+    '前筆測試委託的終態仍在核對，請稍後再開倉。',
+    'Waiting for the previous test order to be reconciled.',
+  ],
+  TRIAL_SCOPE: [
+    '本次測試的帳戶、品種或訂單資料不符。',
+    'Account, market or order does not match this test.',
+  ],
+  TRIAL_OPEN_ONLY: [
+    '本輪僅限 BTC 開倉，無法減少既有持倉。',
+    'This run allows only BTC orders that open exposure.',
+  ],
+  TRIAL_SINGLE_ONLY: ['本輪請逐筆確認開倉。', 'Confirm each opening order separately.'],
+  TRIAL_NOTIONAL: ['每筆測試委託須為 10–15 USD。', 'Each test order must be 10–15 USD.'],
+  TRIAL_REST_ONLY: ['請設定不跨價的限價。', 'Choose a non-crossing limit price.'],
+  TRIAL_WINDOW: ['目前不在本輪開倉時間內。', 'The opening window is closed.'],
+  TRIAL_PAUSED: [
+    '有成交或結果待核對，已暫停新增委託。',
+    'Opening paused while a fill or uncertain result is reviewed.',
+  ],
+  TRIAL_CAPACITY: [
+    '本輪最多同時兩筆，合計 30 USD。',
+    'At most two active orders and 30 USD in total.',
+  ],
+  TRIAL_FOREIGN_ORDER: [
+    '只能撤銷本次測試建立的訂單。',
+    'Only orders created in this run may be canceled.',
+  ],
   ORDER_TEST_LIMIT: [
     '每單測試名義額上限為 100 USD。請減少數量。',
     'Test order notional is limited to 100 USD. Reduce the size.',
@@ -1052,8 +1080,20 @@ export default function TradePage() {
       ),
     [dashboard, operations, coin, now, orderReports],
   );
+  const trial = EXECUTION_PROFILE.trial;
+  const owned = (oid: number | null) =>
+    !trial ||
+    (oid !== null &&
+      queueWork.some(
+        (w) =>
+          w.scope.account === service.current?.binding.account &&
+          w.kind === 'order' &&
+          w.trial?.run === trial.id &&
+          !w.trial.closed &&
+          w.oid === oid,
+      ));
   const cancellable = marketOrders.filter(
-    (o) => o.oid !== null && !terminal(o.phase) && !inFlight(o.phase),
+    (o) => owned(o.oid) && o.oid !== null && !terminal(o.phase) && !inFlight(o.phase),
   );
   const selectedOrders = cancellable
     .filter((o) => selectedOids.includes(o.oid!))
@@ -1411,26 +1451,29 @@ export default function TradePage() {
                     {marketOrders.map((o) => (
                       <tr key={o.key} data-testid="execution-order" data-phase={o.phase}>
                         <td>
-                          {o.oid !== null && !terminal(o.phase) && !inFlight(o.phase) && (
-                            <input
-                              type="checkbox"
-                              className="sp-order-select"
-                              aria-label={`${t('選取委託', 'Select order')} ${o.oid}`}
-                              checked={selectedOrders.some((r) => r.oid === o.oid)}
-                              disabled={
-                                !ready ||
-                                busy ||
-                                (!selectedOids.includes(o.oid) && selectedOrders.length >= 100)
-                              }
-                              onChange={(e) =>
-                                setSelectedOids((ids) =>
-                                  e.target.checked
-                                    ? [...ids, o.oid!]
-                                    : ids.filter((id) => id !== o.oid),
-                                )
-                              }
-                            />
-                          )}
+                          {owned(o.oid) &&
+                            o.oid !== null &&
+                            !terminal(o.phase) &&
+                            !inFlight(o.phase) && (
+                              <input
+                                type="checkbox"
+                                className="sp-order-select"
+                                aria-label={`${t('選取委託', 'Select order')} ${o.oid}`}
+                                checked={selectedOrders.some((r) => r.oid === o.oid)}
+                                disabled={
+                                  !ready ||
+                                  busy ||
+                                  (!selectedOids.includes(o.oid) && selectedOrders.length >= 100)
+                                }
+                                onChange={(e) =>
+                                  setSelectedOids((ids) =>
+                                    e.target.checked
+                                      ? [...ids, o.oid!]
+                                      : ids.filter((id) => id !== o.oid),
+                                  )
+                                }
+                              />
+                            )}
                           {o.coin} / {o.oid ?? '—'}
                           <small className="sp-order-mobile-status">
                             {o.operation && o.operation.phase === o.phase
@@ -1451,11 +1494,14 @@ export default function TradePage() {
                           </span>
                         </td>
                         <td>
-                          {o.oid !== null && !terminal(o.phase) && !inFlight(o.phase) && (
-                            <button disabled={!ready || busy} onClick={() => void cancelOrder(o)}>
-                              {t('撤銷此單', 'Cancel order')}
-                            </button>
-                          )}
+                          {owned(o.oid) &&
+                            o.oid !== null &&
+                            !terminal(o.phase) &&
+                            !inFlight(o.phase) && (
+                              <button disabled={!ready || busy} onClick={() => void cancelOrder(o)}>
+                                {t('撤銷此單', 'Cancel order')}
+                              </button>
+                            )}
                           {o.operation && ['queued', 'throttled', 'checking'].includes(o.phase) && (
                             <button onClick={() => removeQueued(o.operation!.id)}>
                               {t('移出佇列', 'Remove from queue')}
@@ -1498,7 +1544,7 @@ export default function TradePage() {
                   price={priceInput}
                   checkedAt={dashboard!.receivedAt}
                   language={lang}
-                  busy={busy}
+                  busy={busy || !!trial}
                   onPrepare={(patch) => {
                     document.getElementById('ticket')?.scrollIntoView({ block: 'start' });
                     edit(patch);
@@ -1705,14 +1751,19 @@ export default function TradePage() {
         <label className="check-consent">
           <input
             type="checkbox"
-            disabled={busy}
+            disabled={busy || !!trial}
             checked={draft.reduceOnly}
             onChange={(e) => edit({ reduceOnly: e.target.checked })}
           />
           {t('僅減倉', 'Reduce only')}
         </label>
         <p className="sp-ticket-hint">
-          {t('提交前核對價格、數量與費用。', 'Review price, size and fees before submission.')}
+          {trial
+            ? t(
+                'BTC 小額測試：每筆 10–15 USD，最多兩筆，共 30 USD。',
+                'BTC test: 10–15 USD each, up to two orders and 30 USD total.',
+              )
+            : t('提交前核對價格、數量與費用。', 'Review price, size and fees before submission.')}
         </p>
         {connected ? (
           <button
@@ -1737,7 +1788,7 @@ export default function TradePage() {
             {t('連接錢包開始交易', 'Connect to trade')}
           </button>
         )}
-        {connected && service.current && (
+        {connected && service.current && !trial && (
           <BatchTicket
             key={coin + service.current.binding.account}
             service={service.current}

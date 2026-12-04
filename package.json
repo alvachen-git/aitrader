@@ -23,7 +23,7 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "build": "pnpm --filter @stockperp/web build",
-    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm test:mainnet && pnpm verify:fixtures && pnpm verify:observations && pnpm verify:accounts && pnpm verify:terminal && pnpm check:boundaries && pnpm build && pnpm build:testnet && pnpm build:mainnet && pnpm test:e2e && pnpm test:e2e:testnet && pnpm build:mainnet:synthetic && pnpm test:e2e:mainnet",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm test:mainnet && pnpm verify:fixtures && pnpm verify:observations && pnpm verify:accounts && pnpm verify:terminal && pnpm check:boundaries && pnpm build && pnpm build:testnet && pnpm build:mainnet && pnpm test:e2e && pnpm test:e2e:testnet && pnpm build:mainnet:synthetic && pnpm test:e2e:mainnet && pnpm build:mainnet:trial && pnpm test:e2e:trial",
     "capture:public": "node --import tsx scripts/capture-public.ts",
     "inspect:markets": "node --import tsx scripts/inspect-markets.ts",
     "observe:markets": "node --import tsx scripts/observe-markets.ts",
@@ -41,6 +41,8 @@
     "start:mainnet": "pnpm --filter @stockperp/mainnet-web start",
     "build:mainnet": "pnpm --filter @stockperp/mainnet-web build",
     "test:mainnet": "vitest run --config vitest.mainnet.config.ts",
+    "build:mainnet:trial": "STOCKPERP_MAINNET_E2E=trial pnpm --filter @stockperp/mainnet-web build",
+    "test:e2e:trial": "playwright test --config playwright.trial.config.ts",
     "build:mainnet:synthetic": "STOCKPERP_MAINNET_E2E=1 pnpm --filter @stockperp/mainnet-web build",
     "test:e2e:mainnet": "playwright test --config playwright.mainnet.config.ts"
   },

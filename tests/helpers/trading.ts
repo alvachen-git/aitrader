@@ -57,6 +57,8 @@ export async function tradingNetwork(
     failRecentFills: false,
     loseCancelResponse: false,
     fillWinsCancel: false,
+    fillOnCancel: new Set<number>(),
+    hiddenStatus: new Set<number>(),
     pushBeforeReceipt: false,
     receiptDelayMs: 0,
     orderReceiptGate: null as Promise<void> | null,
@@ -387,8 +389,9 @@ export async function tradingNetwork(
           );
           state.orders = state.orders.filter((o) => o.oid !== oid);
           if (record) {
-            record.status = state.fillWinsCancel ? 'filled' : 'canceled';
-            if (state.fillWinsCancel) {
+            record.status =
+              state.fillWinsCancel || state.fillOnCancel.has(oid) ? 'filled' : 'canceled';
+            if (record.status === 'filled') {
               const size = record.order.sz;
               state.position += Number(size);
               state.positionCoin = record.order.coin;
@@ -498,7 +501,10 @@ export async function tradingNetwork(
       const record = [...state.statuses.values()].find(
         (v) => v.order.oid === body.oid || v.order.cloid === body.oid,
       );
-      value = record ? { status: 'order', order: record } : { status: 'unknownOid' };
+      value =
+        record && !state.hiddenStatus.has(record.order.oid)
+          ? { status: 'order', order: record }
+          : { status: 'unknownOid' };
     } else if (body.type === 'userFills') {
       expect(body.aggregateByTime).toBe(false);
       if (state.failRecentFills) {

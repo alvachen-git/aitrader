@@ -4,12 +4,18 @@ const profile = fileURLToPath(
   new URL('../../packages/execution-profile/src/mainnet.ts', import.meta.url),
 );
 // Dedicated synthetic acceptance build; the only allowed address is the public test fixture.
-const synthetic = process.env.STOCKPERP_MAINNET_E2E === '1';
+const trialFixture = process.env.STOCKPERP_MAINNET_E2E === 'trial';
+const synthetic = trialFixture || process.env.STOCKPERP_MAINNET_E2E === '1';
 const fixtureRelease = fileURLToPath(
-  new URL('../../tests/helpers/mainnet-release.ts', import.meta.url),
+  new URL(
+    trialFixture
+      ? '../../tests/helpers/trial-release.ts'
+      : '../../tests/helpers/mainnet-release.ts',
+    import.meta.url,
+  ),
 );
 const config: NextConfig = {
-  distDir: synthetic ? '.next-e2e' : '.next',
+  distDir: trialFixture ? '.next-e2e-trial' : synthetic ? '.next-e2e' : '.next',
   webpack(config) {
     config.resolve.alias['@stockperp/execution-profile$'] = profile;
     if (synthetic) config.resolve.alias['@stockperp/execution-profile/release$'] = fixtureRelease;

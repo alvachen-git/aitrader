@@ -60,6 +60,29 @@ test('five-child partial rejection and priority batch cancellation retain indepe
   expect(wire.batchSizes).toEqual([5, 4]);
   expect(wire.forbidden).toEqual([]);
 });
+test('a mixed cancel receipt resolves siblings while one final status is missing', async ({
+  page,
+}) => {
+  const wire = await tradingNetwork(page, '0x38', 'mainnet');
+  wire.rejectBatchIndexes = [1];
+  await connect(page, true);
+  await reviewBatch(page, 5);
+  await page.getByRole('button', { name: '確認送出整批', exact: true }).click();
+  await expect(page.getByTestId('batch-result-row')).toHaveCount(5);
+  await expect(page.getByTestId('batch-result-row').filter({ hasText: '已拒絕' })).toHaveCount(1);
+  await page.getByRole('button', { name: '關閉批量視窗', exact: true }).click();
+  await page.getByRole('button', { name: '選取本頁（最多 100 筆）', exact: true }).click();
+  await page.getByRole('button', { name: '撤銷已選 (4)', exact: true }).click();
+  wire.fillOnCancel.add(8002);
+  wire.hiddenStatus.add(8003);
+  await page.getByRole('button', { name: '確認撤銷已選 (4)', exact: true }).click();
+  await expect(page.getByTestId('batch-result-row').filter({ hasText: '已撤銷' })).toHaveCount(2);
+  await expect(page.getByTestId('batch-result-row').filter({ hasText: '已成交' })).toHaveCount(1);
+  await expect(page.getByTestId('batch-result-row').filter({ hasText: '待核對' })).toHaveCount(1);
+  expect(wire.writes).toEqual(['approveAgent', 'order', 'cancel']);
+  expect(wire.batchSizes).toEqual([5, 4]);
+  expect(wire.forbidden).toEqual([]);
+});
 test('lost receipt reload restores mainnet-only journal without automatic approval or resend', async ({
   page,
 }) => {

@@ -2,6 +2,10 @@ import { EXECUTION_PROFILE } from '@stockperp/execution-profile';
 import { z } from 'zod';
 import {
   addExact,
+  assertOpeningAccess,
+  assertWriteAccess,
+  assertTrialWindow,
+  assertTrialNotional,
   compareExact,
   decimalSchema,
   multiplyExact,
@@ -209,6 +213,16 @@ export async function previewTrade(
   ];
   if (issues.length || !result.preview) throw new Error(issues[0]?.code ?? 'INVALID_DRAFT');
   const p = result.preview;
+  if (EXECUTION_PROFILE.trial) {
+    assertWriteAccess(user);
+    assertOpeningAccess(market.reference.key.coin, draft.reduceOnly);
+    assertTrialWindow(now);
+    assertTrialNotional(p.notional);
+    if (p.crossing !== 'rests') throw new Error('TRIAL_REST_ONLY');
+    const direction = compareExact(position?.szi ?? '0', '0');
+    if ((direction > 0 && draft.side === 'sell') || (direction < 0 && draft.side === 'buy'))
+      throw new Error('TRIAL_OPEN_ONLY');
+  }
   if (
     (!draft.reduceOnly || EXECUTION_PROFILE.network === 'testnet') &&
     compareExact(p.notional, MAX_ORDER_NOTIONAL) > 0

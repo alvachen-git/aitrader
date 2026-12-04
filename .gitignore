@@ -15,4 +15,5 @@ output/
 .playwright-cli/
 
 **/.next-e2e/
+**/.next-e2e-trial/
 .local/

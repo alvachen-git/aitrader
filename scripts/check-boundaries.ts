@@ -5,7 +5,7 @@ import { inspectPackageBoundary, inspectSourceBoundary } from './lib/source-boun
 async function filesUnder(directory: string): Promise<string[]> {
   const files: string[] = [];
   for (const entry of await readdir(directory, { withFileTypes: true })) {
-    if (['node_modules', '.next', '.next-e2e'].includes(entry.name)) continue;
+    if (['node_modules', '.next', '.next-e2e', '.next-e2e-trial'].includes(entry.name)) continue;
     const path = join(directory, entry.name);
     if (entry.isDirectory()) files.push(...(await filesUnder(path)));
     else if (/\.(ts|tsx)$/.test(entry.name) && !entry.name.endsWith('.d.ts')) files.push(path);

@@ -2,6 +2,8 @@ import { expect, it, vi } from 'vitest';
 vi.mock('../../packages/execution-profile/src/mainnet-release', () => ({
   MAINNET_RELEASE: {
     mode: 'controlled',
+    synthetic: true,
+    trial: null,
     accounts: ['0x' + '1'.repeat(40)],
     openingMarkets: ['BTC', 'xyz:NVDA'],
   },

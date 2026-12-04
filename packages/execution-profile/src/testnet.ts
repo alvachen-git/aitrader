@@ -11,6 +11,7 @@ export const EXECUTION_PROFILE: ExecutionProfile = Object.freeze({
   officialUrl: 'https://app.hyperliquid-testnet.xyz/',
   sessionName: 'StockPerpTest',
   mode: 'testnet',
+  trial: null,
   accounts: Object.freeze([]),
   openingMarkets: Object.freeze(['BTC', 'xyz:NVDA', 'xyz:TSLA', 'xyz:AMD']),
   maxBatchOrders: 100,

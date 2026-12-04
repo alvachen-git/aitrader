@@ -28,6 +28,7 @@ docs/qa/s2/04/initial-browser-diagnostics
 docs/qa/s2/xyz-opening/public
 
 **/.next-e2e
+**/.next-e2e-trial
 
 # Generated snapshots and raw QA evidence are not source code.
 .playwright-cli
